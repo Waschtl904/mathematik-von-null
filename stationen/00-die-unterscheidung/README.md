@@ -236,4 +236,4 @@ Gegengelesen am 25.12.2026 von ChatGPT (Mathematik) und Perplexity (Fakten). Ihr
 
 ---
 
-Weiter mit Station 1 · Der Pfeil (kommt bald)
+[Weiter mit Station 1 · Der Pfeil →](../01-der-pfeil/README.md)
