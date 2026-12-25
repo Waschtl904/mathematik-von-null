@@ -16,13 +16,13 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil eines davon im
 - ein Kärtchen, auf dessen einer Seite „Ja“ und auf der anderen „Nein“ steht
 - für jede Person am Tisch Karten zum Hinlegen: „Hunger: ja“, „Hunger: nein“, „Socken: ja“ und „Socken: nein“
 - Papier und Stifte
-- **Für Große, nur zusammen mit einem Erwachsenen:** eine 4,5-Volt-Flachbatterie, ein Lämpchen für 4,5 Volt mit Fassung, ein paar Kabel und zwei Schalter. Die Sicherheitsregeln dazu stehen beim Schanzentest.
+- **Für Große, nur zusammen mit einem Erwachsenen:** eine 4,5-Volt-Flachbatterie, ein Lämpchen für 4,5 Volt mit Fassung, ein paar Kabel und zwei Schalter. Die Sicherheitshinweise dazu stehen beim Schanzentest.
 
-**Vorher vereinbaren:** Im Spiel gibt es nur zwei Größen, groß und klein, und nur zwei Farben, rot und blau. Knöpfe, bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel bleiben die Karten liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
+**Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
 
 ## 1 · Rückblick
 
-- Auf dem Vier-Felder-Blatt ist ein Feld leer. Welche zwei Gründe kann das haben?
+- Was ist der Unterschied zwischen einem leeren Fach wie in Station 0 und einem verbotenen Feld wie in Station 1?
 - Welches Feld verbietet die Regel „Wenn es regnet, ist die Straße nass“?
 
 Heute kommt eine dritte Frage dazu: Welche Felder meint ein Satz?
@@ -141,13 +141,13 @@ Dann macht sie dasselbe mit Tellern. Die erste Frage heißt: Liegt Kuchen darauf
 | | Kuchen | kein Kuchen |
 |---|---|---|
 | **Eis** | beides · U, O | nur Eis · O, E |
-| **kein Eis** | nur Kuchen · O, E | nichts |
+| **kein Eis** | nur Kuchen · O, E | weder Kuchen noch Eis |
 
 Mama wollte, dass Ada sich einen ihrer beiden Teller aussucht: nur Kuchen oder nur Eis. Das sind die beiden Felder mit E.
 
 ### Schreiben
 
-Ada schreibt die drei Wörter in lauter Großbuchstaben: UND, ODER, NICHT. So sieht man sofort, dass jetzt die Spielregeln gelten.
+Wenn Ada die drei Wörter so meint wie Bit, schreibt sie sie in lauter Großbuchstaben: UND, ODER, NICHT.
 
 „Erwachsene schreiben dafür noch kürzer ∧, ∨ und ¬“, sagt Bit. „Aber deine Wörter sagen dasselbe.“
 
@@ -196,7 +196,7 @@ Ada überlegt. „Nein. Wo beide Folien liegen, liegt auch mindestens eine.“
 
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-Verschieben, Sortieren und Aufstehen sind dabei erlaubt.
 
-1. Verschieb die Folien: Die gelbe soll jetzt „klein“ zeigen, die grüne „blau“. Welches Feld meint „klein UND blau“? Und welche Felder meint „klein ODER blau“?
+1. Verschieb die Folien: Die gelbe soll jetzt „klein“ zeigen, die grüne „blau“. Welches Feld meint „klein UND blau“? Welche Felder meint „klein ODER blau“? Und welche meint „NICHT klein“? Leg die Folien danach wieder zurück.
 2. Beim Aufsteh-Spiel bleiben die Karten liegen. Kann dann bei UND jemals jemand aufstehen, der bei ODER sitzen bleibt? Warum nicht?
 3. Nimm einen kleinen Knopf und die Ja-Nein-Karte. Was zeigt sie bei „Dieser Knopf ist groß“? Und was bei „Dieser Knopf ist NICHT groß“?
 
@@ -204,10 +204,10 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-V
 
 4. Welche Felder meint „entweder klein oder rot“?
 5. Mal das Vier-Felder-Blatt zweimal auf. Mal im ersten Bild aus, was „NICHT (groß UND rot)“ meint, und im zweiten, was „NICHT groß ODER NICHT rot“ meint. Vergleich die beiden Bilder Feld für Feld. Probier dasselbe mit „NICHT (groß ODER rot)“ und „NICHT groß UND NICHT rot“.
-6. Stell dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf aus deiner Dose darin? Dürfte einer darin liegen, wenn die Regel „Jeder große Knopf ist rot“ gilt? Und meint der Satz „groß ODER rot“ dieses Feld?
+6. Stell dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf darin? Dürfte einer darin liegen, wenn die Regel „Jeder große Knopf ist rot“ gilt? Und meint der Satz „groß ODER rot“ dieses Feld? Was verraten dir die ersten beiden Antworten zusammen?
 7. Mit einem Erwachsenen: Ein geschlossener Schalter ist 1, ein offener 0. Baut zwei Stromkreise. Im ersten soll das Lämpchen genau dann leuchten, wenn beide Schalter geschlossen sind. Im zweiten soll es genau dann leuchten, wenn mindestens einer geschlossen ist. Probiert jedes Mal alle vier Schalterstellungen aus.
 
-**Sicherheitsregeln für Aufgabe 7:** Nur mit der Flachbatterie, nie an der Steckdose. Jeder Weg, auf dem Strom fließen kann, muss durch das Lämpchen führen. Die beiden Pole der Batterie dürfen nie direkt miteinander verbunden werden, sonst werden Kabel und Batterie heiß. Vor jedem Umbau wird die Batterie abgeklemmt, und ein Erwachsener prüft den Aufbau, bevor sie wieder angeschlossen wird.
+**Sicherheitshinweise für Aufgabe 7:** Nur mit der Flachbatterie, nie an der Steckdose. Jeder Weg, auf dem Strom fließen kann, muss durch das Lämpchen führen. Die beiden Pole der Batterie dürfen nie direkt miteinander verbunden werden, sonst werden Kabel und Batterie heiß. Vor jedem Umbau wird die Batterie abgeklemmt, und ein Erwachsener prüft den Aufbau, bevor sie wieder angeschlossen wird.
 
 Wenn eine Antwort anders ist als unsere Lösung, kann sie trotzdem richtig sein. Frag nach, wie das Kind darauf gekommen ist.
 
@@ -224,16 +224,18 @@ Diese Station verbindet die Unterscheidungen aus Station 0. Ihre wichtigste Bots
 ### Die Mathematik dahinter
 
 - **Drei Wahrheitsfunktionen.** In der klassischen Aussagenlogik ist „A und B“ genau dann wahr, wenn beide wahr sind, „A oder B“ genau dann, wenn mindestens eines wahr ist, und „nicht A“ genau dann, wenn A falsch ist. Mit den Folien heißt das: „groß UND rot“ ist doppelt bedeckt, „groß ODER rot“ mindestens einfach.
-- **Verneinung braucht einen Bezug.** Bei NICHT muss man sagen, was verneint wird. „NICHT groß“ meint die zwei Felder ohne gelbe Folie, auch wenn auf einem davon die grüne liegt. Ganz unbedeckt ist nur das eine Feld „NICHT (groß ODER rot)“. Außerdem heißt „nicht groß“ nur deshalb „klein“, weil wir genau zwei Größen vereinbart haben. Allgemein meint NICHT alle übrigen Fälle in der Menge, über die wir gerade sprechen. In der klassischen Logik ist „nicht nicht A“ dasselbe wie A.
+- **Verneinung braucht einen Bezug.** Bei NICHT muss man sagen, was verneint wird. „NICHT groß“ meint die zwei Felder ohne gelbe Folie, auch wenn auf einem davon die grüne liegt. Ganz unbedeckt ist nur das eine Feld „NICHT (groß ODER rot)“. Außerdem heißt „nicht groß“ nur deshalb „klein“, weil wir vereinbart haben, dass jeder Knopf entweder groß oder klein ist. Allgemein meint NICHT alle übrigen Fälle in der Menge, über die wir gerade sprechen. In der klassischen Logik ist „nicht nicht A“ dasselbe wie A.
 - **Einschließendes und ausschließendes Oder.** Das logische ODER schließt „beides“ ein. Das ausschließende „entweder … oder“ bedeutet „mindestens eines, aber nicht beides“, also (A ∨ B) ∧ ¬(A ∧ B). „Nicht beides“ allein reicht nicht, denn das wäre auch bei „keins“ erfüllt. Mit den Folien sind es die einfach bedeckten Felder. In der Informatik heißt diese Verknüpfung XOR.
-- **ODER umfasst UND.** Das doppelt bedeckte Feld gehört immer zu den bedeckten. Beim Aufsteh-Spiel stehen bei ODER deshalb nie weniger auf als bei UND. Gleich viele sind es, wenn niemand genau eine der beiden Eigenschaften hat. Beides gilt nur, solange dieselben Personen mit denselben Karten mitspielen. Wer zwischen den Runden etwas isst und die Socken auszieht, kann das Ergebnis umdrehen.
-- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ein Feld kann leer sein, verboten sein oder von einem Satz nicht gemeint sein, und das sind drei verschiedene Dinge:
+- **ODER umfasst UND.** Das doppelt bedeckte Feld gehört immer zu den bedeckten. Beim Aufsteh-Spiel stehen bei ODER deshalb nie weniger auf als bei UND. Gleich viele sind es, wenn niemand genau eine der beiden Eigenschaften hat. Beides gilt nur, solange dieselben Personen mit denselben Karten mitspielen. Wer zwischen den Runden seine Karten austauscht, kann das Ergebnis umdrehen.
+- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ob ein Feld leer ist, ob eine Regel es verbietet und ob ein Satz es meint, sind drei verschiedene Fragen. Jede wird für sich beantwortet:
 
-  | Station | Frage an das Feld | Beispiel „groß und blau“ |
+  | Station | Frage an das Feld | Beispiel „groß und blau“ in Adas Aufbau |
   |---|---|---|
-  | 0 | Liegt etwas darin? | hängt von der Dose ab |
+  | 0 | Liegt etwas darin? | Ja, ein großer blauer Knopf. |
   | 1 | Erlaubt die Regel, dass etwas darin liegt? | Die Regel „Jeder große Knopf ist rot“ verbietet es. |
   | 2 | Meint der Satz dieses Feld? | „groß ODER rot“ meint es, „groß UND rot“ nicht. |
+
+  Weil dort trotzdem ein Knopf liegt, stimmt die Regel für Adas Dose nicht. Beim Formkarten-Stapel in Station 1 dagegen war das Feld „rot, aber eckig“ leer und verboten, und dort stimmte die Regel.
 
 - **Die Regeln von De Morgan.** „Nicht (A und B)“ meint dieselben Felder wie „nicht A oder nicht B“, und „nicht (A oder B)“ dieselben wie „nicht A und nicht B“. Benannt sind sie nach dem Mathematiker Augustus De Morgan aus dem 19. Jahrhundert. Weil es nur vier Felder gibt, ist der Vergleich Feld für Feld ein vollständiger Beweis. Abzählen genügt nicht: „Groß oder rot“ und „nicht (groß und rot)“ meinen je drei Felder, aber verschiedene.
 - **Schalter als Modell.** Zwei Schalter in Reihe lassen Strom nur durch, wenn beide geschlossen sind, das ist UND. Elektrisch parallel genügt einer, das ist ODER. Das ist ein Funktionsmodell. In Computerchips bilden Transistoren elektronische Logikgatter, aus denen größere Schaltungen gebaut werden. Eine KI wie Bit ist ein Programm, das auf solcher Hardware läuft.
@@ -245,21 +247,21 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 ### Warum so: der Forschungsgrund
 
 - **Kinder verstehen „oder“ manchmal wie „und“, aber nicht immer.** Singh und Kollegen (2016) ließen englischsprachige Kinder aus Ottawa zwischen 3;9 und 6;4 Jahren beurteilen, ob eine Handpuppe einen „oder“-Satz zu einem Bild richtig verwendet. Viele Kinder hielten den Satz vor allem dann für richtig, wenn beides zutraf. Erwachsene hielten ihn in beiden Fällen meist für richtig. Die Hauptanalyse umfasste nur jene 31 von 56 Kindern, die mindestens 16 von 20 Kontrollfragen zu „und“ richtig beantwortet hatten. Mit allen 56 Kindern fielen die Ergebnisse ähnlich aus. Einen Zusammenhang mit dem Alter fanden die Autoren nicht. Sie erklären das Muster mit einem eigenen Modell, nach dem Kinder die einschließende Bedeutung kennen, den Satz aber anders verstärken als Erwachsene. Das ist ihr Vorschlag, kein gesicherter Konsens.
-- **Bei deutschsprachigen Kindern war die UND-Lesart in einer Studie selten.** Sauerland und Yatsushiro (2018) ließen Berliner Kinder beurteilen, ob die Vorhersage einer Handpuppe zum Ende einer Geschichte passt. In der Gruppe der Vier- bis Sechsjährigen galten einfache „oder“-Sätze in 73 Prozent der Antworten als passend, wenn nur eines zutraf, und in 68 Prozent, wenn beides zutraf. Am häufigsten war bei ihnen die Lesart „eins oder beides“. Der UND-Lesart ordnet die Studie nur zwei Kinder dieser Gruppe zu.
+- **In einer deutschen Studie ließen Kinder „oder“ meist auch gelten, wenn nur eines zutraf.** Sauerland und Yatsushiro (2018) ließen Berliner Kinder beurteilen, ob die Vorhersage einer Handpuppe zum Ende einer Geschichte passt. In der Gruppe der Vier- bis Sechsjährigen galten einfache „oder“-Sätze in 73 Prozent der Antworten als passend, wenn nur eines zutraf, und in 68 Prozent, wenn beides zutraf. Wer „oder“ wie „und“ versteht, hätte den ersten Fall abgelehnt.
 - **Mit klarerem Kontext verschwindet die UND-Lesart oft.** Skordos und Kollegen (2020) fanden das Muster bei englischsprachigen Vorschulkindern zunächst wieder, doch in Situationen, in denen klarer war, worauf die sprechende Person hinauswollte, verschwand es fast ganz. Bei rumänischsprachigen Kindern (Bleotu und Kollegen 2025) wurden die UND-Antworten seltener, sobald weitere, nicht genannte Gegenstände zu sehen waren, blieben bei einer bestimmten Form des „oder“ aber häufiger. Ergebnisse hängen also von Sprache, Situation und Aufgabe ab.
-- **Was daraus für die Station folgt.** Adas erste Antwort ist eine mögliche Lesart, keine Entwicklungsstufe, und bei deutschsprachigen Kindern nach dieser Studie nicht die übliche. Sagt dein Kind gleich „Ja“, dann halt als Nächstes einen großen roten Knopf hoch: Stimmt „groß oder rot“ auch, wenn beides zutrifft? So kommt ihr zur selben Frage, was „oder“ heißen soll. Das Rätsel verlangt wie die Studien ein Urteil über einen Satz und keinen Handgriff, denn bei Handlungsaufträgen zeigt sich die UND-Lesart laut Singh und Kollegen weniger deutlich. Unser Knopfrätsel selbst ist nicht geprüft.
+- **Was daraus für die Station folgt.** Adas erste Antwort ist eine mögliche Lesart, keine Entwicklungsstufe, und bei deutschsprachigen Kindern nach dieser Studie nicht die übliche. Ob dein Kind Ja oder Nein sagt: Halt danach auch einen kleinen roten und einen großen roten Knopf hoch. Erst mehrere Antworten zusammen zeigen, wie es „oder“ versteht. Ein einzelnes Nein kann auch heißen, dass es nur auf die Farbe geachtet hat. Das Rätsel verlangt wie die Studien ein Urteil über einen Satz und keinen Handgriff, denn bei Handlungsaufträgen zeigt sich die UND-Lesart laut Singh und Kollegen weniger deutlich. Unser Knopfrätsel selbst ist nicht geprüft.
 - **Ja-Nein-Frage oder Auswahlfrage.** „Magst du Kuchen oder Eis?“ kann fragen, ob man überhaupt eines davon möchte, oder dazu auffordern, eines auszuwählen. Biezma und Rawlins (2012) beschreiben für das Englische, dass vor allem die Satzmelodie am Ende die beiden unterscheidet: Fällt sie, ist eine Auswahl gemeint, steigt sie, eine Ja-Nein-Frage. Bits „Ja“ ist der alte Logikerwitz dazu. Mamas Frage war eine Auswahlfrage, und daraus folgt noch nicht, wie Erwachsene „oder“ in Aussagesätzen verstehen.
 - **Folien, Karten und Tabellen** sind unsere Umsetzung von „Greifen, sehen, schreiben“ aus Station 0. Die Folien hat ChatGPT als Gegenleser vorgeschlagen, ausprobiert sind sie noch nicht. Die Zeichen ∧, ∨ und ¬ sind nur ein Angebot für Große. Die Gründe für Irrtumsleiter, „Erklär es Bit“ und den Umgang mit Fehlern stehen in Station 0.
 
 ### Lösungen
 
-- Rückblick: Ein Feld kann leer sein, weil gerade nichts Passendes da ist oder weil eine Regel es verbietet. Die Wetterregel verbietet „Regen, aber trocken“.
-- Schanzentest 1: „Klein UND blau“ meint ein Feld, nämlich „klein und blau“. „Klein ODER blau“ meint drei Felder, alle außer „groß und rot“.
+- Rückblick: Ins leere Fach durfte etwas hinein, es lag nur gerade nichts darin. Ins verbotene Feld darf nichts hinein, solange die Regel gilt. Die Wetterregel verbietet „Regen, aber trocken“.
+- Schanzentest 1: „Klein UND blau“ meint ein Feld, nämlich „klein und blau“. „Klein ODER blau“ meint drei Felder, alle außer „groß und rot“. „NICHT klein“ meint die beiden linken Felder, dort, wo jetzt die gelbe Folie fehlt.
 - Schanzentest 2: Nein. Wer bei UND aufsteht, dessen Karten zeigen beides, also auch mindestens eines. Er steht bei ODER ebenfalls auf.
 - Schanzentest 3: Bei „Dieser Knopf ist groß“ zeigt sie „Nein“, bei „Dieser Knopf ist NICHT groß“ zeigt sie „Ja“.
 - Für Große 4: „klein und blau“, denn da stimmt nur klein, und „groß und rot“, denn da stimmt nur rot. Bei „klein und rot“ stimmt beides, bei „groß und blau“ keines.
 - Für Große 5: Im ersten Paar sind beide Male dieselben drei Felder ausgemalt, alle außer „groß und rot“. Im zweiten Paar ist beide Male nur „klein und blau“ ausgemalt. Das sind die beiden Regeln von De Morgan.
-- Für Große 6: Die erste Antwort hängt von deiner Dose ab. Die zweite ist Nein, denn „groß, aber nicht rot“ ist genau das verbotene Feld. Die dritte ist Ja, denn groß genügt.
+- Für Große 6: Ja, denn in jedem Feld liegt ein passender Knopf. Nein, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für diese Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel.
 - Für Große 7: Für UND liegen die Schalter in Reihe: Batterie, Schalter 1, Schalter 2, Lämpchen und zurück zur Batterie. Für ODER liegen sie elektrisch parallel: Sie bilden zwei getrennte Wege zwischen denselben zwei Punkten, und von dort führt der Strom durch das Lämpchen zurück zur Batterie. In der Reihenfolge 00, 01, 10, 11 leuchtet das Lämpchen bei UND nur bei 11, bei ODER bei 01, 10 und 11.
 
 ### Quellen
@@ -267,14 +269,14 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 In Klammern steht, was uns davon wirklich vorlag.
 
 - Raj Singh, Ken Wexler, Andrea Astle-Rahim, Deepthi Kamawar & Danny Fox (2016): [Children interpret disjunction as conjunction: Consequences for theories of implicature and child development](https://carleton.ca/singhr/wp-content/uploads/Disjunction-Acquisition-2016-Final.pdf). *Natural Language Semantics* 24, 305–352. [doi:10.1007/s11050-016-9126-3](https://doi.org/10.1007/s11050-016-9126-3) (Manuskript im Volltext)
-- Uli Sauerland & Kazuko Yatsushiro (2018): [The Acquisition of Disjunctions: Evidence from German Children](https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/view/184). *Proceedings of Sinn und Bedeutung* 21(2), 1065–1072. (Volltext)
+- Uli Sauerland & Kazuko Yatsushiro (2018): [The Acquisition of Disjunctions: Evidence from German Children](https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/view/184). *Proceedings of Sinn und Bedeutung* 21(2), 1065–1072. (Volltext; Alters- und Gruppenangaben sind in der Studie nicht ganz einheitlich)
 - Dimitrios Skordos, Roman Feiman, Alan Bale & David Barner (2020): [Do Children Interpret ‘or’ Conjunctively?](https://academic.oup.com/jos/article-abstract/37/2/247/5802760) *Journal of Semantics* 37(2), 247–267. (Zusammenfassung)
 - Adina Camelia Bleotu und Kollegen (2025): [Children interpret some disjunctions conjunctively: Evidence from child Romanian](https://academic.oup.com/jos/article/42/4/447/8377858). *Journal of Semantics* 42(4), 447–488. (Volltext, zum Teil gelesen)
 - María Biezma & Kyle Rawlins (2012): [Responding to alternative and polar questions](https://mariabiezma.com/wp-content/uploads/2012/10/biezmarawlinsquestions.pdf). *Linguistics and Philosophy* 35(5), 361–406. (Manuskript, zum Teil gelesen)
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, doppelte Verneinung und De Morgan. (Volltext)
 - Cornell University, CS 3410: [From Transistors to Logic Gates and Logic Circuits](https://www.cs.cornell.edu/courses/cs3410/2019sp/schedule/slides/02-gates-notes.pdf) (Vorlesungsunterlagen)
 
-**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `5a40773`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `d88d84f`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 

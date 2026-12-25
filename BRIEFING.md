@@ -34,9 +34,10 @@ Zwei rote Fäden laufen durch alles:
 Sie gelten in allen Stationen, damit das Fundament überall dasselbe bleibt:
 
 - **Ja und Nein:** Ja ist 1, Nein ist 0. Die Fragen behalten ihre Reihenfolge.
-- **Vier-Felder-Blatt:** Die erste Frage entscheidet über links (Ja) und rechts (Nein), die zweite über oben (Ja) und unten (Nein).
-- **Drei Fragen an ein Feld:** Liegt etwas darin? Erlaubt die Regel, dass etwas darin liegt? Meint der Satz dieses Feld? Leer, verboten und nicht gemeint sind drei verschiedene Dinge.
-- **Regeln:** Zu jeder Regel gehört, für welche Fälle sie gelten soll. Im Spiel gilt sie, bis wir sie ausdrücklich prüfen.
+- **Eindeutige Antworten:** Jedes Ding im Spiel hat auf jede Frage genau eine Antwort, Ja oder Nein. Was nicht eindeutig passt, kommt vorher aus dem Spiel.
+- **Vier-Felder-Blatt:** Die erste Frage entscheidet über links (Ja) und rechts (Nein), die zweite über oben (Ja) und unten (Nein). Bei einer Wenn-dann-Regel ist der Wenn-Teil die erste Frage.
+- **Drei Fragen an ein Feld:** Liegt etwas darin? Erlaubt eine bestimmte Regel, dass etwas darin liegt? Meint ein bestimmter Satz dieses Feld? Jede Frage wird für sich beantwortet. Ein Feld kann zum Beispiel zugleich leer, verboten und nicht gemeint sein.
+- **Regeln:** Spricht eine Station von einer Regel wie „Jede rote Karte ist rund“, ist das eine Behauptung darüber, wie die Fälle sind, keine Vorschrift. Zu jeder Regel gehört, für welche Fälle sie gelten soll. Im Spiel gilt sie, bis wir sie ausdrücklich prüfen.
 - **ODER** heißt im Spiel mindestens eins, also auch beides. Genau eins heißt „entweder … oder“.
 - **NICHT** braucht immer einen Bezug: Was wird verneint?
 

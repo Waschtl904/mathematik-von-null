@@ -6,7 +6,7 @@
 
 Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Spur.
 
-**Das reicht für heute:** Dein Kind ordnet zu einer vereinbarten Frage jeden Knopf richtig ein und zeigt, wie eine neue Frage ein Fach in zwei teilt. Alles andere ist Zugabe.
+**Das reicht für heute:** Dein Kind ordnet zu einer vereinbarten Frage ein paar Knöpfe richtig ein, für den Anfang genügen vier, und zeigt, wie eine neue Frage ein Fach in zwei teilt. Alles andere ist Zugabe.
 
 ## Was du brauchst
 
@@ -16,7 +16,7 @@ Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unters
 - ein Stück Pappe mit Löchern als Sieb: Die kleinen Knöpfe passen durch, die großen nicht
 - Papier und Stifte
 
-**Vorher vereinbaren:** In unserer Dose ist jeder Knopf groß oder klein, rot oder blau, und er hat zwei oder vier Löcher. Knöpfe, bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts.
+**Vorher vereinbaren:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts.
 
 **Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei.
 
@@ -37,7 +37,7 @@ Ada sitzt am Küchentisch. Vor ihr steht eine Dose voller Knöpfe, daneben zwei 
 
 „Das darfst du bestimmen“, sagt Bit. „Denk dir eine Frage aus, auf die jeder Knopf mit Ja oder Nein antwortet. Wer Ja sagt, kommt in die linke Schachtel. Wer Nein sagt, in die rechte.“
 
-> **Rätsel für dich:** Welche Frage würdest du den Knöpfen stellen? Probier es aus, bevor du weiterliest.
+> **Rätsel für dich:** Welche Frage würdest du den Knöpfen stellen? Sag es, bevor du weiterliest.
 
 Ada überlegt. Dann nimmt sie den ersten Knopf. „Bist du groß?“ Er ist groß. Links. Der nächste ist klein. Rechts.
 
@@ -59,9 +59,9 @@ Ada lacht. „Das ist doch nicht sortiert! Die kleinen haben Nein gesagt, die ge
 
 „Oh“, sagt Bit. „Das merk ich mir.“
 
-Dann suchen die beiden nach echten Abkürzungen. Ada nimmt beide Hände, links einen Knopf, rechts einen Knopf. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe. Die kleinen Knöpfe fallen durch die Löcher, die großen bleiben liegen.
+Dann suchen die beiden nach echten Abkürzungen. Ada nimmt beide Hände, links einen Knopf, rechts einen Knopf. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe und hält es über die rechte Schachtel. Sie rüttelt, bis alle kleinen Knöpfe durch die Löcher gefallen sind. Die großen bleiben liegen, und Ada kippt sie in die linke Schachtel.
 
-„Das Sieb sortiert ja ganz allein!“, staunt Bit. „Es muss die Knöpfe gar nicht anschauen.“
+„Das Sieb trennt ja ganz allein!“, staunt Bit. „Es muss die Knöpfe gar nicht anschauen.“
 
 „Stimmt“, sagt Ada. „Aber jeder Knopf muss einmal über die Löcher. Keiner darf ausgelassen werden.“
 
@@ -81,7 +81,7 @@ Ada stellt in jede Schachtel quer eine Pappwand. Jetzt hat jede Schachtel hinten
 
 Ada rechnet. „Erst zwei Fächer, dann vier. Dann sind es jetzt sechs!“
 
-> **Rätsel für dich:** Stimmt das? Bau es nach, bevor du weiterliest.
+> **Rätsel für dich:** Stimmt das? Sag, was du meinst, bevor du weiterliest. Nachbauen könnt ihr es danach gemeinsam.
 
 Ada baut. In jedes Fach stellt sie noch eine Wand. Dann zählt sie: acht.
 
@@ -174,7 +174,7 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Bauen, Zeigen und Zählen sind dabei erlaubt.
 
 1. Bit stellt noch eine vierte Frage: „Glänzt du?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
-2. Welche von Adas Fragen kann man mit geschlossenen Augen beantworten, welche nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
+2. Welche von Adas Fragen kannst du bei deinen Knöpfen mit geschlossenen Augen beantworten, welche nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
 
 **Für Große**, wenn Zahlen schon Spaß machen:
 
@@ -202,8 +202,8 @@ Kleists Zweizeiler ist eine literarische Pointe, kein Lerngesetz. Er erinnert un
 
 - **Die Unterscheidung als Anfang.** Wir wählen die Unterscheidung als Ausgangspunkt dieses Lernwegs: Etwas gehört dazu oder nicht. Aus ihr werden später Wahrheitswerte (wahr oder falsch), Mengen (drin oder draußen) und Binärziffern (1 oder 0). Einen verwandten formalen Zugang wählt George Spencer-Brown in *Laws of Form* (1969): Er setzt die Idee der Unterscheidung an den Anfang und baut daraus einen Kalkül. Das ist kein Beleg für einen kleinsten Baustein des Denkens, sondern eine Entscheidung für einen Anfang.
 - **Sortieren heißt zuordnen.** Es genügt nicht, dass in jeder Schachtel gleichartige Knöpfe liegen, denn das wäre auch bei vertauschten Schachteln der Fall. Sortiert ist erst, wenn jeder Knopf in dem Fach liegt, das zu seinen Antworten gehört. Deshalb hängt es von der Frage ab, ob etwas sortiert ist.
-- **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen gibt es 2ⁿ mögliche Antwortfolgen, also 2ⁿ Fächer. Manche davon können leer bleiben. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 leer. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Aus 1 0 1 und 0 0 0 werden 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
-- **Jeder Knopf kommt an die Reihe.** Kennt man die Antworten nicht, muss man jeden Knopf berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann sparen zwei Hände oder ein Sieb zwar Zeit, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man sie nur mit Vorwissen, das die Antwort schon festlegt: Wer sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen, die Größe aber schon.
+- **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen kann man 2ⁿ Antwortfolgen aufschreiben, also gibt es 2ⁿ Fächer. Manche davon bleiben leer, weil gerade kein passender Knopf da ist, wie Adas Fach 0 1 1. Andere können gar nicht belegt sein, weil ihre Antworten nicht zusammenpassen: Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 immer leer. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Aus 1 0 1 und 0 0 0 werden 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
+- **Jeder Knopf kommt an die Reihe.** Kennt man die Antworten nicht, muss man jeden Knopf berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann sparen zwei Hände oder ein Sieb zwar Zeit, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man eine Prüfung nur, wenn ihre Antwort schon aus dem folgt, was man vorher wusste oder bei früheren Prüfungen erfahren hat. Wer zum Beispiel sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen, die Größe aber schon.
 - **Trennen und Neues erfahren sind zweierlei.** „Bist du ein Knopf?“ trennt nichts, und wir erfahren auch nichts Neues, denn die Antwort kannten wir vorher. Sagen dagegen alle Knöpfe auf „Bist du rot?“ Ja, wird ebenfalls nichts getrennt. Aber wer das vorher nicht wusste, hat etwas über die Dose gelernt.
 - **Bit: Ziffer und Maß.** Eine Binärziffer, kurz Bit, kann 0 oder 1 sein. Bit ist außerdem eine Maßeinheit für Information. Genau ein Bit liefert zum Beispiel die Antwort auf eine Ja-Nein-Frage, bei der vorher beide Antworten gleich wahrscheinlich waren. Sind sie es nicht, liefert die Antwort im Durchschnitt weniger. Bekannt wurde das Wort 1948 durch Claude Shannons Informationstheorie, und Shannon schrieb es selbst John W. Tukey zu.
 - **Ein Ausblick auf P vs NP.** Hier begegnet Ada zum ersten Mal der Frage nach Aufwand und Abkürzungen. P vs NP stellt diese Frage viel schärfer: Lässt sich jede Aufgabe, deren Lösung man schnell überprüfen kann, auch schnell lösen? Das kommt erst im Flug.
@@ -214,7 +214,7 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 
 ### Warum so: der Forschungsgrund
 
-- **Greifen, sehen, schreiben.** Jerome Bruner (1966) beschrieb drei Darstellungsformen: handelnd, bildhaft und symbolisch. Die Reihenfolge Knöpfe, Baum, Zeichen ist bei uns eine Faustregel, keine starre Vorschrift. Uns sind die Übergänge in beide Richtungen wichtig, vom Knopf zum Baum und vom Baum zurück zum Knopf.
+- **Greifen, sehen, schreiben.** Jerome Bruner (1966) beschrieb drei Darstellungsformen: handelnd, bildhaft und symbolisch. Diese Reihenfolge hielt er für den üblichen Weg der Entwicklung. Er ließ aber zu, dass Lernende, die schon sicher mit Zeichen umgehen, die ersten beiden Formen überspringen, und warnte, dass ihnen dann Bilder fehlen, auf die sie zurückgreifen könnten, wenn die Zeichen nicht weiterhelfen. Die Reihenfolge Knöpfe, Baum, Zeichen ist deshalb bei uns eine Faustregel, keine starre Vorschrift. Uns sind die Übergänge in beide Richtungen wichtig, vom Knopf zum Baum und vom Baum zurück zum Knopf.
 - **Rätsel zuerst, bei den Jüngsten nur ganz kurz.** Eine Metaanalyse über 53 Studien fand insgesamt einen Vorteil, wenn Lernende erst probieren und danach die Erklärung bekommen. Bei Kindern der 2. bis 5. Klasse zeigten die Ergebnisse aber in die andere Richtung, zugunsten von „erst erklären, dann Aufgaben lösen“. Vorschulkinder kommen in der Zusammenfassung der Studie nicht vor. Für Ada ist das Rätsel deshalb nur eine Einladung von wenigen Sekunden, und die Hilfe folgt sofort. Das ist unsere didaktische Entscheidung, kein belegter Effekt.
 - **Der eingeplante Irrtum.** Hascher und Hagenauer betonen, dass es nicht reicht, niemanden bloßzustellen. Einen Fehler zu übergehen, nennen sie „ebenso wenig zielführend“. Nötig sind drei Schritte, die auf Oser und Kollegen (1999) zurückgehen: verstehen, was falsch war, klären, warum es passiert ist, und die richtige Lösung erarbeiten. Die Irrtumsleiter ist unsere Umsetzung davon. Die Untersuchung im selben Text befragte 72 Schülerinnen und Schüler ab der 3. Klasse. Sie prüft weder unsere Leiter noch Fünfjährige.
 - **Erklär es Bit.** In einer Studie mit Achtklässlern verbrachten Lernende mehr Zeit mit dem Lernen, wenn sie es für eine Computerfigur taten, der sie etwas beibrachten, als wenn sie es für sich taten. Sie lernten dabei auch mehr, besonders die Leistungsschwächeren. Eine zweite Studie mit Fünftklässlern fand wieder mehr Lernzeit und ging der Frage nach, woran das liegt. Die Figur war ein interaktives Programm, das mit dem Gelernten Schlüsse zog. Dass es bei Fünfjährigen mit einer Geschichtenfigur oder einem Kuscheltier ähnlich wirkt, ist unsere Vermutung.
@@ -224,7 +224,7 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 
 - Rätsel für Große: In Fach 0 1 1 gehört die Sorte klein, rot, vier Löcher, in Fach 0 0 0 die Sorte klein, blau, zwei Löcher. In Adas Dose ist Fach 0 1 1 leer.
 - Schanzentest 1: In jedes Fach kommt eine neue Wand, aus jedem Fach werden zwei. Die Fächer verdoppeln sich.
-- Schanzentest 2: Groß oder klein und die Löcher spürt man mit den Fingern, die Farbe nicht. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
+- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Bei anderen Knöpfen kann das anders sein, zum Beispiel wenn alle roten rau und alle blauen glatt sind. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
 - Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben.
 - Für Große 4: fünf Fragen, denn 2, 4, 8, 16, 32.
 
@@ -233,15 +233,17 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 In Klammern steht, was uns davon wirklich vorlag.
 
 - Ricarda Schmidt: [Macht und Ohnmacht der Erziehung. Kleist im Kontext von Wieland und Schiller](https://ore.exeter.ac.uk/rest/bitstreams/193720/retrieve), mit Kleists Epigramm (Volltext)
-- Jerome S. Bruner (1966): *Toward a Theory of Instruction*. Harvard University Press. (nur ein Auszug)
-- George Spencer-Brown (1969): *Laws of Form*. London: Allen & Unwin. (späterer Nachdruck)
+- Jerome S. Bruner (1966): *Toward a Theory of Instruction*. Harvard University Press. ([Auszug S. 49–53 bei New Learning Online](https://newlearningonline.com/new-learning/chapter-8/synthesis-more-recent-times/bruners-theory-of-instruction))
+- Y. H. Leong, W. K. Ho & L. P. Cheng (2015): [Concrete-Pictorial-Abstract: Surveying its origins and charting its future](https://math.nie.edu.sg/ame/matheduc/tme/tmeV16_1/TME16_1.pdf). *The Mathematics Educator* 16(1), 1–18. Darin Bruners Hinweis zum Überspringen. (Volltext)
+- George Spencer-Brown (1969): *Laws of Form*. London: Allen & Unwin. (nicht selbst eingesehen, beschrieben bei Kauffman)
+- Louis H. Kauffman: [Laws of Form – An Exploration in Mathematics and Foundations](https://homepages.math.uic.edu/~kauffman/Laws.pdf). Entwurf, University of Illinois at Chicago, ohne Jahr. (Volltext)
 - Claude E. Shannon (1948): A Mathematical Theory of Communication. *Bell System Technical Journal* 27, 379–423 und 623–656. (Volltext)
 - Tanmay Sinha & Manu Kapur (2021): [When Problem Solving Followed by Instruction Works: Evidence for Productive Failure](https://journals.sagepub.com/doi/10.3102/00346543211019105). *Review of Educational Research* 91(5), 761–798. (Zusammenfassung, auch bei [ERIC](https://eric.ed.gov/?id=EJ1308129))
 - Tina Hascher & Gerda Hagenauer (2010): [Lernen aus Fehlern](https://schul-in.ch/wp-content/uploads/sites/344/2023/10/Hascher_Hagenauer_Lernen_aus_Fehlern.pdf). In: Spiel u. a. (Hrsg.), *Bildungspsychologie*, Hogrefe, S. 377–381. (Volltext)
 - Catherine C. Chase, Doris B. Chin, Marily A. Oppezzo & Daniel L. Schwartz (2009): [Teachable Agents and the Protégé Effect: Increasing the Effort Towards Learning](https://link.springer.com/article/10.1007/s10956-009-9180-4). *Journal of Science Education and Technology* 18, 334–352. (Zusammenfassung)
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 
-**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `5a40773`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `d88d84f`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
