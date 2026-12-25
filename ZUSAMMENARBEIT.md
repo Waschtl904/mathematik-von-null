@@ -63,7 +63,7 @@ Regeln:
 - Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
 - Schreib die Geschichte nicht um, mach nur Vorschläge.
 - Antworte als Tabelle mit den Spalten Stelle, Schwere, Problem, Vorschlag, Beleg. Schwere A heißt falsch oder widersprüchlich, B missverständlich, C Verbesserungsvorschlag.
-- Höchstens zehn Zeilen, die schwersten zuerst. Findest du weniger, schreib weniger.
+- Nenne alles, was du findest, die schwersten zuerst. Findest du nichts, schreib das ausdrücklich.
 - Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
 ```
 
@@ -87,7 +87,7 @@ Regeln:
 - Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
 - Schreib die Geschichte nicht um, mach nur Vorschläge.
 - Antworte als Tabelle mit den Spalten Stelle, Schwere, Problem, Vorschlag, Beleg. Schwere A heißt falsch oder widersprüchlich, B missverständlich, C Verbesserungsvorschlag.
-- Höchstens zehn Zeilen, die schwersten zuerst. Findest du weniger, schreib weniger.
+- Nenne alles, was du findest, die schwersten zuerst. Findest du nichts, schreib das ausdrücklich.
 - Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
 ```
 
@@ -135,3 +135,4 @@ Regeln:
 | 25.12.2026 | Station 0 „Die Unterscheidung“ ist das Muster für alle Stationen. | An ihr wird der Rhythmus jeder Station erprobt. |
 | 25.12.2026 | Wir arbeiten zu viert mit festen Rollen nach diesen Spielregeln. | Damit sich alle gegenseitig beflügeln, statt sich zu bremsen. |
 | 25.12.2026 | Die Stationen 0 bis 2 werden gemeinsam noch einmal streng gegengeprüft. | Das Fundament muss stimmen, auf dem wir aufbauen. |
+| 25.12.2026 | Das Fundament steht erst, wenn kein A, kein B und kein C mehr zu finden ist, egal, wie lange wir dafür brauchen. Daran messen wir es: Beide Gegenleser finden zweimal hintereinander, jeweils in einem neuen Chat und an derselben unveränderten Fassung, nichts mehr, was nicht schon entschieden ist. | Auf den ersten drei Stationen baut alles Weitere auf. |
