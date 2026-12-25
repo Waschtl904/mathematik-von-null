@@ -1,0 +1,63 @@
+# Briefing für KIs, die mitarbeiten
+
+Willkommen! Bitte lies dieses Briefing, bevor du etwas zum Projekt beiträgst. Es ist kurz. Wie wir zusammenarbeiten, steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md).
+
+## Worum es geht
+
+„Mathematik von Null“ ist ein Lernprojekt vom ersten Gedanken der Logik bis zu P vs NP. Der Traum dahinter: Menschen sollen KI besser verstehen und KI die Menschen, mit Mathematik und Informatik als gemeinsamer Sprache. Das Ziel ist nicht Wissen, sondern Verstehen. Wer die Stationen durchläuft, soll sich die Formeln für einen Mathetest selbst herleiten können.
+
+Das Bild dafür ist eine Sprungschanze: Nur wer ganz unten anfängt, kann weit fliegen. Unsere Faustregel lautet: **Wir irren uns empor.**
+
+## Die Figuren
+
+- **Ada** ist eine erdachte Tochter (Arbeitsname). Sie wächst mit dem Stoff, und ihr Alter zeigt, wo auf der Schanze sie gerade ist: etwa fünf ganz unten, etwa achtzehn im Flug.
+- **Bit** ist eine kleine KI ohne Hände, die mit Ada lernt. Beide irren sich, aber verschieden: Ada aus Bauchgefühl, Bit, weil es alles wörtlich nimmt. Genau dort, wo Menschensprache und Maschinenlogik auseinandergehen, lernen die beiden voneinander.
+
+## Die Schanze
+
+Ein Vorschlag, der sich noch ändern wird:
+
+| Abschnitt | Ada | Stationen |
+|---|---|---|
+| Ganz unten | 5–7 | 0 Die Unterscheidung · 1 Der Pfeil · 2 UND, ODER, NICHT · 3 Zählen · 4 Plus und Mal |
+| Die Spur | 8–12 | 5 Mengen · 6 Domino · 7 Wahrheitstafeln · 8 Formen und Flächen · 9 Buchstaben statt Zahlen · 10 Funktionen |
+| Absprung | 13–16 | 11 Beweisen · 12 Algorithmen · 13 Logikgatter · 14 Turingmaschine · 15 Wie lernt eine KI? · 16 Lean |
+| Flug | 16–18 | 17 Schritte zählen · 18 Prüfen oder lösen? · 19 Pfeile zwischen Problemen · 20 P vs NP · Finale: Vertrauen |
+
+Zwei rote Fäden laufen durch alles:
+
+- **Faden 1, die Unterscheidung:** ja oder nein → 2ⁿ Möglichkeiten → Durchprobieren explodiert → P vs NP
+- **Faden 2, der Pfeil:** wenn … dann → wird zu → Rechenschritt → Reduktion → P vs NP
+
+## Der Rhythmus jeder Station
+
+1. **Rückblick:** zwei, drei Fragen aus früheren Stationen
+2. **Rätsel zuerst:** kurz knobeln, dann klar erklären
+3. **Greifen, sehen, schreiben:** erst mit den Händen, dann im Bild, dann in Zeichen
+4. **Selbst finden:** Keine Regel bekommt einen Namen, bevor Ada sie entdeckt hat.
+5. **Irrtumsleiter:** falsche Versuche als Sprossen nach oben
+6. **Erklär es Bit:** Ada bringt es Bit bei.
+7. **Schanzentest:** Aufgaben, die man nur durch Herleiten lösen kann
+
+Jede Station endet mit „Was Bit heute über Menschen gelernt hat“. Danach folgt ein Kasten „Für Erwachsene“ mit der Mathematik dahinter, dem Forschungsgrund und den Quellen.
+
+## Grundsätze
+
+- **Kleist-Prinzip:** Kinder lernen, was man mit ihnen tut, nicht was man ihnen sagt. Niemand ermahnt einen Fehler. Bit fragt: „Wie bist du darauf gekommen?“
+- **Herleiten statt Auswendiglernen:** Jede Formel zeigt ihren Stammbaum, also aus welchen Stationen sie gewachsen ist.
+- **Ehrlichkeit:** Was im Kasten für Erwachsene steht, muss belegt sein. Vermutungen werden als solche gekennzeichnet.
+
+## Ton und Form
+
+- **Sprache:** Deutsch, österreichische Färbung erlaubt, zum Beispiel „fad“
+- **Geschichte:** kurze Sätze, warm, passend zu Adas Alter
+- **Kasten für Erwachsene:** sachlich und mit Quellen
+- **Aufbau:** Jede Station liegt unter `stationen/NN-name/README.md`. [Station 0](stationen/00-die-unterscheidung/README.md) ist das Muster.
+
+## Was wir von dir brauchen
+
+Deine Rolle steht in deinem Auftrag. Für alle Rollen gilt:
+
+- Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
+- Mach Vorschläge, aber schreib die Geschichte nicht um. Die Stimme von Ada und Bit bleibt bei einem Autor.
+- Antworte als Tabelle mit den Spalten Stelle, Problem, Vorschlag, Beleg.
