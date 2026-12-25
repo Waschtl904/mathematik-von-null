@@ -6,7 +6,7 @@
 
 Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Spur.
 
-**Das reicht für heute:** Dein Kind ordnet zu einer vereinbarten Frage ein paar Knöpfe richtig ein, für den Anfang genügen vier, und zeigt, wie eine neue Frage ein Fach in zwei teilt. Alles andere ist Zugabe.
+**Das reicht für heute:** Dein Kind ordnet Knöpfe nach der Frage „Bist du groß?“ richtig in die zwei Schachteln ein und zeigt dann, wie die Frage „Bist du rot?“ jedes Fach in zwei teilt. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Alles andere ist Zugabe.
 
 ## Was du brauchst
 
@@ -174,11 +174,11 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Bauen, Zeigen und Zählen sind dabei erlaubt.
 
 1. Bit stellt noch eine vierte Frage: „Glänzt du?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
-2. Welche von Adas Fragen kannst du bei deinen Knöpfen mit geschlossenen Augen beantworten, welche nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
+2. Bei welchen von Adas Fragen kannst du die Antwort bei deinen Knöpfen mit geschlossenen Augen spüren, bei welchen nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
 
 **Für Große**, wenn Zahlen schon Spaß machen:
 
-3. Wie viele Fächer gibt es bei vier Fragen?
+3. Wie viele Fächer gibt es bei vier Fragen? Und was wird dabei aus Adas leerem Fach 0 1 1?
 4. Bit möchte 32 Fächer. Wie viele Fragen braucht es dafür?
 
 Wenn eine Antwort anders ist als unsere Lösung, kann sie trotzdem richtig sein. Frag nach, wie das Kind darauf gekommen ist.
@@ -224,8 +224,8 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 
 - Rätsel für Große: In Fach 0 1 1 gehört die Sorte klein, rot, vier Löcher, in Fach 0 0 0 die Sorte klein, blau, zwei Löcher. In Adas Dose ist Fach 0 1 1 leer.
 - Schanzentest 1: In jedes Fach kommt eine neue Wand, aus jedem Fach werden zwei. Die Fächer verdoppeln sich.
-- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Bei anderen Knöpfen kann das anders sein, zum Beispiel wenn alle roten rau und alle blauen glatt sind. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
-- Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben.
+- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Bei anderen Knöpfen kann das anders sein, zum Beispiel wenn alle roten rau und alle blauen glatt sind. Herausfinden lässt sich manchmal mehr: Wer weiß, dass in Adas Dose gerade kein kleiner roter Knopf mit vier Löchern liegt, weiß bei einem kleinen Knopf mit vier Löchern auch mit geschlossenen Augen, dass er blau ist. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
+- Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben. Aus Adas leerem Fach 0 1 1 werden die Fächer 0 1 1 1 und 0 1 1 0. Solange ihre Dose gleich bleibt, sind beide leer.
 - Für Große 4: fünf Fragen, denn 2, 4, 8, 16, 32.
 
 ### Quellen
@@ -243,7 +243,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Catherine C. Chase, Doris B. Chin, Marily A. Oppezzo & Daniel L. Schwartz (2009): [Teachable Agents and the Protégé Effect: Increasing the Effort Towards Learning](https://link.springer.com/article/10.1007/s10956-009-9180-4). *Journal of Science Education and Technology* 18, 334–352. (Zusammenfassung)
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 
-**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `d88d84f`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `4ea59b0`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
