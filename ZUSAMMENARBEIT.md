@@ -39,29 +39,65 @@ Die große Runde lohnt sich für fertige Stationen, nicht für jeden Satz. Sonst
 
 ## Aufträge zum Kopieren
 
+Erprobt am 25.12.2026 mit Station 0. Für eine andere Station den Link zur Station austauschen. Nicht jede KI kann die Raw-Links öffnen, deshalb steht die normale GitHub-Seite jeweils dabei.
+
 **Für Perplexity:**
 
-> Du bist Faktenprüfer in einem Lernprojekt. Lies zuerst das Briefing: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/BRIEFING.md
->
-> Prüfe dann im Kasten „Für Erwachsene“ dieser Station jede Behauptung und jede Quelle: [Link zur Station]
->
-> Sei streng. Antworte als Tabelle mit den Spalten Stelle, Problem, Vorschlag, Beleg. Schreib die Geschichte nicht um.
+```
+Du bist Faktenprüfer in einem deutschsprachigen Lernprojekt namens „Mathematik von Null“.
+
+Lies zuerst das Briefing:
+https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/BRIEFING.md
+(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null/blob/main/BRIEFING.md)
+
+Lies dann die Station:
+https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/stationen/00-die-unterscheidung/README.md
+(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null/blob/main/stationen/00-die-unterscheidung/README.md)
+
+Deine Aufgabe: Prüfe im Abschnitt „Für Erwachsene“ jede Behauptung und jede Quelle. Stimmen Zitate, Jahreszahlen, Studiendetails und Zuschreibungen? Belegen die Quellen wirklich, was behauptet wird? Fehlt etwas Wichtiges, oder gibt es neuere Forschung, die widerspricht?
+
+Regeln:
+- Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
+- Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
+- Schreib die Geschichte nicht um, mach nur Vorschläge.
+- Antworte als Tabelle mit den Spalten Stelle, Problem, Vorschlag, Beleg. Höchstens zehn Zeilen, die wichtigsten zuerst.
+- Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
+```
 
 **Für ChatGPT:**
 
-> Du bist Mathe-Gegenleser in einem Lernprojekt. Lies zuerst das Briefing: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/BRIEFING.md
->
-> Prüfe dann diese Station auf mathematische Fehler und schlag, wo es hilft, einen anderen Erklärungsweg vor: [Link zur Station]
->
-> Sei streng. Antworte als Tabelle mit den Spalten Stelle, Problem, Vorschlag, Beleg. Schreib die Geschichte nicht um.
+```
+Du bist Mathe-Gegenleser in einem deutschsprachigen Lernprojekt namens „Mathematik von Null“.
 
-Link zu Station 0: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/stationen/00-die-unterscheidung/README.md
+Lies zuerst das Briefing:
+https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/BRIEFING.md
+(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null/blob/main/BRIEFING.md)
+
+Lies dann die Station:
+https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/stationen/00-die-unterscheidung/README.md
+(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null/blob/main/stationen/00-die-unterscheidung/README.md)
+
+Deine Aufgabe: Prüfe die ganze Station auf mathematische Fehler, auch die Rätsel, den Schanzentest und die Lösungen. Prüfe außerdem, ob die Mathematik für Adas Alter machbar ist und ob die Erklärungen tragen. Schlag, wo es hilft, einen anderen Erklärungsweg vor.
+
+Regeln:
+- Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
+- Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
+- Schreib die Geschichte nicht um, mach nur Vorschläge.
+- Antworte als Tabelle mit den Spalten Stelle, Problem, Vorschlag, Beleg. Höchstens zehn Zeilen, die wichtigsten zuerst.
+- Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
+```
 
 ## Irrtumsleiter fürs Team
 
-| Datum | Wer | Was ich dachte | Was wirklich war | Warum |
-|---|---|---|---|---|
-| 25.12.2026 | Claude | Die Fangfrage „Was lernt ein Kind, wenn man es ermahnt?“ will eine gründliche Analyse, und „die Antwort nachlesen“ heißt, die Forschung zu prüfen. | Gesucht war eine Pointe: Kleists „Ermahnen, mein Freund!“ | Zu wörtlich genommen und nach dem Wortlaut der Frage gesucht statt nach ihrer Quelle. |
+| Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum |
+|---|---|---|---|---|---|
+| 25.12.2026 | Claude | dem Menschen | Die Fangfrage „Was lernt ein Kind, wenn man es ermahnt?“ will eine gründliche Analyse, und „die Antwort nachlesen“ heißt, die Forschung zu prüfen. | Gesucht war eine Pointe: Kleists „Ermahnen, mein Freund!“ | Zu wörtlich genommen und nach dem Wortlaut der Frage gesucht statt nach ihrer Quelle. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | Um zu sortieren, muss man jeden Knopf anschauen. | Das Sieb sortiert ohne Anschauen, und mit Vorwissen ist manche Prüfung gar nicht nötig. | „Anschauen“ mit „prüfen“ verwechselt und die Bedingungen weggelassen. Mein eigenes Beispiel hat mich widerlegt. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | Bei Grundschulkindern ist der Vorteil von „erst knobeln“ nur schwächer. | Für die 2. bis 5. Klasse sprachen die Ergebnisse für „erst erklären“. | Nur eine Pressezusammenfassung gelesen statt des Originals. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | n Fragen ergeben 2ⁿ Gruppen. | Es gibt 2ⁿ mögliche Fächer, manche bleiben leer. | Gedacht habe ich an die Wände, geschrieben habe ich Gruppen. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | Ein Bit ist die Information einer Ja-Nein-Antwort. | Ein Bit ist zuerst eine Ziffer. Als Informationsmaß gilt „ein Bit“ nur bei zwei gleich wahrscheinlichen Antworten. | Zwei Bedeutungen desselben Wortes vermischt. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | Die Knopf-Frage ist im Kern die Frage hinter P vs NP. | Sie bereitet nur vor. P vs NP fragt, ob schnelles Prüfen auch schnelles Lösen bedeutet. | Den großen Bogen zu früh geschlagen. |
+| 25.12.2026 | Claude | Perplexity | Aus den Studien folgen unsere Regeln, etwa „Bit sagt nie ‚falsch‘“. | Die Studien stützen die Richtung, die Regeln sind unsere eigenen Entscheidungen. | Gute Ideen wollte ich mit Belegen adeln, die das so nicht hergeben. |
 
 ## Entscheidungsbuch
 

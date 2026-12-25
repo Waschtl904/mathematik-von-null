@@ -4,7 +4,7 @@
 
 **Abschnitt:** Ganz unten · **Ada:** etwa 5 Jahre · **Faden 1** beginnt hier
 
-Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Das ist die echte Null.
+Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Spur.
 
 ## Was du brauchst
 
@@ -13,6 +13,8 @@ Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unters
 - ein paar Stücke Pappe für Trennwände
 - ein Stück Pappe mit Löchern als Sieb: Die kleinen Knöpfe passen durch, die großen nicht
 - Papier und Stifte
+
+Am schönsten ist es, wenn jede der acht Sorten mindestens einmal vorkommt, also zum Beispiel auch ein kleiner, roter Knopf mit vier Löchern. Fehlt eine Sorte, ist das auch gut: Dann gibt es ein leeres Fach, und darüber reden wir in Abschnitt 4.
 
 ## 1 · Rückblick
 
@@ -55,11 +57,13 @@ Ada lacht. „Das ist doch nicht sortiert! Sortiert heißt: In jeder Schachtel s
 
 Dann suchen die beiden nach echten Abkürzungen. Ada nimmt beide Hände, links einen Knopf, rechts einen Knopf. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe. Die kleinen Knöpfe fallen durch die Löcher, die großen bleiben liegen.
 
-„Das Sieb sortiert ja ganz allein!“, staunt Bit.
+„Das Sieb sortiert ja ganz allein!“, staunt Bit. „Es muss die Knöpfe gar nicht anschauen.“
 
-„Aber auch das Sieb muss jeden Knopf prüfen“, sagt Ada. „Jeder muss einmal über die Löcher.“
+„Stimmt“, sagt Ada. „Aber jeder Knopf muss einmal über die Löcher. Keiner darf ausgelassen werden.“
 
-Sie denkt lange nach. Dann sagt sie: „Schneller geht es schon. Aber jeden Knopf einmal anschauen, das muss man immer.“
+Dann probiert sie es mit geschlossenen Augen. Groß oder klein spürt sie mit den Fingern, die Löcher auch. Nur rot oder blau, das spürt sie nicht.
+
+Sie denkt lange nach. Dann sagt sie: „Schneller geht es schon. Aber an die Reihe kommen muss jeder Knopf: unter meine Augen, zwischen meine Finger oder ins Sieb.“
 
 ### Zwei Fragen, vier Fächer
 
@@ -105,40 +109,49 @@ Anfang
         └── zwei Löcher
 ```
 
-Am Ende des Baums zählt Ada acht Blätter, genau wie die Fächer.
+Dann lässt Ada einen großen, blauen Knopf mit vier Löchern durch den Baum wandern. Bist du groß? Ja. Bist du rot? Nein. Hast du vier Löcher? Ja. So landet er an seinem Blatt. Am Ende des Baums zählt Ada acht Blätter, genau wie die Fächer.
 
 ### Schreiben
 
-Jetzt denkt sich Ada eine Geheimschrift aus. Für jedes Ja schreibt sie eine **1**, für jedes Nein eine **0**. Die Fragen stellt sie immer in derselben Reihenfolge: Bist du groß? Bist du rot? Hast du vier Löcher?
+Jetzt schreibt Ada die Wege auf. Für jedes Ja malt sie einen Haken ✓, für jedes Nein ein Kreuz ✗. Die Fragen stellt sie immer in derselben Reihenfolge: Bist du groß? Bist du rot? Hast du vier Löcher? Der große, blaue Knopf mit vier Löchern hat den Weg ✓ ✗ ✓.
 
-So bekommt jedes Fach eine Adresse aus drei Ziffern. Ein großer, blauer Knopf mit vier Löchern wohnt in Fach **1 0 1**.
+„Computer schreiben dafür 1 und 0“, sagt Bit. „Eine 1 für Ja, eine 0 für Nein.“ Aus ✓ ✗ ✓ wird **1 0 1**. So bekommt jedes Fach eine Adresse aus drei Ziffern.
 
-> **Rätsel für dich:** Welcher Knopf wohnt in Fach 0 1 1? Und welcher in Fach 0 0 0?
+> **Rätsel für Große:** Welcher Knopf wohnt in Fach 0 1 1? Und welcher in Fach 0 0 0?
 
 ### Bits großer Moment
 
-„Wie heißt eigentlich eine einzelne Ja-oder-Nein-Antwort?“, fragt Ada.
+„Wie heißt eigentlich so ein einzelnes Zeichen, eine 1 oder eine 0?“, fragt Ada.
 
-Bit sucht nach und wird ganz still. Dann sagt es leise: „Sie heißt ein Bit. Ich bin ja selbst eine Unterscheidung!“
+Bit sucht nach und wird ganz still. Dann sagt es leise: „Es heißt ein Bit. Ich bin ja selbst eine Unterscheidung!“
 
 Drei Bits, acht Fächer. Bit hat seinen eigenen Namen verstanden.
 
 ## 4 · Selbst finden
 
-Ada schaut lange auf ihren Baum. Dann zeigt sie auf die Gabelungen.
+Ada schaut lange auf ihren Baum. Dann zeigt sie auf jedes Fach und daneben auf die zwei Fächer, die daraus geworden sind.
 
-„Jede neue Frage stellt in jedes Fach eine Wand. Aus jedem Fach werden zwei. Deshalb sind es immer doppelt so viele: zwei, vier, acht!“
+„Aus diesem Fach werden diese zwei. Aus diesem diese zwei. Jedes alte Fach bekommt ein Ja-Fach und ein Nein-Fach. Deshalb sind es immer doppelt so viele: zwei, vier, acht!“
 
 Erst jetzt bekommt ihre Entdeckung einen Namen: **verdoppeln**.
 
+Da fällt Ada noch etwas auf. Ein Fach ist leer. Es gibt keinen kleinen, roten Knopf mit vier Löchern.
+
+„Ist das Fach jetzt falsch?“, fragt Bit.
+
+„Nein“, sagt Ada. „Das Fach gibt es trotzdem. Es gibt nur keinen Knopf, der so ist.“
+
+Die Fächer werden immer doppelt so viele. Ob in jedem Fach auch ein Knopf liegt, hängt von den Knöpfen ab.
+
 ## 5 · Irrtumsleiter
 
-Ada schreibt ihren Irrtum auf. Er ist keine Schande, sondern eine Sprosse nach oben.
+Ada und Bit schreiben ihre Irrtümer auf. Sie sind keine Schande, sondern Sprossen nach oben.
 
-| Was ich dachte | Was wirklich passiert ist | Warum |
-|---|---|---|
-| Drei Fragen ergeben sechs Fächer. | Es waren acht. | Eine neue Frage legt nicht zwei Fächer dazu, sondern teilt jedes Fach in zwei. |
-| *deine Sprosse* | | |
+| Wer | Was ich dachte | Was wirklich passiert ist | Warum |
+|---|---|---|---|
+| Bit | Alle Knöpfe in eine Schachtel, das ist auch sortiert. | Das ist nicht sortiert. | Sortiert heißt: In jeder Schachtel liegen nur Knöpfe mit derselben Antwort. |
+| Ada | Drei Fragen ergeben sechs Fächer. | Es waren acht. | Eine neue Frage legt nicht zwei Fächer dazu, sondern teilt jedes Fach in zwei. |
+| *du* | | | |
 
 ## 6 · Erklär es Bit
 
@@ -152,11 +165,17 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 
 ## 7 · Schanzentest
 
-Diese Aufgaben löst man nicht durch Erinnern, sondern durch Herleiten.
+Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Bauen, Zeigen und Zählen sind dabei erlaubt.
 
-1. Wie viele Fächer brauchst du für vier Fragen? Nicht bauen, nicht zählen: herleiten.
-2. Bit möchte 32 Fächer. Wie viele Fragen braucht es dafür?
-3. Kann man Knöpfe sortieren, ohne jeden einzelnen anzuschauen? Warum nicht?
+1. Bit stellt noch eine vierte Frage: „Glänzt du?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
+2. Welche von Adas Fragen kann man mit geschlossenen Augen beantworten, welche nicht? Und muss trotzdem jeder Knopf an die Reihe kommen?
+
+**Für Große**, wenn Zahlen schon Spaß machen:
+
+3. Wie viele Fächer gibt es bei vier Fragen?
+4. Bit möchte 32 Fächer. Wie viele Fragen braucht es dafür?
+
+Wenn eine Antwort anders ist als unsere Lösung, kann sie trotzdem richtig sein. Frag nach, wie das Kind darauf gekommen ist.
 
 ## Was Bit heute über Menschen gelernt hat
 
@@ -169,17 +188,18 @@ Menschen wird fad, und genau dann erfinden sie Abkürzungen.
 > Wenn du die Kinder ermahnst, so meinst du, dein Amt sei erfüllet.
 > Weißt du, was sie dadurch lernen? – Ermahnen, mein Freund!
 >
-> Heinrich von Kleist, „Die unverhoffte Wirkung“ (1808)
+> Heinrich von Kleist, „Die unverhoffte Wirkung“ (1808), zitiert nach Ricarda Schmidt
 
-Kinder lernen, was man mit ihnen tut, nicht was man ihnen sagt. Deshalb ermahnt in diesem Projekt niemand einen Fehler. Bit fragt.
+Kleists Zweizeiler ist eine literarische Pointe, kein Lerngesetz. Er erinnert aber an etwas Wichtiges: Kinder lernen nicht nur aus dem, was wir sagen, sondern oft aus dem, wie wir mit ihnen umgehen. Deshalb wird in diesem Projekt kein Fehler ermahnt, sondern besprochen.
 
 ### Die Mathematik dahinter
 
-- **Die Unterscheidung** ist die kleinste Denkhandlung: Etwas gehört dazu oder nicht. Aus ihr werden später Wahrheitswerte (wahr oder falsch), Mengen (drin oder draußen) und Bits (1 oder 0). George Spencer-Brown beginnt sein Buch *Laws of Form* (1969) genau hier, mit der Aufforderung, eine Unterscheidung zu treffen.
-- **Ein Bit** ist die Information einer einzigen Ja-Nein-Antwort. Bekannt wurde das Wort durch Claude Shannons Informationstheorie von 1948.
-- **n Ja-Nein-Fragen ergeben 2ⁿ Fächer.** In dieser Station heißt das noch einfach „verdoppeln“. Als Formel taucht es in Station 7 auf, bei den Wahrheitstafeln, die aus demselben Grund 2ⁿ Zeilen haben.
-- **Jeder Knopf muss einmal geprüft werden.** Wer n Knöpfe sortiert, kommt um n Prüfungen nicht herum. Zwei Hände oder ein Sieb sparen Zeit, weil viele Knöpfe gleichzeitig geprüft werden, aber keine einzige Prüfung. Hier begegnet Ada zum ersten Mal der Frage, die ganz oben auf der Schanze wartet: Wann gibt es eine echte Abkürzung, und wann nicht? Im Kern ist das die Frage hinter P vs NP.
-- **Gute Fragen teilen.** Eine Frage, auf die alle gleich antworten, wie „Bist du ein Knopf?“, unterscheidet nichts. Wie viel eine Frage verrät, misst später die Informationstheorie.
+- **Die Unterscheidung als Anfang.** Wir wählen die Unterscheidung als Ausgangspunkt dieses Lernwegs: Etwas gehört dazu oder nicht. Aus ihr werden später Wahrheitswerte (wahr oder falsch), Mengen (drin oder draußen) und Binärziffern (1 oder 0). Einen verwandten formalen Zugang wählt George Spencer-Brown in *Laws of Form* (1969): Er setzt die Idee der Unterscheidung an den Anfang und baut daraus einen Kalkül. Das ist kein Beleg für einen kleinsten Baustein des Denkens, sondern eine Entscheidung für einen Anfang.
+- **Bit: Ziffer und Maß.** Eine Binärziffer kann 0 oder 1 sein, kurz Bit. Als Maß für Information bedeutet ein Bit etwas Genaueres: So viel Information liefert eine Ja-Nein-Frage, wenn beide Antworten gleich wahrscheinlich sind. Eine Antwort, die man schon vorher kennt, liefert keine neue Information. Bekannt wurde das Wort 1948 durch Claude Shannons Informationstheorie, und Shannon schrieb es selbst John W. Tukey zu.
+- **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen gibt es 2ⁿ mögliche Antwortfolgen, also 2ⁿ Fächer. Manche davon können leer bleiben. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei Teile trennt. Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 leer. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
+- **Jeder Knopf kommt an die Reihe.** Weiß man vorher nichts über die Knöpfe, muss jeder einzelne einmal geprüft werden, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ungeprüfter Knopf im falschen Fach liegen. Mit Vorwissen ändert sich das: Weiß man, dass alle Knöpfe rot sind, muss man die Farbe nicht prüfen. Zwei Hände oder ein Sieb sparen Zeit, weil vieles gleichzeitig geschieht, aber keine einzige Prüfung.
+- **Ein Ausblick auf P vs NP.** Hier begegnet Ada zum ersten Mal der Frage nach Aufwand und Abkürzungen. P vs NP stellt diese Frage viel schärfer: Lässt sich jede Aufgabe, deren Lösung man schnell überprüfen kann, auch schnell lösen? Das kommt erst im Flug.
+- **Gute Fragen teilen.** Eine Frage, auf die alle gleich antworten, wie „Bist du ein Knopf?“, unterscheidet nichts und bringt keine Information.
 
 ### Was aus dieser Station wächst
 
@@ -187,26 +207,32 @@ Station 0 ist die Wurzel des ersten Fadens. Station 2 (UND, ODER, NICHT) verbind
 
 ### Warum so: der Forschungsgrund
 
-- **Greifen, sehen, schreiben.** Das EIS-Prinzip nach Jerome Bruner: erst handelnd, dann im Bild, dann in Zeichen. Darum zuerst Knöpfe, dann der Baum, dann 1 und 0.
-- **Rätsel zuerst, aber kurz.** Knobeln vor der Erklärung fördert das Verstehen, wenn danach eine klare Erklärung kommt. Eine Übersichtsarbeit über 53 Studien fand diesen Vorteil bei Grundschulkindern allerdings schwächer als bei älteren Lernenden, weil ihnen oft das Vorwissen fehlt. Bei Ada mit fünf bleibt das Rätsel deshalb winzig und handfest.
-- **Der eingeplante Irrtum.** Ada erwartet sechs Fächer und findet acht. Hascher und Hagenauer empfehlen, Fehler zu verstehen, ihre Ursache zu klären und sie dann zu korrigieren, und zwar in einem Klima ohne Bloßstellen. Wer Fehler als Bedrohung erlebt, versteckt sie. Genau das soll die Irrtumsleiter verhindern.
-- **Erklär es Bit.** In Studien mit Schülerinnen und Schülern der 5. und 8. Klasse strengten sich Lernende mehr an, wenn sie einer Computerfigur etwas beibringen sollten, als wenn sie nur für sich lernten. Sie lernten dabei auch mehr, besonders die Schwächeren.
-- **Das Vorgehen besprechen, nie das Kind.** Fünf- bis Sechsjährige reagierten auf Kritik an ihrer Person hilfloser als auf Kritik an ihrem Vorgehen. Bit sagt deshalb nie „falsch“, sondern fragt: „Wie bist du darauf gekommen?“
+- **Greifen, sehen, schreiben.** Jerome Bruner (1966) beschrieb drei Darstellungsformen: handelnd, bildhaft und symbolisch. Die Reihenfolge Knöpfe, Baum, Zeichen ist bei uns eine Faustregel, keine starre Vorschrift. Wichtig sind die Übergänge in beide Richtungen, vom Knopf zum Baum und vom Baum zurück zum Knopf.
+- **Rätsel zuerst, bei den Jüngsten nur ganz kurz.** Eine Metaanalyse über 53 Studien fand insgesamt einen Vorteil, wenn Lernende erst probieren und danach die Erklärung bekommen. Bei Kindern der 2. bis 5. Klasse zeigten die Ergebnisse aber in die andere Richtung, zugunsten von „erst erklären, dann üben“. Fünfjährige wurden nicht untersucht. Für Ada ist das Rätsel deshalb nur eine Einladung von wenigen Sekunden, und die Hilfe folgt sofort. Das ist unsere didaktische Entscheidung, kein belegter Effekt.
+- **Der eingeplante Irrtum.** Hascher und Hagenauer betonen: Es reicht nicht, Fehler nicht zu bestrafen und niemanden bloßzustellen, und Fehler zu übergehen schadet sogar. Ein Fehler soll verstanden, seine Ursache geklärt und die richtige Lösung erarbeitet werden. Die Irrtumsleiter ist unsere Umsetzung davon. Ob sie bei Fünfjährigen wirkt, ist nicht untersucht.
+- **Erklär es Bit.** In einer Studie mit Achtklässlern strengten sich Lernende mehr an, wenn sie einer Computerfigur etwas beibringen sollten, als wenn sie nur für sich lernten. Sie lernten dabei auch mehr, besonders die Leistungsschwächeren. Eine zweite Studie mit Fünftklässlern untersuchte, woran das liegt. Die Figur dort war ein interaktives Lernprogramm, das mit dem Gelernten schlussfolgern konnte. Dass es bei Fünfjährigen mit einer Geschichtenfigur oder einem Kuscheltier ähnlich wirkt, ist unsere Vermutung.
+- **Das Vorgehen besprechen, nie das Kind bewerten.** Fünf- bis Sechsjährige reagierten in Rollenspielen nach Kritik an ihrer Person hilfloser als nach Rückmeldung zu ihrem Vorgehen, und dasselbe galt für Lob der Person. Bit zeigt deshalb klar, wo etwas nicht passt, bewertet aber nie Ada selbst. Die Frage „Wie bist du darauf gekommen?“ ist unsere Stilentscheidung auf dieser Grundlage.
 
 ### Lösungen
 
 - Fach 0 1 1: klein, rot, vier Löcher. Fach 0 0 0: klein, blau, zwei Löcher.
-- Schanzentest 1: 16 Fächer, denn acht verdoppelt ist sechzehn.
-- Schanzentest 2: Fünf Fragen, denn 2, 4, 8, 16, 32.
-- Schanzentest 3: Nein. Ohne hinzuschauen weiß man nicht, wohin ein Knopf gehört. Man kann viele Knöpfe gleichzeitig prüfen, aber keinen auslassen.
+- Schanzentest 1: In jedes Fach kommt eine neue Wand, aus jedem Fach werden zwei. Die Fächer verdoppeln sich.
+- Schanzentest 2: Groß oder klein und die Löcher spürt man mit den Fingern, die Farbe nicht. Und ja, jeder Knopf muss an die Reihe kommen, außer man weiß vorher schon etwas über ihn.
+- Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben.
+- Für Große 4: fünf Fragen, denn 2, 4, 8, 16, 32.
 
 ### Quellen
 
 - Ricarda Schmidt: [Macht und Ohnmacht der Erziehung. Kleist im Kontext von Wieland und Schiller](https://ore.exeter.ac.uk/rest/bitstreams/193720/retrieve) (mit Kleists Epigramm)
-- Sinha & Kapur (2021): When Problem Solving Followed by Instruction Works: Evidence for Productive Failure. *Review of Educational Research*. [Zusammenfassung bei phys.org](https://phys.org/news/2021-09-productively-wiser.html)
-- Hascher & Hagenauer (2010): [Lernen aus Fehlern](https://fhnw.ch/plattformen/schul-in/wp-content/uploads/sites/344/2023/10/Hascher_Hagenauer_Lernen_aus_Fehlern.pdf). In: *Bildungspsychologie*, Hogrefe.
+- Jerome S. Bruner (1966): *Toward a Theory of Instruction*. Harvard University Press.
+- George Spencer-Brown (1969): *Laws of Form*. London: Allen & Unwin.
+- Claude E. Shannon (1948): A Mathematical Theory of Communication. *Bell System Technical Journal*.
+- Sinha & Kapur (2021): [When Problem Solving Followed by Instruction Works: Evidence for Productive Failure](https://journals.sagepub.com/doi/10.3102/00346543211019105). *Review of Educational Research*. Abstract auch bei [ERIC](https://eric.ed.gov/?id=EJ1308129).
+- Hascher & Hagenauer (2010): [Lernen aus Fehlern](https://fhnw.ch/plattformen/schul-in/wp-content/uploads/sites/344/2023/10/Hascher_Hagenauer_Lernen_aus_Fehlern.pdf) ([zweite Adresse](https://schul-in.ch/wp-content/uploads/sites/344/2023/10/Hascher_Hagenauer_Lernen_aus_Fehlern.pdf)). In: Spiel u. a. (Hrsg.), *Bildungspsychologie*, Hogrefe, S. 377–381.
 - Chase u. a. (2009): [Teachable Agents and the Protégé Effect: Increasing the Effort Towards Learning](https://link.springer.com/doi/10.1007/s10956-009-9180-4). *Journal of Science Education and Technology*.
 - Kamins & Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology*.
+
+Gegengelesen am 25.12.2026 von ChatGPT (Mathematik) und Perplexity (Fakten). Ihre Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md).
 
 ---
 

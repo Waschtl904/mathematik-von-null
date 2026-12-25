@@ -32,20 +32,20 @@ Zwei rote Fäden laufen durch alles:
 ## Der Rhythmus jeder Station
 
 1. **Rückblick:** zwei, drei Fragen aus früheren Stationen
-2. **Rätsel zuerst:** kurz knobeln, dann klar erklären
-3. **Greifen, sehen, schreiben:** erst mit den Händen, dann im Bild, dann in Zeichen
+2. **Rätsel zuerst:** kurz knobeln, dann klar erklären. Bei den Jüngsten ist das Rätsel nur eine Einladung von wenigen Sekunden, und die Hilfe folgt sofort.
+3. **Greifen, sehen, schreiben:** mit den Händen, im Bild, in Zeichen, mit Übergängen in beide Richtungen
 4. **Selbst finden:** Keine Regel bekommt einen Namen, bevor Ada sie entdeckt hat.
 5. **Irrtumsleiter:** falsche Versuche als Sprossen nach oben
 6. **Erklär es Bit:** Ada bringt es Bit bei.
-7. **Schanzentest:** Aufgaben, die man nur durch Herleiten lösen kann
+7. **Schanzentest:** Aufgaben, die man durch Herleiten löst. Bauen, Zeigen und Zählen sind erlaubt, und eine Antwort, die von unserer Lösung abweicht, kann trotzdem richtig sein.
 
 Jede Station endet mit „Was Bit heute über Menschen gelernt hat“. Danach folgt ein Kasten „Für Erwachsene“ mit der Mathematik dahinter, dem Forschungsgrund und den Quellen.
 
 ## Grundsätze
 
-- **Kleist-Prinzip:** Kinder lernen, was man mit ihnen tut, nicht was man ihnen sagt. Niemand ermahnt einen Fehler. Bit fragt: „Wie bist du darauf gekommen?“
+- **Kleist-Prinzip:** Kinder lernen nicht nur aus dem, was man sagt, sondern oft aus dem, wie man mit ihnen umgeht. Fehler werden besprochen, nicht ermahnt: klar benennen, Ursache klären, richtig machen. Bit fragt: „Wie bist du darauf gekommen?“
 - **Herleiten statt Auswendiglernen:** Jede Formel zeigt ihren Stammbaum, also aus welchen Stationen sie gewachsen ist.
-- **Ehrlichkeit:** Was im Kasten für Erwachsene steht, muss belegt sein. Vermutungen werden als solche gekennzeichnet.
+- **Ehrlichkeit:** Was im Kasten für Erwachsene steht, muss belegt sein. Vermutungen und didaktische Entscheidungen werden als solche gekennzeichnet, nicht als Forschungsergebnis. Aussagen, die nur unter Bedingungen gelten, nennen ihre Bedingungen.
 
 ## Ton und Form
 
