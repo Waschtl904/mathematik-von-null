@@ -103,6 +103,11 @@ Regeln:
 | 25.12.2026 | Claude | ChatGPT | Bit hat Eis ohne Aufräumen erlaubt. | Bit hat richtig bemerkt, dass der Satz diesen Fall offenlässt. Übersehen hat es nur Mamas Absicht. | Den Irrtum der Geschichte zuliebe größer gemacht, als er war. |
 | 25.12.2026 | Claude | ChatGPT und Perplexity | Jugendliche lesen „wenn“ wie „genau dann“, und Zuhörer hören meist „nur wenn“. | Die Jugendlichen zeigten eine schwächere Lesart, das Ergebnis hing vom Kontext ab, und meine Quelle zu „nur wenn“ widerspricht der Verallgemeinerung. | Fachbegriffe zu grob übersetzt und eine Quelle zitiert, ohne ihre Stoßrichtung zu prüfen. |
 | 25.12.2026 | Claude | ChatGPT und Perplexity | Die Bier-Regel lautete „mindestens 18“, und vertraute Bilder helfen deshalb auch Kindern. | Im Versuch hieß es „über 19“, und eine Vorschrift ist etwas anderes als eine Wetterregel. | Aus zweiter Hand zitiert und einen Befund auf etwas übertragen, das nicht passt. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | Adas UND-Lesart ist eine verbreitete Entwicklungsstufe, und Kinder, Erwachsene und Maschinen meinen mit „oder“ je etwas Festes. | Das Muster hängt von Sprache, Situation und Aufgabe ab und verschwindet mit klarerem Kontext oft fast ganz. | Eine einprägsame Dreiteilung war mir wichtiger als die Studienlage. |
+| 25.12.2026 | Claude | ChatGPT | „Nicht beides“ ist das ausschließende Oder. | Es heißt „mindestens eines, aber nicht beides“. | Einen Fall vergessen: keins. |
+| 25.12.2026 | Claude | ChatGPT | Bei ODER stehen nie weniger auf, wenn die Fragen gleich bleiben. | Auch die Personen und ihre Antworten müssen gleich bleiben. | Wieder die Zeit übersehen, wie schon in Station 1. |
+| 25.12.2026 | Claude | ChatGPT | Die Regeln von De Morgan kann man durch Nachzählen prüfen. | Man muss Fach für Fach vergleichen. Gleich viele Fächer sind nicht dieselben Fächer. | Anzahl mit Gleichheit verwechselt. |
+| 25.12.2026 | Claude | Perplexity | Batterie und Erwachsener machen den Stromkreis sicher, und „nebeneinander“ heißt parallel. | Ein Kurzschluss bleibt möglich, und „nebeneinander“ ist kein Schaltplan. | Sicherheit und Technik zu knapp beschrieben. |
 
 ## Entscheidungsbuch
 
