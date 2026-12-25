@@ -11,7 +11,7 @@ Das Bild dafür ist eine Sprungschanze: Nur wer ganz unten anfängt, kann weit f
 ## Die Figuren
 
 - **Ada** ist eine erdachte Tochter (Arbeitsname). Sie wächst mit dem Stoff, und ihr Alter zeigt, wo auf der Schanze sie gerade ist: etwa fünf ganz unten, etwa achtzehn im Flug.
-- **Bit** ist eine kleine KI ohne Hände, die mit Ada lernt. Beide irren sich, aber verschieden: Ada aus Bauchgefühl, Bit, weil es alles wörtlich nimmt. Genau dort, wo Menschensprache und Maschinenlogik auseinandergehen, lernen die beiden voneinander.
+- **Bit** ist eine kleine KI, die mit Ada lernt. Bit lebt in einem Tablet: Es sieht, hört und spricht, hat aber keine Hände. Beide irren sich, aber verschieden: Ada aus Bauchgefühl, Bit, weil es alles wörtlich nimmt. Genau dort, wo Menschensprache und Maschinenlogik auseinandergehen, lernen die beiden voneinander.
 
 ## Die Schanze
 
@@ -29,7 +29,20 @@ Zwei rote Fäden laufen durch alles:
 - **Faden 1, die Unterscheidung:** ja oder nein → 2ⁿ Möglichkeiten → Durchprobieren explodiert → P vs NP
 - **Faden 2, der Pfeil:** wenn … dann → wird zu → Rechenschritt → Reduktion → P vs NP
 
+## Gemeinsame Vereinbarungen
+
+Sie gelten in allen Stationen, damit das Fundament überall dasselbe bleibt:
+
+- **Ja und Nein:** Ja ist 1, Nein ist 0. Die Fragen behalten ihre Reihenfolge.
+- **Vier-Felder-Blatt:** Die erste Frage entscheidet über links (Ja) und rechts (Nein), die zweite über oben (Ja) und unten (Nein).
+- **Drei Fragen an ein Feld:** Liegt etwas darin? Erlaubt die Regel, dass etwas darin liegt? Meint der Satz dieses Feld? Leer, verboten und nicht gemeint sind drei verschiedene Dinge.
+- **Regeln:** Zu jeder Regel gehört, für welche Fälle sie gelten soll. Im Spiel gilt sie, bis wir sie ausdrücklich prüfen.
+- **ODER** heißt im Spiel mindestens eins, also auch beides. Genau eins heißt „entweder … oder“.
+- **NICHT** braucht immer einen Bezug: Was wird verneint?
+
 ## Der Rhythmus jeder Station
+
+Ganz vorne steht „Das reicht für heute“, ein Mindestziel, das man beim Kind beobachten kann. Dann folgen sieben Schritte:
 
 1. **Rückblick:** zwei, drei Fragen aus früheren Stationen
 2. **Rätsel zuerst:** kurz knobeln, dann klar erklären. Bei den Jüngsten ist das Rätsel nur eine Einladung von wenigen Sekunden, und die Hilfe folgt sofort.
@@ -43,9 +56,9 @@ Jede Station endet mit „Was Bit heute über Menschen gelernt hat“. Danach fo
 
 ## Grundsätze
 
-- **Kleist-Prinzip:** Kinder lernen nicht nur aus dem, was man sagt, sondern oft aus dem, wie man mit ihnen umgeht. Fehler werden besprochen, nicht ermahnt: klar benennen, Ursache klären, richtig machen. Bit fragt: „Wie bist du darauf gekommen?“
+- **Kleist-Prinzip:** Kinder lernen nicht nur aus dem, was man sagt, sondern auch daraus, wie man mit ihnen umgeht. Fehler werden besprochen, nicht ermahnt: klar benennen, Ursache klären, richtig machen. Bit fragt: „Wie bist du darauf gekommen?“
 - **Herleiten statt Auswendiglernen:** Jede Formel zeigt ihren Stammbaum, also aus welchen Stationen sie gewachsen ist.
-- **Ehrlichkeit:** Was im Kasten für Erwachsene steht, muss belegt sein. Vermutungen und didaktische Entscheidungen werden als solche gekennzeichnet, nicht als Forschungsergebnis. Aussagen, die nur unter Bedingungen gelten, nennen ihre Bedingungen.
+- **Ehrlichkeit:** Was im Kasten für Erwachsene steht, muss belegt sein. Vermutungen und didaktische Entscheidungen werden als solche gekennzeichnet, nicht als Forschungsergebnis. Aussagen, die nur unter Bedingungen gelten, nennen ihre Bedingungen, auch in der Geschichte. „Das ist nicht untersucht“ schreiben wir nur, wenn wir gesucht haben. Bei jeder Quelle steht, was uns davon wirklich vorlag.
 
 ## Ton und Form
 
@@ -60,4 +73,4 @@ Deine Rolle steht in deinem Auftrag. Für alle Rollen gilt:
 
 - Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
 - Mach Vorschläge, aber schreib die Geschichte nicht um. Die Stimme von Ada und Bit bleibt bei einem Autor.
-- Antworte als Tabelle mit den Spalten Stelle, Problem, Vorschlag, Beleg.
+- Antworte als Tabelle mit den Spalten Stelle, Schwere, Problem, Vorschlag, Beleg. Schwere A heißt falsch oder widersprüchlich, B missverständlich, C Verbesserungsvorschlag.
