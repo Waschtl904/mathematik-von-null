@@ -213,4 +213,4 @@ Gegengelesen am 25.12.2026 von ChatGPT (Mathematik) und Perplexity (Fakten). Ihr
 
 ---
 
-Weiter mit Station 2 · UND, ODER, NICHT (kommt bald)
+[Weiter mit Station 2 · UND, ODER, NICHT →](../02-und-oder-nicht/README.md)
