@@ -98,6 +98,11 @@ Regeln:
 | 25.12.2026 | Claude | ChatGPT und Perplexity | Ein Bit ist die Information einer Ja-Nein-Antwort. | Ein Bit ist zuerst eine Ziffer. Als Informationsmaß gilt „ein Bit“ nur bei zwei gleich wahrscheinlichen Antworten. | Zwei Bedeutungen desselben Wortes vermischt. |
 | 25.12.2026 | Claude | ChatGPT und Perplexity | Die Knopf-Frage ist im Kern die Frage hinter P vs NP. | Sie bereitet nur vor. P vs NP fragt, ob schnelles Prüfen auch schnelles Lösen bedeutet. | Den großen Bogen zu früh geschlagen. |
 | 25.12.2026 | Claude | Perplexity | Aus den Studien folgen unsere Regeln, etwa „Bit sagt nie ‚falsch‘“. | Die Studien stützen die Richtung, die Regeln sind unsere eigenen Entscheidungen. | Gute Ideen wollte ich mit Belegen adeln, die das so nicht hergeben. |
+| 25.12.2026 | Claude | ChatGPT | Ist die Straße trocken, hat es nicht geregnet. | Die Regel sprach von Regen jetzt, der Schluss von Regen vorher, und eine Straße trocknet wieder. | Gegenwart und Vergangenheit vermischt. |
+| 25.12.2026 | Claude | ChatGPT | Der Rasensprenger beweist, dass es nicht regnet, und Bilder sprechen für sich. | Der Sprenger ist nur eine mögliche Erklärung, und Bilder müssen vorher vereinbart werden. | In einer Station über erlaubte Schlüsse selbst mehr geschlossen, als erlaubt war. |
+| 25.12.2026 | Claude | ChatGPT | Bit hat Eis ohne Aufräumen erlaubt. | Bit hat richtig bemerkt, dass der Satz diesen Fall offenlässt. Übersehen hat es nur Mamas Absicht. | Den Irrtum der Geschichte zuliebe größer gemacht, als er war. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | Jugendliche lesen „wenn“ wie „genau dann“, und Zuhörer hören meist „nur wenn“. | Die Jugendlichen zeigten eine schwächere Lesart, das Ergebnis hing vom Kontext ab, und meine Quelle zu „nur wenn“ widerspricht der Verallgemeinerung. | Fachbegriffe zu grob übersetzt und eine Quelle zitiert, ohne ihre Stoßrichtung zu prüfen. |
+| 25.12.2026 | Claude | ChatGPT und Perplexity | Die Bier-Regel lautete „mindestens 18“, und vertraute Bilder helfen deshalb auch Kindern. | Im Versuch hieß es „über 19“, und eine Vorschrift ist etwas anderes als eine Wetterregel. | Aus zweiter Hand zitiert und einen Befund auf etwas übertragen, das nicht passt. |
 
 ## Entscheidungsbuch
 
