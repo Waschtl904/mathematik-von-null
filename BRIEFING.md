@@ -35,8 +35,8 @@ Sie gelten in allen Stationen, damit das Fundament überall dasselbe bleibt:
 
 - **Ja und Nein:** Ja ist 1, Nein ist 0. Die Fragen behalten ihre Reihenfolge.
 - **Eindeutige Antworten:** Jedes Ding im Spiel hat auf jede Frage genau eine Antwort, Ja oder Nein. Was nicht eindeutig passt, kommt vorher aus dem Spiel. Die Antwort ändert sich nicht dadurch, dass man das Ding einsortiert.
-- **Vier-Felder-Blatt:** Die erste Frage entscheidet über links (Ja) und rechts (Nein), die zweite über oben (Ja) und unten (Nein). Bei einer Wenn-dann-Regel ist der Wenn-Teil die erste Frage.
-- **Drei Fragen an ein Feld:** Liegt etwas darin? Erlaubt eine bestimmte Regel, dass etwas darin liegt? Meint ein bestimmter Satz dieses Feld? Jede Frage wird für sich beantwortet. Ein Feld kann zum Beispiel zugleich leer, verboten und nicht gemeint sein. Die zweite und die dritte Frage passen nur zu Regeln und Sätzen, die allein von den beiden Fragen des Blatts abhängen.
+- **Vier-Felder-Blatt:** Die erste Frage entscheidet über links (Ja) und rechts (Nein), die zweite über oben (Ja) und unten (Nein). Bei einer Wenn-dann-Regel ist der Wenn-Teil die erste Frage und der Dann-Teil die zweite, beide genau so, wie sie dastehen, auch mit einem „nicht“ darin.
+- **Drei Fragen an ein Feld:** Liegt etwas darin? Erlaubt eine bestimmte Regel, dass etwas darin liegt? Meint ein bestimmter Satz dieses Feld? Jede Frage wird für sich beantwortet. Ein Feld kann zum Beispiel zugleich leer, verboten und nicht gemeint sein. Die zweite und die dritte Frage haben für ein Feld nur dann eine klare Antwort, wenn die Regel oder der Satz für alles in diesem Feld gleich ausfällt. Sicher ist das bei Regeln und Sätzen, die allein von den beiden Fragen des Blatts abhängen.
 - **Regeln:** Spricht eine Station von einer Regel wie „Jede rote Karte ist rund“, ist das eine Behauptung darüber, wie die Fälle sind, keine Vorschrift. Zu jeder Regel gehört, für welche Fälle sie gelten soll. Im Spiel gilt sie, bis wir sie ausdrücklich prüfen.
 - **ODER** heißt im Spiel mindestens eins, also auch beides. Genau eins heißt „entweder … oder“.
 - **NICHT** braucht immer einen Bezug: Was wird verneint?

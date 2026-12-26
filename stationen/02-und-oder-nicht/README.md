@@ -206,7 +206,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-V
 
 4. Welche Felder meint „entweder klein oder rot“?
 5. Mal das Vier-Felder-Blatt zweimal auf. Mal im ersten Bild aus, was „NICHT (groß UND rot)“ meint, und im zweiten, was „NICHT groß ODER NICHT rot“ meint. Vergleich die beiden Bilder Feld für Feld. Probier dasselbe mit „NICHT (groß ODER rot)“ und „NICHT groß UND NICHT rot“.
-6. Leg wieder in jedes Feld einen passenden Knopf. Stell dann dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf darin? Dürfte einer darin liegen, wenn die Regel „Jeder große Knopf ist rot“ gilt? Und meint der Satz „groß ODER rot“ dieses Feld? Was verraten dir die ersten beiden Antworten zusammen?
+6. Leg wieder in jedes Feld einen passenden Knopf. Stell dann dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf darin? Dürfte einer darin liegen, wenn die Regel „Jeder große Knopf ist rot“ gilt? Und meint der Satz „groß ODER rot“ dieses Feld? Was verraten dir die ersten beiden Antworten zusammen? Leg dann den großen blauen Knopf neben das Blatt, er gehört weiter zur Dose, und stell die drei Fragen noch einmal.
 7. Mit einem Erwachsenen: Ein geschlossener Schalter ist 1, ein offener 0. Baut zwei Stromkreise. Im ersten soll das Lämpchen genau dann leuchten, wenn beide Schalter geschlossen sind. Im zweiten soll es genau dann leuchten, wenn mindestens einer geschlossen ist. Probiert jedes Mal alle vier Schalterstellungen aus.
 
 **Sicherheitshinweise für Aufgabe 7:** Nur mit der Flachbatterie, nie an der Steckdose. Jeder Weg, auf dem Strom fließen kann, muss durch das Lämpchen führen. Die beiden Pole der Batterie dürfen nie direkt miteinander verbunden werden, sonst werden Kabel und Batterie heiß. Vor jedem Umbau wird die Batterie abgeklemmt, und ein Erwachsener prüft den Aufbau, bevor sie wieder angeschlossen wird.
@@ -229,9 +229,9 @@ Diese Station verbindet die Unterscheidungen aus Station 0. Ihre wichtigste Bots
 - **Verneinung braucht einen Bezug.** Bei NICHT muss man sagen, was verneint wird. „NICHT groß“ meint die zwei Felder ohne gelbe Folie, auch wenn auf einem davon die grüne liegt. Ganz unbedeckt ist nur das eine Feld „NICHT (groß ODER rot)“. Außerdem heißt „nicht groß“ nur deshalb „klein“, weil wir vereinbart haben, dass jeder Knopf entweder groß oder klein ist. Allgemein meint NICHT alle übrigen Fälle in der Menge, über die wir gerade sprechen. In der klassischen Logik ist „nicht nicht A“ dasselbe wie A.
 - **Einschließendes und ausschließendes Oder.** Das logische ODER schließt „beides“ ein. Das ausschließende „entweder … oder“ bedeutet „mindestens eines, aber nicht beides“, also (A ∨ B) ∧ ¬(A ∧ B). „Nicht beides“ allein reicht nicht, denn das wäre auch bei „keins“ erfüllt. Mit den Folien sind es die einfach bedeckten Felder. In der Informatik heißt diese Verknüpfung XOR.
 - **ODER umfasst UND.** Das doppelt bedeckte Feld gehört immer zu den bedeckten. Bleiben beim Aufsteh-Spiel dieselben Karten liegen, stehen bei ODER deshalb nie weniger auf als bei UND: Zusätzlich stehen genau die auf, die genau eine Ja-Karte haben. Gleich viele sind es also genau dann, wenn niemand genau eine Ja-Karte hat. Tauscht jemand zwischen den Runden seine Karten aus, ist das nicht mehr sicher.
-- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ob ein Feld leer ist, ob eine Regel es verbietet und ob ein Satz es meint, sind drei verschiedene Fragen, und jede wird für sich beantwortet. Die zweite und die dritte passen nur zu Regeln und Sätzen, die allein von den beiden Fragen des Blatts abhängen, wie „Jeder große Knopf ist rot“ und „groß ODER rot“.
+- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ob ein Feld leer ist, ob eine Regel es verbietet und ob ein Satz es meint, sind drei verschiedene Fragen, und jede wird für sich beantwortet. Die zweite und die dritte haben für ein Feld nur dann eine klare Antwort, wenn die Regel oder der Satz für alles in diesem Feld gleich ausfällt. Sicher ist das bei Regeln und Sätzen, die allein von den beiden Fragen des Blatts abhängen, wie „Jeder große Knopf ist rot“ und „groß ODER rot“.
 
-  | Station | Frage an das Feld | Beispiel „groß und blau“ in Adas Aufbau mit den Folien |
+  | Station | Frage an das Feld | Beispiel „groß und blau“ gleich nach Adas Aufbau in Abschnitt 3 |
   |---|---|---|
   | 0 | Liegt etwas darin? | Ja, ein großer blauer Knopf. |
   | 1 | Erlaubt die Regel, dass etwas darin liegt? | Die Regel „Jeder große Knopf ist rot“ verbietet es. |
@@ -257,13 +257,13 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 
 ### Lösungen
 
-- Rückblick: Verboten war das Feld „rot, aber eckig“, solange die Regel gilt. Das andere, „blau und eckig“, war nur gerade leer, dorthin durften die blauen Quadrate. Die Wetterregel verbietet „Regen, aber trocken“.
+- Rückblick: Die Regel verbot das Feld „rot, aber eckig“. Das andere, „blau und eckig“, war nur gerade leer, dorthin durften die blauen Quadrate. Die Wetterregel verbietet „Regen, aber trocken“.
 - Schanzentest 1: „Klein UND blau“ meint ein Feld, nämlich „klein und blau“. „Klein ODER blau“ meint drei Felder, alle außer „groß und rot“. „NICHT klein“ meint die beiden linken Felder.
 - Schanzentest 2: Nein. Wer bei UND aufsteht, hat zwei Ja-Karten, also auch mindestens eine. Er steht bei ODER ebenfalls auf.
 - Schanzentest 3: Bei „Dieser Knopf ist groß“ kommt „Nein“ nach oben, bei „Dieser Knopf ist NICHT groß“ „Ja“.
 - Für Große 4: „klein und blau“, denn da stimmt nur klein, und „groß und rot“, denn da stimmt nur rot. Bei „klein und rot“ stimmt beides, bei „groß und blau“ keines.
 - Für Große 5: Im ersten Paar sind beide Male dieselben drei Felder ausgemalt, alle außer „groß und rot“. Im zweiten Paar ist beide Male nur „klein und blau“ ausgemalt. Das sind die beiden Regeln von De Morgan.
-- Für Große 6: Ja, denn du hast in jedes Feld einen passenden Knopf gelegt. Nein, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für diese Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel.
+- Für Große 6: Ja, denn du hast in jedes Feld einen passenden Knopf gelegt. Nein, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für diese Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel. Liegt der Knopf neben dem Blatt, heißt es: Nein, Nein, Ja. Der Satz meint das Feld weiter, auch wenn es leer ist, und für diese Dose stimmt die Regel weiterhin nicht, denn der große blaue Knopf gehört ja noch dazu.
 - Für Große 7: Für UND liegen die Schalter in Reihe: Batterie, Schalter 1, Schalter 2, Lämpchen und zurück zur Batterie. Für ODER liegen sie elektrisch parallel: Sie bilden zwei getrennte Wege zwischen denselben zwei Punkten, und von dort führt der Strom durch das Lämpchen zurück zur Batterie. In der Reihenfolge 00, 01, 10, 11 leuchtet das Lämpchen bei UND nur bei 11, bei ODER bei 01, 10 und 11.
 
 ### Quellen
@@ -278,7 +278,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, doppelte Verneinung und De Morgan. (Volltext)
 - Cornell University, CS 3410: [From Transistors to Logic Gates and Logic Circuits](https://www.cs.cornell.edu/courses/cs3410/2019sp/schedule/slides/02-gates-notes.pdf) (Vorlesungsunterlagen)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `7dc0acd`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `183d791`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 

@@ -6,7 +6,7 @@
 
 Wenn … dann. Ein Pfeil verbindet zwei Unterscheidungen, und er zeigt nur in eine Richtung.
 
-**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und auf dem Vier-Felder-Blatt das Feld, das eine Regel verbietet, auch wenn gerade zwei Felder leer sind. Dazu legt es ein blaues Quadrat selbst ins richtige Feld und sagt, warum es dort liegen darf. Die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“ sind Zugabe.
+**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und dazu die Karte, auf der die Straße ohne Regen nass ist. Auf dem Vier-Felder-Blatt zeigt es das Feld, das eine Regel verbietet, auch wenn gerade zwei Felder leer sind, und legt ein blaues Quadrat selbst ins richtige Feld. Warum es dort liegen darf, kann es sagen oder zeigen. Die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“ sind Zugabe.
 
 ## Was du brauchst
 
@@ -19,8 +19,8 @@ Wenn … dann. Ein Pfeil verbindet zwei Unterscheidungen, und er zeigt nur in ei
 
 **Vorher vereinbaren:**
 
-- **Das Blatt:** Links und oben heißt Ja, rechts und unten heißt Nein. Die erste Frage entscheidet über links und rechts, die zweite über oben und unten. Bei einer Wenn-dann-Regel ist der Wenn-Teil die erste Frage.
-- **Die Bilder:** Eine Wolke mit Tropfen heißt „es regnet“, eine Sonne heißt „es regnet nicht“. Sonnenregen gibt es in diesem Spiel nicht. Eine Pfütze heißt „die Straße ist nass“, eine helle Straße ohne Pfütze heißt „die Straße ist trocken“, und etwas dazwischen gibt es auch nicht.
+- **Das Blatt:** Links und oben heißt Ja, rechts und unten heißt Nein. Die erste Frage entscheidet über links und rechts, die zweite über oben und unten. Bei einer Wenn-dann-Regel ist der Wenn-Teil die erste Frage und der Dann-Teil die zweite, beide genau so, wie sie dastehen, auch mit einem „nicht“ darin.
+- **Die Bilder:** Eine Wolke mit Tropfen heißt „es regnet“, eine Sonne heißt „es regnet nicht“. Sonnenregen gibt es in diesem Spiel nicht. Eine Pfütze heißt „die Straße ist nass“, eine helle Straße ohne Pfütze heißt „die Straße ist trocken“, und etwas dazwischen gibt es auch nicht. Bei den Formkarten zählt das Zeichen auf der Karte: seine Farbe und ob es rund oder eckig ist.
 - **Der Augenblick:** Jede Bildkarte zeigt einen einzigen Moment an einer einzigen Stelle der Straße. Auf einer anderen Karte dürfen Moment und Stelle andere sein. „Es regnet“ meint das Wetter rund um diese Stelle.
 - **Die Regel:** Nehmen wir eine Regel ins Spiel, dann gilt sie dort. Ob sie draußen immer stimmt, ist eine eigene Frage. Die stellen wir erst am Ende.
 
@@ -73,7 +73,7 @@ Ada überlegt. „Da darf nichts hin. Das verbietet die Regel.“
 
 „Also leer, so wie das Fach bei deinen Knöpfen?“
 
-„Leer ist es auch“, sagt Ada. „Aber bei den Knöpfen war nur gerade nichts da. Hier darf nichts hin, solange die Regel gilt.“
+„Leer ist es auch“, sagt Ada. „Aber bei den Knöpfen war nur gerade nichts da. Dieses Feld verbietet die Regel. Solange sie gilt, bleibt es leer.“
 
 „Und die Karte mit dem Sprenger? Ist die gegen die Regel?“
 
@@ -93,13 +93,13 @@ Ada räumt die Bildkarten weg. Die erste Frage heißt jetzt: Bist du rot? Die zw
 
 „Nein. Blaue Karten dürfen auch rund sein. Die Regel legt nur fest, wie die roten sind.“
 
-Mama sammelt die Karten wieder ein, mischt sie und legt den Stapel verdeckt hin. Dann zieht sie eine Karte und versteckt sie hinter dem Rücken. „Sie ist rund“, verrät sie.
+Mama sammelt die Karten wieder ein und nimmt den Stapel hinter den Rücken, wo Ada nichts sieht. Dort sucht sie eine Karte mit einem Kreis heraus. „Sie ist rund“, verrät sie.
 
 „Dann kann sie rot sein oder blau“, sagt Ada. „Das weiß ich nicht.“
 
 > **Zugabe:** Die nächste Karte ist schwerer. Sie darf auch ein andermal drankommen.
 
-Mama zieht eine andere. „Diese ist eckig.“
+Hinter dem Rücken sucht Mama eine andere heraus. „Diese ist eckig.“
 
 „Dann ist sie nicht rot!“, ruft Ada. „Sonst wäre sie rund. Das sagt ja die Regel.“
 
@@ -137,11 +137,11 @@ Bit denkt lange nach. Dann sagt es: „Ihr hört manchmal mehr, als gesagt wird.
 
 Ada schaut auf das Blatt.
 
-„Jede Wenn-dann-Regel verbietet nur ein einziges Feld: erst Ja, dann Nein. Regen, aber trocken. Rot, aber eckig. Auf unserem Blatt ist das immer links unten. Die anderen drei Felder verbietet sie nicht.“
+„Jede Wenn-dann-Regel verbietet nur ein einziges Feld: erst Ja, dann Nein. Regen, aber trocken. Rot, aber eckig. Auf unserem Blatt ist das immer links unten, so wie wir es eingerichtet haben. Die anderen drei Felder verbietet sie nicht.“
 
 „Und wenn ich nur das Ende kenne?“, fragt Bit.
 
-„Bei nass ist beides möglich, Regen oder kein Regen. Bei rund auch, rot oder blau. Aber bei trocken weiß ich es, solange die Regel gilt: Dort regnet es gerade nicht. Und bei eckig auch: Die Karte ist nicht rot. Sonst läge sie ja im verbotenen Feld.“
+„Bei nass ist beides möglich, Regen oder kein Regen. Bei rund auch, rot oder blau. Aber bei trocken weiß ich es, solange die Regel gilt: Dort regnet es gerade nicht. Und bei eckig auch: Die Karte ist nicht rot. Sonst gehörte sie ja ins verbotene Feld.“
 
 Erst jetzt bekommt ihre Entdeckung einen Namen: Ein Wenn-dann-Satz ist ein **Versprechen**, dass ein bestimmtes Feld leer bleibt. Und ein Pfeil hat eine **Richtung**.
 
@@ -156,7 +156,7 @@ Ada und Bit schreiben selbst auf, was sie gedacht haben.
 | Wer | Was ich dachte | Was wirklich passiert ist | Warum |
 |---|---|---|---|
 | Ada | Die Straße ist nass, also regnet es. | Es regnete gar nicht. | Die Straße kann auch ohne Regen nass sein, zum Beispiel vom Sprenger. Der Pfeil zeigt nur von Regen zu nass. |
-| Bit | Mama meint nur, was sie gesagt hat: Nach dem Aufräumen gibt's Eis. | Mama meinte zusätzlich: ohne Aufräumen kein Eis. | Ich habe nur auf die Wörter geachtet, nicht darauf, was Mama wollte. |
+| Bit | Mama meint nur, was sie gesagt hat: Nach dem Aufräumen gibt's Eis. | Ada hat herausgehört, dass Mama auch meinte: ohne Aufräumen kein Eis. | Ich habe nur auf die Wörter geachtet, nicht darauf, was Mama wohl wollte. |
 | *du* | | | |
 
 ## 6 · Erklär es Bit
@@ -174,7 +174,7 @@ Ada erklärt Bit, warum eine nasse Straße noch nicht heißt, dass es regnet. Bi
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Malen und Sortieren sind dabei erlaubt.
 
 1. Es gilt: Wenn es ein Apfel ist, dann ist es Obst. Mama denkt sich etwas aus und verrät nur: „Es ist Obst.“ Ist es ein Apfel? Zum Überlegen helfen ein Apfel und eine Banane auf dem Tisch.
-2. Welches Feld muss bei der Apfel-Regel leer bleiben?
+2. Welches Feld verbietet die Apfel-Regel?
 3. Erfinde eine eigene Wenn-dann-Regel, zum Beispiel über das Obst in eurer Obstschale. Mal einen Pfeil dafür und zeig, welches Feld sie verbietet. Stimmt deine Regel für alles, wovon sie spricht? Wie findest du es heraus?
 
 **Für Große:**
@@ -200,7 +200,7 @@ Mit dieser Station beginnt der zweite Faden. Der Pfeil begleitet uns bis zum Sch
 - **Die Implikation.** In der klassischen Aussagenlogik ist A → B genau dann falsch, wenn A wahr und B falsch ist. In den drei anderen Fällen ist A → B wahr, auch wenn A gar nicht eintritt. Dass ein Wenn-dann-Satz über Fälle ohne Regen nichts verbietet, wirkt seltsam, folgt aber genau aus dieser Festlegung.
 - **Einzelfall und Regel.** „Wenn es regnet, ist die Straße nass“ meint hier nicht einen einzigen Fall, sondern alle Fälle einer bestimmten Menge: alle Karten im Stapel oder alle Momente an allen Stellen, von denen man spricht. Gilt die Regel, bleibt das verbotene Feld für diese ganze Menge leer. Zu jeder Regel gehört deshalb die Frage: Für welche Fälle soll sie gelten? Mit Regeln wie der Wetterregel meinen wir in dieser Station Behauptungen darüber, wie die Fälle sind. Eine Vorschrift wie „Wer Bier trinkt, muss über 19 sein“ ist etwas anderes: Ein Verstoß widerlegt sie nicht, er verletzt sie.
 - **Was zu einem Fall gehört.** Bei der Wetterregel gehören Regen und Straße in jedem Fall zum selben Moment und zur selben Stelle, sonst gehen die Schlüsse schief: Eine Straße, auf die am Morgen Regen fiel, kann am Nachmittag trocken sein. Von Fall zu Fall dürfen Moment und Stelle wechseln. Andere Regeln verbinden verschiedene Zeitpunkte, etwa das Aufräumen und das Eis danach. Wichtig ist nur, dass klar ist, was zu einem Fall gehört.
-- **Leer ist nicht dasselbe wie verboten.** In Station 0 war ein Fach leer, aber nicht verboten: In der Dose lag nur gerade kein passender Knopf. Hier ist ein Feld leer und außerdem verboten, solange die Regel gilt. Ansehen kann man einem leeren Feld nicht, ob es auch verboten ist. Deshalb liegen beim Formkarten-Spiel zuerst nur die Kreise auf dem Blatt: Dann sind zwei Felder leer, aber nur eines ist verboten. In Station 2 kommt eine dritte Frage dazu.
+- **Leer ist nicht dasselbe wie verboten.** In Station 0 war ein Fach leer, aber nicht verboten: In der Dose lag nur gerade kein passender Knopf. Hier verbietet die Regel ein Feld, und solange sie gilt, bleibt es leer. Ansehen kann man einem leeren Feld nicht, ob es auch verboten ist. Deshalb liegen beim Formkarten-Spiel zuerst nur die Kreise auf dem Blatt: Dann sind zwei Felder leer, aber nur eines ist verboten. In Station 2 kommt eine dritte Frage dazu.
 - **Bilder sind Vereinbarungen.** Eine Wolke bedeutet nicht immer Regen, und Sonne schließt Regen nicht aus. Deshalb legt die Station vorher fest, wofür jedes Bild steht.
 - **Keine Umkehrung.** Aus A → B folgt nicht B → A. Wer allein aus der nassen Straße auf Regen schließt, begeht einen klassischen Fehlschluss, die Bejahung des Konsequens.
 - **Was man doch schließen kann.** Aus A → B und „nicht B“ folgt „nicht A“. Dieser Schluss heißt Modus tollens. Er braucht beide Voraussetzungen: Die Straße ist trocken, und die Regel gilt. Die Brückenkarte widerlegt deshalb für unsere Karten nicht den Schluss, sondern die Regel, auf die er sich stützt. Kinder sollen also nicht lernen, dass Rückschlüsse verboten sind, sondern welcher erlaubt ist.
@@ -228,7 +228,7 @@ Station 1 ist die Wurzel des zweiten Fadens. Station 2 (UND, ODER, NICHT) verbin
 - Rückblick: Bei zwei Fragen sind es vier Fächer. Der Knopf darf wieder hinein. Das Fach ist nur gerade leer, verboten ist es nicht.
 - Schanzentest 1: Das weiß man nicht. Es kann ein Apfel sein, aber auch eine Banane oder ein anderes Obst. Die Regel sagt: Jeder Apfel ist Obst. Sie sagt nicht: Jedes Obst ist ein Apfel.
 - Schanzentest 2: das Feld „Apfel, aber kein Obst“.
-- Schanzentest 3: Hier gibt es zwei Dinge zu sehen. Erstens, ob das Kind das verbotene Feld richtig zeigt. Zweitens, ob seine Regel für alles stimmt, wovon sie spricht. Wer für eine Schale mit einer Banane sagt „Jede Banane ist ein Apfel“ und auf das Feld „Banane, aber kein Apfel“ zeigt, hat das verbotene Feld richtig gefunden, aber eine Regel aufgestellt, die für diese Schale nicht stimmt.
+- Schanzentest 3: Hier gibt es zwei Dinge zu sehen. Erstens, ob das Kind das verbotene Feld richtig zeigt. Zweitens, ob seine Regel für alles stimmt, wovon sie spricht. Wer für eine Schale mit einer Banane sagt „Jede Banane ist ein Apfel“ und auf das Feld „Banane, aber kein Apfel“ zeigt, hat das verbotene Feld richtig gefunden, aber eine Regel aufgestellt, die für diese Schale nicht stimmt. Herausfinden kann man es bei einer Schale, indem man jede Frucht anschaut, auf die der Wenn-Teil passt.
 - Für Große 4: ins verbotene Feld „Regen, aber trocken“. Für alle unsere Karten zusammen stimmt die Regel dann nicht mehr. Man könnte sie einschränken, etwa auf ungeschützte Stellen, müsste die neue Regel aber wieder prüfen. Weil die alte Regel widerlegt ist, darf man sich auch beim Schluss von „trocken“ auf „kein Regen“ nicht mehr auf sie stützen. Für die echte Straße braucht es einen echten Fall: eine Stelle, an der es rundherum regnet und die Straße im selben Moment trocken ist, zum Beispiel unter einer Brücke.
 - Für Große 5: Für den alten Stapel stimmte die Regel. Im neuen Stapel gehört das rote Quadrat ins verbotene Feld „rot, aber eckig“. Ein einziges Gegenbeispiel genügt, und die Regel ist für diesen Stapel widerlegt.
 - Für Große 6: die Karte „Regen“, denn auf ihrer Rückseite muss „nass“ stehen, und die Karte „trocken“, denn auf ihrer Rückseite darf nicht „Regen“ stehen. Die Karten „kein Regen“ und „nass“ können nicht gegen die Regel verstoßen. Nach dem Umdrehen weiß man es für diese vier Karten sicher, über andere Karten sagt das nichts. Zeigt schon die erste umgedrehte Karte einen Verstoß, kann man aufhören: Dann hat Bit sicher nicht recht.
@@ -248,7 +248,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Dan Sperber, Francesco Cara & Vittorio Girotto (1995): [Relevance theory explains the selection task](https://www.dan.sperber.fr/wp-content/uploads/2009/09/SperberCaraGirotto.pdf). *Cognition* 57, 31–95. (Volltext, S. 32–33)
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, Implikation und Modus tollens. (Volltext)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `7dc0acd`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `183d791`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
