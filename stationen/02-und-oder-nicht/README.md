@@ -278,7 +278,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, doppelte Verneinung und De Morgan. (Volltext)
 - Cornell University, CS 3410: [From Transistors to Logic Gates and Logic Circuits](https://www.cs.cornell.edu/courses/cs3410/2019sp/schedule/slides/02-gates-notes.pdf) (Vorlesungsunterlagen)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `74d5c28`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `371c0b8`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
