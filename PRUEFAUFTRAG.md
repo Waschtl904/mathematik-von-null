@@ -2,24 +2,24 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der immer gleich bleibt und hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `371c0b8`, bereitgestellt am 26.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `635af90`, bereitgestellt am 26.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/371c0b8de44b22192f393340ea21edfdd65ea283/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/371c0b8de44b22192f393340ea21edfdd65ea283/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/635af9070ae0c71c42866ddef0c7be4b58189c76/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/635af9070ae0c71c42866ddef0c7be4b58189c76/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/371c0b8de44b22192f393340ea21edfdd65ea283/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/371c0b8de44b22192f393340ea21edfdd65ea283/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/371c0b8de44b22192f393340ea21edfdd65ea283/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/635af9070ae0c71c42866ddef0c7be4b58189c76/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/635af9070ae0c71c42866ddef0c7be4b58189c76/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/635af9070ae0c71c42866ddef0c7be4b58189c76/stationen/02-und-oder-nicht/README.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/74d5c28...371c0b8
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/371c0b8...635af90
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `371c0b8`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `635af90`.
 
 ## Auftrag für Perplexity
 
