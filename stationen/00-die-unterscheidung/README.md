@@ -174,7 +174,7 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Bauen, Zeigen und Zählen sind dabei erlaubt.
 
 1. Bit stellt noch eine vierte Frage: „Glänzt du?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
-2. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort bei deinen Knöpfen mit geschlossenen Augen spüren, bei welchen nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
+2. Lass dir deine Knöpfe gemischt in die Hand geben. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort mit geschlossenen Augen spüren, bei welchen nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
 
 **Für Große**, wenn Zahlen schon Spaß machen:
 
@@ -224,7 +224,7 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 
 - Rätsel für Große: In Fach 0 1 1 gehört die Sorte klein, rot, vier Löcher, in Fach 0 0 0 die Sorte klein, blau, zwei Löcher. In Adas Dose ist Fach 0 1 1 leer.
 - Schanzentest 1: In jedes Fach kommt eine neue Wand, aus jedem Fach werden zwei. Die Fächer verdoppeln sich.
-- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Bei deinen kann das anders ausgehen, probier es aus. Erschließen lässt sich die Farbe manchmal trotzdem. Wer zum Beispiel weiß, dass in einer Dose alle roten Knöpfe rau und alle blauen glatt sind, schließt vom Gefühl auf die Farbe. Und wer weiß, dass in Adas Dose gerade kein kleiner roter Knopf mit vier Löchern liegt, weiß bei einem kleinen Knopf mit vier Löchern aus dieser Dose auch mit geschlossenen Augen, dass er blau ist. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
+- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Ob du Größe und Löcher auch bei deinen Knöpfen spürst, probier aus. Die Farbe kann man nicht spüren, aber manchmal erschließen. Wer zum Beispiel weiß, dass in einer Dose alle roten Knöpfe rau und alle blauen glatt sind, schließt vom Gefühl auf die Farbe. Und wer weiß, dass in Adas Dose gerade kein kleiner roter Knopf mit vier Löchern liegt, weiß bei einem kleinen Knopf mit vier Löchern aus dieser Dose auch mit geschlossenen Augen, dass er blau ist. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
 - Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben. Aus Adas leerem Fach 0 1 1 werden die Fächer 0 1 1 1 und 0 1 1 0. Solange ihre Dose gleich bleibt, sind beide leer.
 - Für Große 4: fünf Fragen, denn 2, 4, 8, 16, 32.
 
@@ -244,7 +244,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 - Stephen Cook: [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf). Offizielle Problembeschreibung des Clay Mathematics Institute. (Volltext, Abschnitt 1)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `183d791`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `6237f2a`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 

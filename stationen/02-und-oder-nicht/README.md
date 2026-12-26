@@ -6,7 +6,7 @@
 
 Drei kleine Wörter, aus denen man große Gedanken baut. Und weil eines davon im Alltag mehrere Bedeutungen hat, lernen wir hier, genau festzulegen, wann ein Satz stimmt.
 
-**Das reicht für heute:** Dein Kind zeigt mit den Folien, einen Auftrag nach dem anderen, welche Felder „groß UND rot“, „groß ODER rot“ und „NICHT groß“ meinen. Wer nur so weit kommt, springt danach gleich zur Vereinbarung am Ende von Abschnitt 4. Alles andere ist Zugabe.
+**Das reicht für heute:** Dein Kind zeigt mit den Folien, einen Auftrag nach dem anderen, welche Felder „groß UND rot“, „groß ODER rot“ und „NICHT groß“ meinen. Wer nur so weit kommt, springt danach gleich zur Vereinbarung am Ende von Abschnitt 4 und zeigt „groß ODER rot“ dann noch einmal, diesmal ohne den Hinweis „mindestens eine Folie“. Alles andere ist Zugabe.
 
 ## Was du brauchst
 
@@ -204,9 +204,9 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-V
 
 **Für Große:**
 
-4. Welche Felder meint „entweder klein oder rot“?
+4. Verschieb die gelbe Folie auf „klein“. Welche Felder meint „entweder klein oder rot“? Leg die Folie danach zurück.
 5. Mal das Vier-Felder-Blatt zweimal auf. Mal im ersten Bild aus, was „NICHT (groß UND rot)“ meint, und im zweiten, was „NICHT groß ODER NICHT rot“ meint. Vergleich die beiden Bilder Feld für Feld. Probier dasselbe mit „NICHT (groß ODER rot)“ und „NICHT groß UND NICHT rot“.
-6. Leg wieder in jedes Feld einen passenden Knopf. Stell dann dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf darin? Dürfte einer darin liegen, wenn die Regel „Jeder große Knopf ist rot“ gilt? Und meint der Satz „groß ODER rot“ dieses Feld? Was verraten dir die ersten beiden Antworten zusammen? Leg dann den großen blauen Knopf neben das Blatt, er gehört weiter zur Dose, und stell die drei Fragen noch einmal.
+6. Räum das Blatt leer und leg in jedes Feld genau einen passenden Knopf. Stell dann dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf darin? Verbietet die Regel „Jeder große Knopf ist rot“ dieses Feld? Und meint der Satz „groß ODER rot“ dieses Feld? Was verraten dir die ersten beiden Antworten zusammen? Leg dann den großen blauen Knopf neben das Blatt, er gehört weiter zur Dose, und stell die drei Fragen noch einmal.
 7. Mit einem Erwachsenen: Ein geschlossener Schalter ist 1, ein offener 0. Baut zwei Stromkreise. Im ersten soll das Lämpchen genau dann leuchten, wenn beide Schalter geschlossen sind. Im zweiten soll es genau dann leuchten, wenn mindestens einer geschlossen ist. Probiert jedes Mal alle vier Schalterstellungen aus.
 
 **Sicherheitshinweise für Aufgabe 7:** Nur mit der Flachbatterie, nie an der Steckdose. Jeder Weg, auf dem Strom fließen kann, muss durch das Lämpchen führen. Die beiden Pole der Batterie dürfen nie direkt miteinander verbunden werden, sonst werden Kabel und Batterie heiß. Vor jedem Umbau wird die Batterie abgeklemmt, und ein Erwachsener prüft den Aufbau, bevor sie wieder angeschlossen wird.
@@ -227,14 +227,14 @@ Diese Station verbindet die Unterscheidungen aus Station 0. Ihre wichtigste Bots
 
 - **Drei Wahrheitsfunktionen.** In der klassischen Aussagenlogik ist „A und B“ genau dann wahr, wenn beide wahr sind, „A oder B“ genau dann, wenn mindestens eines wahr ist, und „nicht A“ genau dann, wenn A falsch ist. Mit den Folien heißt das: „groß UND rot“ ist doppelt bedeckt, „groß ODER rot“ mindestens einfach.
 - **Verneinung braucht einen Bezug.** Bei NICHT muss man sagen, was verneint wird. „NICHT groß“ meint die zwei Felder ohne gelbe Folie, auch wenn auf einem davon die grüne liegt. Ganz unbedeckt ist nur das eine Feld „NICHT (groß ODER rot)“. Außerdem heißt „nicht groß“ nur deshalb „klein“, weil wir vereinbart haben, dass jeder Knopf entweder groß oder klein ist. Allgemein meint NICHT alle übrigen Fälle in der Menge, über die wir gerade sprechen. In der klassischen Logik ist „nicht nicht A“ dasselbe wie A.
-- **Einschließendes und ausschließendes Oder.** Das logische ODER schließt „beides“ ein. Das ausschließende „entweder … oder“ bedeutet „mindestens eines, aber nicht beides“, also (A ∨ B) ∧ ¬(A ∧ B). „Nicht beides“ allein reicht nicht, denn das wäre auch bei „keins“ erfüllt. Mit den Folien sind es die einfach bedeckten Felder. In der Informatik heißt diese Verknüpfung XOR.
+- **Einschließendes und ausschließendes Oder.** Das logische ODER schließt „beides“ ein. Das ausschließende „entweder … oder“ bedeutet „mindestens eines, aber nicht beides“, also (A ∨ B) ∧ ¬(A ∧ B). „Nicht beides“ allein reicht nicht, denn das wäre auch bei „keins“ erfüllt. Mit den Folien sind es die einfach bedeckten Felder, wenn die beiden Folien die beiden Teile des Satzes zeigen. In der Informatik heißt diese Verknüpfung XOR.
 - **ODER umfasst UND.** Das doppelt bedeckte Feld gehört immer zu den bedeckten. Bleiben beim Aufsteh-Spiel dieselben Karten liegen, stehen bei ODER deshalb nie weniger auf als bei UND: Zusätzlich stehen genau die auf, die genau eine Ja-Karte haben. Gleich viele sind es also genau dann, wenn niemand genau eine Ja-Karte hat. Tauscht jemand zwischen den Runden seine Karten aus, ist das nicht mehr sicher.
-- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ob ein Feld leer ist, ob eine Regel es verbietet und ob ein Satz es meint, sind drei verschiedene Fragen, und jede wird für sich beantwortet. Die zweite und die dritte haben für ein Feld nur dann eine klare Antwort, wenn die Regel oder der Satz für alles in diesem Feld gleich ausfällt. Sicher ist das bei Regeln und Sätzen, die allein von den beiden Fragen des Blatts abhängen, wie „Jeder große Knopf ist rot“ und „groß ODER rot“.
+- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ob ein Feld leer ist, ob eine Regel es verbietet und ob ein Satz es meint, sind drei verschiedene Fragen, und jede wird für sich beantwortet. Die zweite und die dritte gelten für alles, was in das Feld gehören kann, nicht nur für das, was gerade darin liegt. Ihre Antwort kann deshalb auch „zum Teil“ sein, außer bei Regeln und Sätzen, die allein von den beiden Fragen des Blatts abhängen, wie „Jeder große Knopf ist rot“ und „groß ODER rot“.
 
   | Station | Frage an das Feld | Beispiel „groß und blau“ gleich nach Adas Aufbau in Abschnitt 3 |
   |---|---|---|
   | 0 | Liegt etwas darin? | Ja, ein großer blauer Knopf. |
-  | 1 | Erlaubt die Regel, dass etwas darin liegt? | Die Regel „Jeder große Knopf ist rot“ verbietet es. |
+  | 1 | Verbietet die Regel dieses Feld? | Ja, die Regel „Jeder große Knopf ist rot“ verbietet es. |
   | 2 | Meint der Satz dieses Feld? | „groß ODER rot“ meint es, „groß UND rot“ nicht. |
 
   Weil dort trotzdem ein Knopf liegt, stimmt die Regel für Adas Dose nicht. Beim ursprünglichen Formkarten-Stapel in Station 1, noch ohne das rote Quadrat, war das Feld „rot, aber eckig“ dagegen leer und verboten, und dort stimmte die Regel.
@@ -263,7 +263,7 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 - Schanzentest 3: Bei „Dieser Knopf ist groß“ kommt „Nein“ nach oben, bei „Dieser Knopf ist NICHT groß“ „Ja“.
 - Für Große 4: „klein und blau“, denn da stimmt nur klein, und „groß und rot“, denn da stimmt nur rot. Bei „klein und rot“ stimmt beides, bei „groß und blau“ keines.
 - Für Große 5: Im ersten Paar sind beide Male dieselben drei Felder ausgemalt, alle außer „groß und rot“. Im zweiten Paar ist beide Male nur „klein und blau“ ausgemalt. Das sind die beiden Regeln von De Morgan.
-- Für Große 6: Ja, denn du hast in jedes Feld einen passenden Knopf gelegt. Nein, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für diese Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel. Liegt der Knopf neben dem Blatt, heißt es: Nein, Nein, Ja. Der Satz meint das Feld weiter, auch wenn es leer ist, und für diese Dose stimmt die Regel weiterhin nicht, denn der große blaue Knopf gehört ja noch dazu.
+- Für Große 6: Ja, denn du hast in jedes Feld genau einen passenden Knopf gelegt. Ja, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für diese Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel. Liegt der Knopf neben dem Blatt, heißt es: Nein, Ja, Ja. Der Satz meint das Feld weiter, auch wenn es leer ist, und für diese Dose stimmt die Regel weiterhin nicht, denn der große blaue Knopf gehört ja noch dazu.
 - Für Große 7: Für UND liegen die Schalter in Reihe: Batterie, Schalter 1, Schalter 2, Lämpchen und zurück zur Batterie. Für ODER liegen sie elektrisch parallel: Sie bilden zwei getrennte Wege zwischen denselben zwei Punkten, und von dort führt der Strom durch das Lämpchen zurück zur Batterie. In der Reihenfolge 00, 01, 10, 11 leuchtet das Lämpchen bei UND nur bei 11, bei ODER bei 01, 10 und 11.
 
 ### Quellen
@@ -278,7 +278,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, doppelte Verneinung und De Morgan. (Volltext)
 - Cornell University, CS 3410: [From Transistors to Logic Gates and Logic Circuits](https://www.cs.cornell.edu/courses/cs3410/2019sp/schedule/slides/02-gates-notes.pdf) (Vorlesungsunterlagen)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `183d791`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `6237f2a`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
