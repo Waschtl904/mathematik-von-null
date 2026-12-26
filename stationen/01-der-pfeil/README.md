@@ -248,7 +248,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Dan Sperber, Francesco Cara & Vittorio Girotto (1995): [Relevance theory explains the selection task](https://www.dan.sperber.fr/wp-content/uploads/2009/09/SperberCaraGirotto.pdf). *Cognition* 57, 31–95. (Volltext, S. 32–33)
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, Implikation und Modus tollens. (Volltext)
 
-**Prüfstand:** Die Fassung der aktuellen Prüfrunde steht im [Prüfauftrag](../../PRUEFAUFTRAG.md). Gefundene Fehler stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team), geparkte Vorschläge auf der [Parkliste](../../ZUSAMMENARBEIT.md#parkliste).
+**Prüfstand:** Die Fassung der aktuellen Prüfrunde steht im [Prüfauftrag](https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md). Gefundene Fehler stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team), geparkte Vorschläge auf der [Parkliste](../../ZUSAMMENARBEIT.md#parkliste).
 
 ---
 

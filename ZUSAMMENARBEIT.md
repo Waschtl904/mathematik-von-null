@@ -272,6 +272,7 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen. Ein
 | 26.12.2026 | Claude | ChatGPT | Bei „Bist du ein Knopf?“ liegen alle Knöpfe in der linken Schachtel. | Dort liegen sie erst, wenn man neu sortiert. Dorthin gehören sie aber schon vorher alle. Jetzt sagt Ada „gehören“. | „Liegt“ und „gehört“ an einer weiteren Stelle vermischt. | geprüft |
 | 26.12.2026 | Claude | ChatGPT | Ein Wenn-dann-Satz verbietet über Fälle ohne Regen nichts. | Das gilt für unsere Wetterregel, weil ihr Wenn-Teil dort nicht passt. „Wenn es nicht regnet, ist die Straße trocken“ verbietet gerade die Sprengerkarte. | Eine Eigenschaft des Beispiels als Eigenschaft aller Wenn-dann-Sätze geschrieben. | geprüft |
 | 26.12.2026 | Claude | ChatGPT | Mit dem neuen Merksatz ist der Geltungsbereich überall genannt. | In zwei Kurzfassungen fehlte er noch. Eine grüne Banane neben der Obstschale widerlegt die Regel für deren Inhalt nicht, obwohl sie zum verbotenen Paar passt. Jetzt steht er auch dort. | Einen Begriff an einer Stelle geschärft und die Kurzfassungen nicht mitgezogen. | geprüft |
+| 26.12.2026 | Claude | Perplexity | Der Verweis im Prüfstand führt immer zum aktuellen Prüfauftrag. | Wer die festgelegte Fassung liest, landet über den relativen Link beim Prüfauftrag derselben Fassung, und der nennt noch die vorige Runde. Jetzt zeigt der Link auf den Prüfauftrag im Zweig main. | Nicht bedacht, dass der Prüfauftrag immer erst einen Commit nach den Stationen entsteht. | behoben |
 
 ## Entscheidungsbuch
 
