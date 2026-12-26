@@ -15,7 +15,7 @@ An diesem Projekt arbeiten vier: ein Mensch und drei KIs. Damit wir uns gegensei
 
 1. **Impuls:** Der Mensch gibt eine Idee, einen Wunsch oder eine Fangfrage.
 2. **Entwurf:** Claude schreibt die Station ins Repo.
-3. **Prüfung:** Perplexity und ChatGPT lesen die Station über ihren Link, unabhängig voneinander.
+3. **Prüfung:** Claude legt den Auftrag für die Runde in PRUEFAUFTRAG.md ab und lädt ihn mit hoch. Perplexity und ChatGPT lesen ihn über einen kurzen, gleichbleibenden Auftrag, unabhängig voneinander.
 4. **Rückmeldung:** Der Mensch bringt Claude die Rückmeldungen, jeweils mit Absender.
 5. **Einarbeiten:** Claude arbeitet sie ein oder begründet, warum nicht. Wo es geht, korrigiert Claude durch Streichen statt Ergänzen, denn jeder neue Satz kann neue Fehler bringen. Danach verfolgt Claude jede geänderte Bedingung bis in Lösungen und Merksätze, hält bei jeder Veränderung am Material fest, welche späteren Aufgaben den alten Aufbau voraussetzen, rechnet alle Aufgaben nach und liest die ganze Station von vorn. Auch die Irrtumsleiter liest Claude dann als Ganzes und passt ältere Einträge an, die ein neuer berichtigt. Bei Streit entscheidet der Mensch.
 6. **Praxistest:** Der Mensch probiert die Station mit echten Dingen aus.
@@ -42,7 +42,27 @@ Die große Runde lohnt sich für fertige Stationen, nicht für jeden Satz. Sonst
 
 ## Aufträge zum Kopieren
 
-Für eine andere Station den Link zur Station austauschen. Nicht jede KI kann die Raw-Links öffnen, deshalb steht die normale GitHub-Seite jeweils dabei. Bei einer Gesamtprüfung bekommen alle Gegenleser Links auf dieselbe feste Fassung.
+**Am einfachsten:** Den Auftrag jeder Prüfrunde legt Claude in [PRUEFAUFTRAG.md](PRUEFAUFTRAG.md) ab. Dann genügen diese zwei kurzen Aufträge, die immer gleich bleiben, je in einem neuen Chat.
+
+**Für Perplexity, kurz:**
+
+```
+Du bist Faktenprüfer im deutschsprachigen Lernprojekt „Mathematik von Null“. Dein Auftrag steht in dieser Datei, unter „Auftrag für Perplexity“ und in den Abschnitten für alle Gegenleser:
+https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md
+(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/PRUEFAUFTRAG.md)
+Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten.
+```
+
+**Für ChatGPT, kurz:**
+
+```
+Du bist Mathe-Gegenleser im deutschsprachigen Lernprojekt „Mathematik von Null“. Dein Auftrag steht in dieser Datei, unter „Auftrag für ChatGPT“ und in den Abschnitten für alle Gegenleser:
+https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md
+(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/PRUEFAUFTRAG.md)
+Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten.
+```
+
+Die langen Aufträge darunter sind die Vorlage dafür und gehen auch direkt. Für eine andere Station den Link zur Station austauschen. Nicht jede KI kann die Raw-Links öffnen, deshalb steht die normale GitHub-Seite jeweils dabei. Bei einer Gesamtprüfung bekommen alle Gegenleser Links auf dieselbe feste Fassung.
 
 **Für Perplexity:**
 
@@ -191,3 +211,4 @@ Regeln:
 | 25.12.2026 | Die Stationen 0 bis 2 werden gemeinsam noch einmal streng gegengeprüft. | Das Fundament muss stimmen, auf dem wir aufbauen. |
 | 25.12.2026 | Das Fundament steht erst, wenn kein A, kein B und kein C mehr zu finden ist, egal, wie lange wir dafür brauchen. Daran messen wir es: Beide Gegenleser finden zweimal hintereinander, jeweils in einem neuen Chat und an derselben unveränderten Fassung, nichts mehr, was nicht schon entschieden ist. | Auf den ersten drei Stationen baut alles Weitere auf. |
 | 25.12.2026 | Alle Gegenleser bekommen denselben Kernauftrag: Gegenbeispiele suchen, das Material Schritt für Schritt durch die Station verfolgen und geänderte Stellen in allen erlaubten Lagen prüfen. Dazu kommt jeweils ihre Spezialität. | Bei der Prüfung von `4ea59b0` fand ChatGPT 18 Funde und Perplexity keinen, weil beide verschieden gesucht hatten. Ein „nichts gefunden“ zählt nur so viel wie die Suche dahinter. |
+| 26.12.2026 | Den Auftrag jeder Prüfrunde legt Claude in PRUEFAUFTRAG.md ab und lädt ihn mit den Stationen hoch. Der Mensch gibt den Gegenlesern nur noch zwei kurze Aufträge, die immer gleich bleiben. | Weniger Kopierarbeit für den Menschen, und alle Gegenleser lesen denselben Auftrag. |
