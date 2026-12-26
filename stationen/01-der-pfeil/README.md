@@ -57,7 +57,7 @@ Dann malt sie den Rasensprenger dazu, wie er auf die Straße spritzt, und auch v
 
 Ada hüpft. Als Bit wieder hinschaut, steht sie in der Pfütze.
 
-„Woher bist du gekommen?“, fragt Bit und überlegt. „Du weißt es. Aber ich kann es nicht wissen. Zu dir führen zwei Pfeile.“
+„Woher bist du gekommen?“, fragt Bit und überlegt. „Du weißt es. Aber die Pfütze verrät es nicht. Zu ihr führen zwei Pfeile.“
 
 ### Die vier Felder
 
@@ -93,11 +93,11 @@ Ada räumt die Bildkarten weg. Die erste Frage heißt jetzt: Bist du rot? Die zw
 
 „Nein. Blaue Karten dürfen auch rund sein. Die Regel legt nur fest, wie die roten sind.“
 
-Mama sammelt die Karten wieder ein und dreht sich so, dass nur sie die Karten sieht. Sie sucht eine Karte mit einem Kreis heraus und versteckt sie hinter dem Rücken. „Sie ist rund“, verrät sie.
+Mama sammelt die Karten wieder ein und hält den Stapel so, dass nur sie die Zeichen sieht. Sie sucht eine Karte mit einem Kreis heraus und behält sie in der Hand, ohne sie Ada zu zeigen. „Sie ist rund“, verrät sie.
 
 „Dann kann sie rot sein oder blau“, sagt Ada. „Das weiß ich nicht.“
 
-> **Zugabe:** Die nächste Karte ist schwerer. Sie darf auch ein andermal drankommen.
+> **Zugabe:** Die nächste Karte ist schwerer. Sie darf auch ein andermal drankommen, dann aber mit demselben Stapel wie hier, noch ohne das rote Quadrat.
 
 Wieder so, dass Ada nichts sieht, sucht Mama eine andere heraus. „Diese ist eckig.“
 
@@ -181,7 +181,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Malen un
 
 4. Jetzt prüfen wir die Wetterregel an unseren Karten. Leg die drei Bildkarten wieder so auf das Blatt wie vorhin und nimm die vierte dazu: Es regnet, aber unter der Brücke ist die Straße trocken. In welches Feld gehört sie? Stimmt die Regel noch für alle unsere Karten?
 5. Leg ein rotes Quadrat in den Stapel mit den Formkarten und zeig es Bit. Was wird aus der Regel „Jede rote Karte ist rund“?
-6. Das Kartenrätsel: Mama beschreibt heimlich vier neue Karten. Auf jeder steht auf einer Seite „Regen“ oder „kein Regen“ und auf der anderen „nass“ oder „trocken“. Sie legt sie so hin, dass du „Regen“, „kein Regen“, „nass“ und „trocken“ siehst. Bit behauptet über diese vier Karten: Wenn auf einer Seite „Regen“ steht, steht auf der anderen „nass“. Welche Karten musst du umdrehen, um sicher zu wissen, ob Bit recht hat? Such sie aus, bevor du die erste umdrehst.
+6. Das Kartenrätsel: Mama beschreibt heimlich vier neue Karten, durch die nichts durchscheint. Auf jeder steht auf einer Seite „Regen“ oder „kein Regen“ und auf der anderen „nass“ oder „trocken“. Sie legt sie so hin, dass du „Regen“, „kein Regen“, „nass“ und „trocken“ siehst. Bit behauptet über diese vier Karten: Wenn auf einer Seite „Regen“ steht, steht auf der anderen „nass“. Welche Karten musst du umdrehen, um sicher zu wissen, ob Bit recht hat? Such sie aus, bevor du die erste umdrehst.
 
 Wenn eine Antwort anders ist als unsere Lösung, kann sie trotzdem richtig sein. Frag nach, wie das Kind darauf gekommen ist.
 
@@ -228,7 +228,7 @@ Station 1 ist die Wurzel des zweiten Fadens. Station 2 (UND, ODER, NICHT) verbin
 - Rückblick: Bei zwei Fragen sind es vier Fächer. Der Knopf darf wieder hinein. Das Fach ist nur gerade leer, verboten ist es nicht.
 - Schanzentest 1: Das weiß man nicht. Es kann ein Apfel sein, aber auch eine Banane oder ein anderes Obst. Die Regel sagt: Jeder Apfel ist Obst. Sie sagt nicht: Jedes Obst ist ein Apfel.
 - Schanzentest 2: das Feld „Apfel, aber kein Obst“.
-- Schanzentest 3: Hier gibt es zwei Dinge zu sehen. Erstens, ob das Kind das verbotene Feld richtig zeigt. Zweitens, ob seine Regel für alles stimmt, wovon sie spricht. Wer für eine Schale mit einer Banane sagt „Jede Banane ist ein Apfel“ und auf das Feld „Banane, aber kein Apfel“ zeigt, hat das verbotene Feld richtig gefunden, aber eine Regel aufgestellt, die für diese Schale nicht stimmt. Herausfinden kann man es bei einer Schale, indem man jede Frucht prüft: Passt der Wenn-Teil, muss auch der Dann-Teil stimmen.
+- Schanzentest 3: Hier gibt es zwei Dinge zu sehen. Erstens, ob das Kind das verbotene Feld richtig zeigt. Zweitens, ob seine Regel für alles stimmt, wovon sie spricht. Wer für eine Schale mit einer Banane sagt „Jede Banane ist ein Apfel“ und auf das Feld „Banane, aber kein Apfel“ zeigt, hat das verbotene Feld richtig gefunden, aber eine Regel aufgestellt, die für diese Schale nicht stimmt. Herausfinden kann man es, indem man jeden Fall prüft, für den die Regel gelten soll: Passt der Wenn-Teil, muss auch der Dann-Teil stimmen. Spricht die Regel von den Früchten einer Schale, ist jede Frucht ein Fall.
 - Für Große 4: ins verbotene Feld „Regen, aber trocken“. Für alle unsere Karten zusammen stimmt die Regel dann nicht mehr. Man könnte sie einschränken, etwa auf ungeschützte Stellen, müsste die neue Regel aber wieder prüfen. Weil die alte Regel widerlegt ist, darf man sich auch beim Schluss von „trocken“ auf „kein Regen“ nicht mehr auf sie stützen. Für die echte Straße braucht es einen echten Fall: eine Stelle, an der es rundherum regnet und die Straße im selben Moment trocken ist, zum Beispiel unter einer Brücke.
 - Für Große 5: Für den alten Stapel stimmte die Regel. Im neuen Stapel gehört das rote Quadrat ins verbotene Feld „rot, aber eckig“. Ein einziges Gegenbeispiel genügt, und die Regel ist für diesen Stapel widerlegt.
 - Für Große 6: die Karte „Regen“, denn auf ihrer Rückseite muss „nass“ stehen, und die Karte „trocken“, denn auf ihrer Rückseite darf nicht „Regen“ stehen. Die Karten „kein Regen“ und „nass“ können nicht gegen die Regel verstoßen. Nach dem Umdrehen weiß man es für diese vier Karten sicher, über andere Karten sagt das nichts. Zeigt schon die erste umgedrehte Karte einen Verstoß, kann man aufhören: Dann hat Bit sicher nicht recht.
@@ -248,7 +248,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Dan Sperber, Francesco Cara & Vittorio Girotto (1995): [Relevance theory explains the selection task](https://www.dan.sperber.fr/wp-content/uploads/2009/09/SperberCaraGirotto.pdf). *Cognition* 57, 31–95. (Volltext, S. 32–33)
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, Implikation und Modus tollens. (Volltext)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `6237f2a`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `fc63b71`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 

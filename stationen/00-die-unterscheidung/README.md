@@ -174,7 +174,7 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Bauen, Zeigen und Zählen sind dabei erlaubt.
 
 1. Bit stellt noch eine vierte Frage: „Glänzt du?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
-2. Lass dir deine Knöpfe gemischt in die Hand geben. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort mit geschlossenen Augen spüren, bei welchen nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
+2. Schließ die Augen und lass dir deine Knöpfe gemischt in die Hand geben. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort mit geschlossenen Augen spüren, bei welchen nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
 
 **Für Große**, wenn Zahlen schon Spaß machen:
 
@@ -244,7 +244,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 - Stephen Cook: [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf). Offizielle Problembeschreibung des Clay Mathematics Institute. (Volltext, Abschnitt 1)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `6237f2a`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `fc63b71`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
