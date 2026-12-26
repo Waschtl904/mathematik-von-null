@@ -59,7 +59,7 @@ Ada lacht. „Das ist doch nicht sortiert! Die kleinen haben Nein gesagt, die ge
 
 „Oh“, sagt Bit. „Das merk ich mir.“
 
-Dann suchen die beiden nach echten Abkürzungen. Vor jedem Versuch schüttet Ada alle Knöpfe wieder zusammen. Sie sortiert mit beiden Händen zwei Knöpfe auf einmal ein. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe und hält es über die rechte Schachtel. Sie rüttelt, bis alle kleinen Knöpfe durch die Löcher gefallen sind. Die großen bleiben liegen, und Ada kippt sie in die linke Schachtel.
+Dann suchen die beiden nach echten Abkürzungen. Vor jedem Versuch schüttet Ada alle Knöpfe wieder zusammen. Sie sortiert mit beiden Händen zwei Knöpfe auf einmal ein. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss schüttet sie alle Knöpfe in ein Sieb aus Pappe über der rechten Schachtel. Sie rüttelt, bis alle kleinen Knöpfe durch die Löcher gefallen sind. Die großen bleiben liegen, und Ada kippt sie in die linke Schachtel.
 
 „Das Sieb trennt ja ganz allein!“, staunt Bit. „Es muss die Knöpfe gar nicht anschauen.“
 
@@ -119,7 +119,7 @@ Jetzt schreibt Ada die Wege auf. Für jedes Ja malt sie einen Haken ✓, für je
 
 „Computer schreiben dafür 1 und 0“, sagt Bit. „Eine 1 für Ja, eine 0 für Nein.“ Aus ✓ ✗ ✓ wird **1 0 1**. So bekommt jedes Fach eine Adresse aus drei Ziffern.
 
-> **Rätsel für Große:** Welche Sorte Knopf gehört in Fach 0 1 1? Und welche in Fach 0 0 0? Schau nach, ob es die beiden Sorten in deiner Dose gibt.
+> **Rätsel für Große:** Welche Sorte Knopf gehört in Fach 0 1 1? Und welche in Fach 0 0 0? Gibt es die beiden Sorten unter deinen Knöpfen?
 
 ### Bits großer Moment
 
@@ -141,9 +141,9 @@ Da fällt Ada noch etwas auf. Ein Fach ist leer: klein, rot, vier Löcher.
 
 „Das ist Fach 0 1 1“, sagt Bit. „Ist es jetzt falsch?“
 
-„Nein“, sagt Ada. „Das Fach gibt es trotzdem. In meiner Dose ist nur gerade kein Knopf, der so ist. Vielleicht finde ich morgen einen.“
+„Nein“, sagt Ada. „Das Fach gibt es trotzdem. Unter meinen Knöpfen ist nur gerade keiner, der so ist. Vielleicht finde ich morgen einen.“
 
-Die Fächer werden mit jeder neuen Frage doppelt so viele. Ob in jedem Fach auch ein Knopf liegt, hängt von der Dose ab.
+Die Fächer werden mit jeder neuen Frage doppelt so viele. Ob in jedem Fach auch ein Knopf liegt, hängt davon ab, welche Knöpfe man hat.
 
 ## 5 · Irrtumsleiter
 
@@ -172,7 +172,7 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Bauen, Zeigen und Zählen sind dabei erlaubt.
 
 1. Bit stellt noch eine vierte Frage: „Hast du eine glänzende Seite?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
-2. Schließ die Augen und lass dir deine Knöpfe gemischt in die Hand geben. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort mit geschlossenen Augen spüren, bei welchen nicht? Und wenn du alle deine Knöpfe mit geschlossenen Augen nach der Größe sortieren willst: Muss dann jeder Knopf an die Reihe kommen?
+2. Schließ die Augen und lass dir deine Knöpfe gemischt in die Hand geben. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort mit geschlossenen Augen spüren, bei welchen nicht? Und wenn du alle deine Knöpfe mit geschlossenen Augen sicher richtig nach der Größe sortieren willst: Muss dann jeder Knopf an die Reihe kommen?
 
 **Für Große**, wenn Zahlen schon Spaß machen:
 
@@ -220,10 +220,10 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 
 ### Lösungen
 
-- Rätsel für Große: In Fach 0 1 1 gehört die Sorte klein, rot, vier Löcher, in Fach 0 0 0 die Sorte klein, blau, zwei Löcher. In Adas Dose ist Fach 0 1 1 leer.
+- Rätsel für Große: In Fach 0 1 1 gehört die Sorte klein, rot, vier Löcher, in Fach 0 0 0 die Sorte klein, blau, zwei Löcher. Bei Adas Knöpfen bleibt Fach 0 1 1 leer.
 - Schanzentest 1: In jedes Fach kommt eine neue Wand, aus jedem Fach werden zwei. Die Fächer verdoppeln sich.
-- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Ob du Größe und Löcher auch bei deinen Knöpfen spürst, probier aus. Die Farbe kann man nicht spüren, aber manchmal erschließen. Wer zum Beispiel weiß, dass in einer Dose alle roten Knöpfe rau und alle blauen glatt sind, schließt vom Gefühl auf die Farbe. Und wer weiß, dass in Adas Dose gerade kein kleiner roter Knopf mit vier Löchern liegt, weiß bei einem kleinen Knopf mit vier Löchern aus dieser Dose auch mit geschlossenen Augen, dass er blau ist. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
-- Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben. Aus Adas leerem Fach 0 1 1 werden die Fächer 0 1 1 1 und 0 1 1 0. Solange ihre Dose gleich bleibt, sind beide leer.
+- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Ob du Größe und Löcher auch bei deinen Knöpfen spürst, probier aus. Die Farbe kann man nicht spüren, aber manchmal erschließen. Wer zum Beispiel weiß, dass in einer Dose alle roten Knöpfe rau und alle blauen glatt sind, schließt vom Gefühl auf die Farbe. Und wer weiß, dass es unter Adas Knöpfen gerade keinen kleinen roten mit vier Löchern gibt, weiß bei einem kleinen Knopf mit vier Löchern von Ada auch mit geschlossenen Augen, dass er blau ist. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
+- Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben. Aus Adas leerem Fach 0 1 1 werden die Fächer 0 1 1 1 und 0 1 1 0. Solange Ada dieselben Knöpfe hat, sind beide leer.
 - Für Große 4: fünf Fragen, denn 2, 4, 8, 16, 32.
 
 ### Quellen
@@ -242,7 +242,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 - Stephen Cook: [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf). Offizielle Problembeschreibung des Clay Mathematics Institute. (Volltext, Abschnitt 1)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `cee2633`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `c00d41a`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
