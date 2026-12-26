@@ -90,7 +90,7 @@ Alle setzen sich wieder, und die Karten bleiben liegen. „Und jetzt: Steht auf,
 
 „Immer?“, fragt Bit.
 
-Sie probieren es mit neuen Karten. Mama und Ada legen zweimal „ja“ hin, Papa und Oma zweimal „nein“. Bei UND stehen Mama und Ada auf. Bei ODER auch.
+Ada und Papa wechseln ihre Sockenkarte. Jetzt haben Mama und Ada zweimal „ja“, Papa und Oma zweimal „nein“. Bei UND stehen Mama und Ada auf. Bei ODER auch.
 
 „Diesmal gleich viele“, sagt Ada. „Können es bei ODER auch einmal weniger sein?“
 
@@ -205,7 +205,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-V
 **Für Große:**
 
 4. Verschieb die gelbe Folie auf „klein“. Welche Felder meint „entweder klein oder rot“? Leg die Folie danach zurück.
-5. Mal das Vier-Felder-Blatt zweimal auf. Mal im ersten Bild aus, was „NICHT (groß UND rot)“ meint, und im zweiten, was „NICHT groß ODER NICHT rot“ meint. Vergleich die beiden Bilder Feld für Feld. Probier dasselbe mit „NICHT (groß ODER rot)“ und „NICHT groß UND NICHT rot“.
+5. Mal das Vier-Felder-Blatt zweimal auf. Mal im ersten Bild aus, was „NICHT (groß UND rot)“ meint, und im zweiten, was „(NICHT groß) ODER (NICHT rot)“ meint. Vergleich die beiden Bilder Feld für Feld. Probier dasselbe mit „NICHT (groß ODER rot)“ und „(NICHT groß) UND (NICHT rot)“.
 6. Jetzt prüfen wir die Regel „Jeder große Knopf aus deiner Dose ist rot“. Räum das Blatt leer und leg in jedes Feld genau einen passenden Knopf. Stell dann dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf darin? Verbietet die Regel dieses Feld? Und meint der Satz „groß ODER rot“ dieses Feld? Was verraten dir die ersten beiden Antworten zusammen? Leg dann den großen blauen Knopf neben das Blatt, er bleibt einer der Knöpfe aus deiner Dose, und stell die drei Fragen noch einmal.
 7. Mit einem Erwachsenen: Ein geschlossener Schalter ist 1, ein offener 0. Baut nacheinander zwei Stromkreise. Im ersten soll das Lämpchen genau dann leuchten, wenn beide Schalter geschlossen sind. Im zweiten soll es genau dann leuchten, wenn mindestens einer geschlossen ist. Probiert jedes Mal alle vier Schalterstellungen aus.
 
@@ -239,7 +239,7 @@ Diese Station verbindet die Unterscheidungen aus Station 0. Ihre wichtigste Bots
 
   Weil dort trotzdem ein Knopf liegt, stimmt die Regel für die Knöpfe aus Adas Dose nicht. Beim ursprünglichen Formkarten-Stapel in Station 1, noch ohne das rote Quadrat, war das Feld „rot, aber eckig“ dagegen leer und verboten, und dort stimmte die Regel.
 
-- **Die Regeln von De Morgan.** „Nicht (A und B)“ meint dieselben Felder wie „nicht A oder nicht B“, und „nicht (A oder B)“ dieselben wie „nicht A und nicht B“. Benannt sind sie nach dem Mathematiker Augustus De Morgan aus dem 19. Jahrhundert. Weil es nur vier Felder gibt, ist der Vergleich Feld für Feld ein vollständiger Beweis. Abzählen genügt nicht: „Groß oder rot“ und „nicht (groß und rot)“ meinen je drei Felder, aber verschiedene.
+- **Die Regeln von De Morgan.** „Nicht (A und B)“ meint dieselben Felder wie „(nicht A) oder (nicht B)“, und „nicht (A oder B)“ dieselben wie „(nicht A) und (nicht B)“. Benannt sind sie nach dem Mathematiker Augustus De Morgan aus dem 19. Jahrhundert. Weil es nur vier Felder gibt, ist der Vergleich Feld für Feld ein vollständiger Beweis. Abzählen genügt nicht: „Groß oder rot“ und „nicht (groß und rot)“ meinen je drei Felder, aber verschiedene.
 - **Schalter als Modell.** Zwei Schalter in Reihe lassen Strom nur durch, wenn beide geschlossen sind, das ist UND. Elektrisch parallel genügt einer, das ist ODER. Das ist ein Funktionsmodell. In Computerchips bilden Transistoren elektronische Logikgatter, aus denen größere Schaltungen gebaut werden. Eine KI wie Bit ist ein Programm, das auf solcher Hardware läuft.
 
 ### Was aus dieser Station wächst
