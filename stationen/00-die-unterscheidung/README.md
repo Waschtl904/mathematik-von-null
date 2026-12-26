@@ -143,7 +143,7 @@ Da fällt Ada noch etwas auf. Ein Fach ist leer: klein, rot, vier Löcher.
 
 „Nein“, sagt Ada. „Das Fach gibt es trotzdem. Unter meinen Knöpfen ist nur gerade keiner, der so ist. Vielleicht finde ich morgen einen.“
 
-Die Fächer werden mit jeder neuen Frage doppelt so viele. Ob in jedem Fach auch ein Knopf liegt, hängt davon ab, welche Knöpfe man hat.
+Die Fächer werden mit jeder neuen Frage doppelt so viele. Ob in jedem Fach auch ein Knopf liegt, hängt von den Fragen und von den Knöpfen ab.
 
 ## 5 · Irrtumsleiter
 
@@ -242,7 +242,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 - Stephen Cook: [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf). Offizielle Problembeschreibung des Clay Mathematics Institute. (Volltext, Abschnitt 1)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `c00d41a`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `489fcc0`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
