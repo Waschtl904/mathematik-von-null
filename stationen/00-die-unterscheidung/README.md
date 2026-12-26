@@ -161,7 +161,7 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 
 „Und wenn unsere einzige Frage heißt: Bist du ein Knopf?“
 
-„Dann sagen alle Ja“, lacht Ada, „und alle liegen in der linken Schachtel. Die Frage trennt ja gar nichts!“
+„Dann sagen alle Ja“, lacht Ada, „und alle gehören in die linke Schachtel. Die Frage trennt ja gar nichts!“
 
 „Dann war mein Trick gar nicht so falsch“, sagt Bit. „Ich hatte nur die falsche Frage dazu.“
 
@@ -242,7 +242,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 - Stephen Cook: [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf). Offizielle Problembeschreibung des Clay Mathematics Institute. (Volltext, Abschnitt 1)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `489fcc0`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `74d5c28`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 

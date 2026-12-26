@@ -143,7 +143,7 @@ Ada schaut auf das Blatt.
 
 „Bei nass ist beides möglich, Regen oder kein Regen. Bei rund auch, rot oder blau. Aber bei trocken weiß ich es, solange die Regel gilt: Dort regnet es gerade nicht. Und bei eckig auch: Die Karte ist nicht rot. Sonst gehörte sie ja ins verbotene Feld.“
 
-Erst jetzt bekommt ihre Entdeckung einen Namen: Ein Wenn-dann-Satz ist ein **Versprechen**, dass von allem, wofür er gilt, nichts in ein bestimmtes Feld gehört. Und ein Pfeil hat eine **Richtung**.
+Erst jetzt bekommt ihre Entdeckung einen Namen: Ein Wenn-dann-Satz ist ein **Versprechen**, dass von allem, wofür er gelten soll, nichts in ein bestimmtes Feld gehört. Und ein Pfeil hat eine **Richtung**.
 
 „Und stimmt die Regel wirklich?“, fragt Bit.
 
@@ -205,7 +205,7 @@ Mit dieser Station beginnt der zweite Faden. Der Pfeil begleitet uns bis zum Sch
 - **Keine Umkehrung.** Aus A → B folgt nicht B → A. Wer allein aus der nassen Straße auf Regen schließt, begeht einen klassischen Fehlschluss, die Bejahung des Konsequens.
 - **Was man doch schließen kann.** Aus A → B und „nicht B“ folgt „nicht A“. Dieser Schluss heißt Modus tollens. Er braucht beide Voraussetzungen: Die Straße ist trocken, und die Regel gilt. Die Brückenkarte widerlegt deshalb für unsere Karten nicht den Schluss, sondern die Regel, auf die er sich stützt. Kinder sollen also nicht lernen, dass Rückschlüsse verboten sind, sondern welcher erlaubt ist.
 - **Warum zusätzlich die Formkarten?** Das Kreidespiel kann den Eindruck wecken, ein Pfeil sei immer eine Ursache, eine Bewegung oder ein zeitlicher Ablauf. Die Regel „Jede rote Karte ist rund“ ist nichts davon. An ihr sieht man Implikation, falsche Umkehrung und erlaubten Rückschluss ganz ohne Zeit und Ursache.
-- **Regeln widerlegen und beweisen.** Ein einziger Fall, der ins verbotene Feld gehört, widerlegt eine Regel. Beweisen kann man sie nur, indem man alle Fälle ausschließt, die gegen sie verstoßen könnten. Bei einem Kartenstapel geht das: Man prüft jede Karte, die einen Verstoß verbergen könnte. So löst man das Kartenrätsel. Solange ein solcher Fall ungeprüft bleibt, beweisen passende Beispiele nichts, egal wie viele es sind. Mit einem Argument kann man auch unbegrenzt viele Fälle auf einmal ausschließen. Wie das geht, zeigt Station 11.
+- **Regeln widerlegen und beweisen.** Ein einziger Fall, für den die Regel gelten soll und der ins verbotene Feld gehört, widerlegt sie. Beweisen kann man sie nur, indem man alle Fälle ausschließt, die gegen sie verstoßen könnten. Bei einem Kartenstapel geht das: Man prüft jede Karte, die einen Verstoß verbergen könnte. So löst man das Kartenrätsel. Solange ein solcher Fall ungeprüft bleibt, beweisen passende Beispiele nichts, egal wie viele es sind. Mit einem Argument kann man auch unbegrenzt viele Fälle auf einmal ausschließen. Wie das geht, zeigt Station 11.
 - **Mamas Eis.** Gesagt hat Mama A → B: Wenn du aufräumst, gibt es Eis. Ada hört zusätzlich „nicht A → nicht B“ heraus: ohne Aufräumen kein Eis. Das ist gleichbedeutend mit B → A. Der erste Satz bleibt dabei bestehen, der zweite kommt dazu, und beide zusammen ergeben „genau dann, wenn“. Ob Zuhörer diese Ergänzung vornehmen, hängt von der Situation ab.
 - **Zwei Fragen, vier Felder.** Die Implikation verbindet zwei Unterscheidungen aus Station 0. Von ihren vier Feldern verbietet sie genau eines. Die anderen drei schließt sie nicht aus, belegt sein müssen sie deshalb nicht. In Station 7 werden daraus die Zeilen einer Wahrheitstafel.
 
@@ -248,7 +248,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Dan Sperber, Francesco Cara & Vittorio Girotto (1995): [Relevance theory explains the selection task](https://www.dan.sperber.fr/wp-content/uploads/2009/09/SperberCaraGirotto.pdf). *Cognition* 57, 31–95. (Volltext, S. 32–33)
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, Implikation und Modus tollens. (Volltext)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `489fcc0`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `74d5c28`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
