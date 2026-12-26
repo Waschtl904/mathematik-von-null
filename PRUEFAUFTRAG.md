@@ -2,26 +2,26 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der immer gleich bleibt und hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `7c0c958`, bereitgestellt am 26.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `5c2c6f5`, bereitgestellt am 26.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln, mit Parkliste und Entscheidungsbuch:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7c0c9581f1ab958c5401986ea0258bf3c1926c78/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7c0c9581f1ab958c5401986ea0258bf3c1926c78/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7c0c9581f1ab958c5401986ea0258bf3c1926c78/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7c0c9581f1ab958c5401986ea0258bf3c1926c78/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7c0c9581f1ab958c5401986ea0258bf3c1926c78/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/stationen/02-und-oder-nicht/README.md
 
-Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7c0c9581f1ab958c5401986ea0258bf3c1926c78/IRRTUMSLEITER.md
+Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/IRRTUMSLEITER.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/1da9c37...7c0c958
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/7c0c958...5c2c6f5
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `7c0c958`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `5c2c6f5`.
 
 ## Auftrag für Perplexity
 
@@ -43,13 +43,12 @@ Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegen
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
-| 25.12.2026 | Claude | ChatGPT | Mein Prüfskript verfolgt alle Bedingungen bis in die Lösungen. | Es verglich die Texte mit der Materialliste, aber nicht, was im Lauf der Station mit dem Material passiert. | Ein Werkzeug für vollständig gehalten, weil es nichts mehr meldete. | behoben |
-| 26.12.2026 | Claude | ChatGPT | Für die zweite Runde des Aufsteh-Spiels nimmt man neue Karten. | Jede Person hat von jeder Karte nur eine, und Mama und Oma legen dieselben Karten wie vorher. Neu ist nur die Sockenkarte von Ada und Papa. Jetzt wechseln die beiden ihre Sockenkarte. | Die Karten der Personen nicht wie das übrige Material Schritt für Schritt verfolgt. | behoben |
-| 26.12.2026 | Claude | ChatGPT | „NICHT groß ODER NICHT rot“ ist eindeutig. | Ohne Klammern steht nicht fest, wie weit ein NICHT reicht. Man könnte auch „NICHT (groß ODER NICHT rot)“ lesen, und das meint andere Felder. Jetzt stehen Klammern, so wie die Station es selbst verlangt: Bei NICHT muss man sagen, was verneint wird. | Bei der weiten Reichweite Klammern gesetzt, bei der engen nicht, und das für selbstverständlich gehalten. | behoben |
+| 26.12.2026 | Claude | ChatGPT | Mit den Klammern in Station 2 ist überall festgelegt, wie weit ein „nicht“ reicht. | In Station 1 stand noch „nicht A → nicht B“. Man kann das auch als „nicht (A → nicht B)“ lesen: Gilt weder A noch B, ist die gemeinte Formel wahr und die andere falsch. Jetzt steht dort „(nicht A) → (nicht B)“. Beim Durchsuchen aller Stationen fiel außerdem „Aus A → B folgt nicht B → A“ auf, das sich als „(nicht B) → A“ lesen ließ. Jetzt heißt es „folgt B → A nicht“. | Eine Schreibweise in einer Station eingeführt und die anderen Stationen nicht danach durchsucht. | behoben |
+| 26.12.2026 | Claude | Perplexity | Im Prüfauftrag steht „no equivalence interpretation was observed“ auf S. 381. | Der Absatz läuft über den Seitenwechsel, und der Satz steht auf S. 382. Jetzt nennt der Prüfauftrag S. 381–382. | Eine Seitenangabe aus einer Zusammenfassung übernommen, ohne den Seitenwechsel nachzusehen. | behoben |
 
 ## Hinweise zur Quellenprüfung
 
-- Gauffroy & Barrouillet (2014), Station 1: Die Angaben stehen im verlinkten Volltext auf S. 378 (21 Kinder der 3. Klasse, im Mittel 8,4 Jahre), in Tabelle 2 auf S. 380 (Erwachsene im eingeschränkten Kontext, Fall „nicht A, aber B“: 0 wahr, 38 unentschieden, 62 falsch, in Prozent der Antworten) und auf S. 381 („no equivalence interpretation was observed“). Claude hat diese Stellen am 26.12.2026 dort gefunden.
+- Gauffroy & Barrouillet (2014), Station 1: Die Angaben stehen im verlinkten Volltext auf S. 378 (21 Kinder der 3. Klasse, im Mittel 8,4 Jahre), in Tabelle 2 auf S. 380 (Erwachsene im eingeschränkten Kontext, Fall „nicht A, aber B“: 0 wahr, 38 unentschieden, 62 falsch, in Prozent der Antworten) und im Absatz auf S. 381–382 („no equivalence interpretation was observed“). Claude hat diese Stellen am 26.12.2026 dort gefunden.
 
 ## Regeln für alle Gegenleser
 
