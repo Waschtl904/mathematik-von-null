@@ -59,13 +59,11 @@ Ada lacht. „Das ist doch nicht sortiert! Die kleinen haben Nein gesagt, die ge
 
 „Oh“, sagt Bit. „Das merk ich mir.“
 
-Dann suchen die beiden nach echten Abkürzungen. Vor jedem Versuch schüttet Ada alle Knöpfe wieder zusammen. Sie nimmt beide Hände, links einen Knopf, rechts einen Knopf. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe und hält es über die rechte Schachtel. Sie rüttelt, bis alle kleinen Knöpfe durch die Löcher gefallen sind. Die großen bleiben liegen, und Ada kippt sie in die linke Schachtel.
+Dann suchen die beiden nach echten Abkürzungen. Vor jedem Versuch schüttet Ada alle Knöpfe wieder zusammen. Sie sortiert mit beiden Händen zwei Knöpfe auf einmal ein. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe und hält es über die rechte Schachtel. Sie rüttelt, bis alle kleinen Knöpfe durch die Löcher gefallen sind. Die großen bleiben liegen, und Ada kippt sie in die linke Schachtel.
 
 „Das Sieb trennt ja ganz allein!“, staunt Bit. „Es muss die Knöpfe gar nicht anschauen.“
 
-„Stimmt“, sagt Ada. „Aber jeder Knopf muss einmal über die Löcher. Keiner darf ausgelassen werden.“
-
-Dann probiert sie es mit geschlossenen Augen. Groß oder klein spürt sie mit den Fingern, die Löcher auch, und so sortiert sie alle Knöpfe wieder in die beiden Schachteln. Nur rot oder blau, das spürt sie nicht.
+Dann probiert Ada es mit geschlossenen Augen. Groß oder klein spürt sie mit den Fingern, die Löcher auch, und so sortiert sie alle Knöpfe wieder in die beiden Schachteln. Nur rot oder blau, das spürt sie nicht.
 
 Sie denkt lange nach. Dann sagt sie: „Schneller geht es schon. Aber solange ich nicht weiß, was ein Knopf antwortet, muss er drankommen: unter meine Augen, zwischen meine Finger oder ins Sieb.“
 
@@ -154,7 +152,7 @@ Ada und Bit schreiben ihre Irrtümer auf. Sie sind keine Schande, sondern Spross
 | Wer | Was ich dachte | Was wirklich passiert ist | Warum |
 |---|---|---|---|
 | Bit | Alle Knöpfe in die linke Schachtel, das ist auch sortiert. | Die kleinen Knöpfe hätten falsch gelegen. | Sortiert heißt: Jeder Knopf liegt in der Schachtel, die zu seiner Antwort gehört. |
-| Ada | Drei Fragen ergeben sechs Fächer. | Es waren acht. | Eine neue Frage legt nicht zwei Fächer dazu, sondern teilt jedes Fach in zwei. |
+| Ada | Drei Fragen ergeben sechs Fächer. | Es waren acht. | Eine neue Frage teilt jedes bisherige Fach in zwei. |
 | *du* | | | |
 
 ## 6 · Erklär es Bit
@@ -173,8 +171,8 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Bauen, Zeigen und Zählen sind dabei erlaubt.
 
-1. Bit stellt noch eine vierte Frage: „Glänzt du?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
-2. Schließ die Augen und lass dir deine Knöpfe gemischt in die Hand geben. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort mit geschlossenen Augen spüren, bei welchen nicht? Und muss auch mit geschlossenen Augen jeder Knopf an die Reihe kommen?
+1. Bit stellt noch eine vierte Frage: „Hast du eine glänzende Seite?“ Zeig mit deinen Händen oder mit Pappwänden, was mit jedem Fach passiert.
+2. Schließ die Augen und lass dir deine Knöpfe gemischt in die Hand geben. Bei welchen von Adas drei Fragen, groß, rot und vier Löcher, kannst du die Antwort mit geschlossenen Augen spüren, bei welchen nicht? Und wenn du alle deine Knöpfe mit geschlossenen Augen nach der Größe sortieren willst: Muss dann jeder Knopf an die Reihe kommen?
 
 **Für Große**, wenn Zahlen schon Spaß machen:
 
@@ -244,7 +242,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 - Stephen Cook: [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf). Offizielle Problembeschreibung des Clay Mathematics Institute. (Volltext, Abschnitt 1)
 
-**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `fc63b71`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `cee2633`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
