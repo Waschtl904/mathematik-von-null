@@ -16,7 +16,7 @@ Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unters
 - ein Stück Pappe mit Löchern als Sieb: Die kleinen Knöpfe passen durch, die großen nicht
 - Papier und Stifte
 
-**Vorher vereinbaren:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts.
+**Vorher vereinbaren:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts. Gefragt wird nur nach etwas, das sich beim Sortieren nicht ändert. Eine Frage wie „Liegst du in der rechten Schachtel?“ geht also nicht.
 
 **Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei.
 
@@ -59,7 +59,7 @@ Ada lacht. „Das ist doch nicht sortiert! Die kleinen haben Nein gesagt, die ge
 
 „Oh“, sagt Bit. „Das merk ich mir.“
 
-Dann suchen die beiden nach echten Abkürzungen. Ada nimmt beide Hände, links einen Knopf, rechts einen Knopf. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe und hält es über die rechte Schachtel. Sie rüttelt, bis alle kleinen Knöpfe durch die Löcher gefallen sind. Die großen bleiben liegen, und Ada kippt sie in die linke Schachtel.
+Dann suchen die beiden nach echten Abkürzungen. Vor jedem Versuch schüttet Ada alle Knöpfe wieder zusammen. Sie nimmt beide Hände, links einen Knopf, rechts einen Knopf. Danach schiebt sie die Knöpfe auf dem Tisch erst zu zwei Häufchen zusammen und kippt jedes Häufchen auf einmal in seine Schachtel. Zum Schluss baut sie ein Sieb aus Pappe und hält es über die rechte Schachtel. Sie rüttelt, bis alle kleinen Knöpfe durch die Löcher gefallen sind. Die großen bleiben liegen, und Ada kippt sie in die linke Schachtel.
 
 „Das Sieb trennt ja ganz allein!“, staunt Bit. „Es muss die Knöpfe gar nicht anschauen.“
 
@@ -83,7 +83,7 @@ Ada rechnet. „Erst zwei Fächer, dann vier. Dann sind es jetzt sechs!“
 
 > **Rätsel für dich:** Stimmt das? Sag, was du meinst, bevor du weiterliest. Nachbauen könnt ihr es danach gemeinsam.
 
-Ada baut. In jedes Fach stellt sie noch eine Wand. Dann zählt sie: acht.
+Ada baut. In jedes Fach stellt sie noch eine Wand und legt die Knöpfe mit vier Löchern auf die eine Seite, die mit zwei Löchern auf die andere. Dann zählt sie die Fächer: acht.
 
 „Acht? Ich dachte, sechs!“
 
@@ -153,7 +153,7 @@ Ada und Bit schreiben ihre Irrtümer auf. Sie sind keine Schande, sondern Spross
 
 | Wer | Was ich dachte | Was wirklich passiert ist | Warum |
 |---|---|---|---|
-| Bit | Alle Knöpfe in die linke Schachtel, das ist auch sortiert. | Die kleinen Knöpfe lagen falsch. | Sortiert heißt: Jeder Knopf liegt in der Schachtel, die zu seiner Antwort gehört. |
+| Bit | Alle Knöpfe in die linke Schachtel, das ist auch sortiert. | Die kleinen Knöpfe hätten falsch gelegen. | Sortiert heißt: Jeder Knopf liegt in der Schachtel, die zu seiner Antwort gehört. |
 | Ada | Drei Fragen ergeben sechs Fächer. | Es waren acht. | Eine neue Frage legt nicht zwei Fächer dazu, sondern teilt jedes Fach in zwei. |
 | *du* | | | |
 
@@ -203,7 +203,7 @@ Kleists Zweizeiler ist eine literarische Pointe, kein Lerngesetz. Er erinnert un
 - **Die Unterscheidung als Anfang.** Wir wählen die Unterscheidung als Ausgangspunkt dieses Lernwegs: Etwas gehört dazu oder nicht. Aus ihr werden später Wahrheitswerte (wahr oder falsch), Mengen (drin oder draußen) und Binärziffern (1 oder 0). Einen verwandten formalen Zugang wählt George Spencer-Brown in *Laws of Form* (1969): Er setzt die Idee der Unterscheidung an den Anfang und baut daraus einen Kalkül. Das ist kein Beleg für einen kleinsten Baustein des Denkens, sondern eine Entscheidung für einen Anfang.
 - **Sortieren heißt zuordnen.** Es genügt nicht, dass in jeder Schachtel gleichartige Knöpfe liegen, denn das wäre auch bei vertauschten Schachteln der Fall. Sortiert ist erst, wenn jeder Knopf in dem Fach liegt, das zu seinen Antworten gehört. Deshalb hängt es von der Frage ab, ob etwas sortiert ist.
 - **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen kann man 2ⁿ Antwortfolgen aufschreiben, also gibt es 2ⁿ Fächer. Manche davon bleiben leer, weil gerade kein passender Knopf da ist, wie Adas Fach 0 1 1. Andere können gar nicht belegt sein, weil ihre Antworten nicht zusammenpassen: Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 immer leer. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Aus 1 0 1 und 0 0 0 werden 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
-- **Jeder Knopf kommt an die Reihe.** Kennt man die Antworten nicht, muss man jeden Knopf berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann sparen zwei Hände oder ein Sieb zwar Zeit, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man eine Prüfung nur, wenn ihre Antwort schon aus dem folgt, was man vorher wusste oder bei früheren Prüfungen erfahren hat. Wer zum Beispiel sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen, die Größe aber schon.
+- **Jeder Knopf kommt an die Reihe.** Kennt man die Antworten nicht, muss man jeden Knopf berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann sparen zwei Hände oder ein Sieb zwar Zeit, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man eine Prüfung nur, wenn ihre Antwort schon aus dem folgt, was man vorher wusste oder bei früheren Prüfungen erfahren hat. Wer zum Beispiel sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen.
 - **Trennen und Neues erfahren sind zweierlei.** „Bist du ein Knopf?“ trennt nichts, und wir erfahren auch nichts Neues, denn die Antwort kannten wir vorher. Sagen dagegen alle Knöpfe auf „Bist du rot?“ Ja, wird ebenfalls nichts getrennt. Aber wer das vorher nicht wusste, hat etwas über die Dose gelernt.
 - **Bit: Ziffer und Maß.** Eine Binärziffer, kurz Bit, kann 0 oder 1 sein. Bit ist außerdem eine Maßeinheit für Information. Genau ein Bit liefert zum Beispiel die Antwort auf eine Ja-Nein-Frage, bei der vorher beide Antworten gleich wahrscheinlich waren. Sind sie es nicht, liefert die Antwort im Durchschnitt weniger. Bekannt wurde das Wort 1948 durch Claude Shannons Informationstheorie, und Shannon schrieb es selbst John W. Tukey zu.
 - **Ein Ausblick auf P vs NP.** Hier begegnet Ada zum ersten Mal der Frage nach Aufwand und Abkürzungen. P vs NP stellt diese Frage viel schärfer: Lässt sich jede Aufgabe, deren Lösung man schnell überprüfen kann, auch schnell lösen? Das kommt erst im Flug.
@@ -224,7 +224,7 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 
 - Rätsel für Große: In Fach 0 1 1 gehört die Sorte klein, rot, vier Löcher, in Fach 0 0 0 die Sorte klein, blau, zwei Löcher. In Adas Dose ist Fach 0 1 1 leer.
 - Schanzentest 1: In jedes Fach kommt eine neue Wand, aus jedem Fach werden zwei. Die Fächer verdoppeln sich.
-- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Bei anderen Knöpfen kann das anders sein, zum Beispiel wenn alle roten rau und alle blauen glatt sind. Herausfinden lässt sich manchmal mehr: Wer weiß, dass in Adas Dose gerade kein kleiner roter Knopf mit vier Löchern liegt, weiß bei einem kleinen Knopf mit vier Löchern auch mit geschlossenen Augen, dass er blau ist. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
+- Schanzentest 2: Bei Adas Knöpfen spürt man Größe und Löcher mit den Fingern, die Farbe nicht. Erschließen lässt sie sich manchmal trotzdem. Wer zum Beispiel weiß, dass in einer Dose alle roten Knöpfe rau und alle blauen glatt sind, schließt vom Gefühl auf die Farbe. Und wer weiß, dass in Adas Dose gerade kein kleiner roter Knopf mit vier Löchern liegt, weiß bei einem kleinen Knopf mit vier Löchern aus dieser Dose auch mit geschlossenen Augen, dass er blau ist. Und ja, jeder Knopf muss an die Reihe kommen, außer man kennt seine Antwort schon.
 - Für Große 3: 16 mögliche Fächer, denn acht verdoppelt ist sechzehn. Manche davon können leer bleiben. Aus Adas leerem Fach 0 1 1 werden die Fächer 0 1 1 1 und 0 1 1 0. Solange ihre Dose gleich bleibt, sind beide leer.
 - Für Große 4: fünf Fragen, denn 2, 4, 8, 16, 32.
 
@@ -243,7 +243,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Catherine C. Chase, Doris B. Chin, Marily A. Oppezzo & Daniel L. Schwartz (2009): [Teachable Agents and the Protégé Effect: Increasing the Effort Towards Learning](https://link.springer.com/article/10.1007/s10956-009-9180-4). *Journal of Science Education and Technology* 18, 334–352. (Zusammenfassung)
 - Melissa L. Kamins & Carol S. Dweck (1999): [Person versus process praise and criticism](https://pubmed.ncbi.nlm.nih.gov/10380873/). *Developmental Psychology* 35(3), 835–847. (Zusammenfassung)
 
-**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `4ea59b0`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `7dc0acd`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 

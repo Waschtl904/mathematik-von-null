@@ -11,18 +11,18 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil eines davon im
 ## Was du brauchst
 
 - die Knopfdose aus Station 0, darin mindestens ein Knopf von jeder dieser vier Sorten: groß und rot, groß und blau, klein und rot, klein und blau
-- das Vier-Felder-Blatt aus Station 1: links die großen Knöpfe, rechts die kleinen, oben die roten, unten die blauen
+- das Vier-Felder-Blatt aus Station 1, leer geräumt: links die großen Knöpfe, rechts die kleinen, oben die roten, unten die blauen
 - zwei durchsichtige Folien, weder rot noch blau: eine gelbe, die genau die beiden linken Felder bedeckt, und eine grüne, die genau die beiden oberen Felder bedeckt
 - ein Kärtchen, auf dessen einer Seite „Ja“ und auf der anderen „Nein“ steht
 - für jede Person am Tisch Karten zum Hinlegen: „Hunger: ja“, „Hunger: nein“, „Socken: ja“ und „Socken: nein“
 - Papier und Stifte
 - **Für Große, nur zusammen mit einem Erwachsenen:** eine 4,5-Volt-Flachbatterie, ein Lämpchen für 4,5 Volt mit Fassung, ein paar Kabel und zwei Schalter. Die Sicherheitshinweise dazu stehen beim Schanzentest.
 
-**Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
+**Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, vor jedem Aufruf sitzen alle, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
 
 ## 1 · Rückblick
 
-- Was ist der Unterschied zwischen einem leeren Fach wie in Station 0 und einem verbotenen Feld wie in Station 1?
+- Beim Formkarten-Spiel in Station 1 waren zuerst zwei Felder leer. Welches davon war verboten, und warum war das andere nur leer?
 - Welches Feld verbietet die Regel „Wenn es regnet, ist die Straße nass“?
 
 Heute kommt eine dritte Frage dazu: Welche Felder meint ein Satz?
@@ -190,7 +190,7 @@ Ada überlegt. „Nein. Wo beide Folien liegen, liegt auch mindestens eine.“
 
 „Dann können beim Aufsteh-Spiel bei ODER nie weniger aufstehen als bei UND.“
 
-„Nie“, sagt Ada. „Gleich viele oder mehr. Aber die Karten müssen liegen bleiben!“
+„Nie, solange die Karten liegen bleiben“, sagt Ada. „Dann sind es gleich viele oder mehr.“
 
 > **Für dich:** Erklär jemandem mit dem Aufsteh-Spiel, warum bei ODER nie weniger Leute aufstehen als bei UND, solange die Karten liegen bleiben.
 
@@ -200,7 +200,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-V
 
 1. Verschieb die Folien: Die gelbe soll jetzt „klein“ zeigen, die grüne „blau“. Welches Feld meint „klein UND blau“? Welche Felder meint „klein ODER blau“? Und welche meint „NICHT klein“? Leg die Folien danach wieder zurück.
 2. Beim Aufsteh-Spiel bleiben die Karten liegen. Kann dann bei UND jemals jemand aufstehen, der bei ODER sitzen bleibt? Warum nicht?
-3. Nimm einen kleinen Knopf und die Ja-Nein-Karte. Was zeigt sie bei „Dieser Knopf ist groß“? Und was bei „Dieser Knopf ist NICHT groß“?
+3. Nimm einen kleinen Knopf und die Ja-Nein-Karte. Welche Seite legst du bei „Dieser Knopf ist groß“ nach oben? Und welche bei „Dieser Knopf ist NICHT groß“?
 
 **Für Große:**
 
@@ -229,7 +229,7 @@ Diese Station verbindet die Unterscheidungen aus Station 0. Ihre wichtigste Bots
 - **Verneinung braucht einen Bezug.** Bei NICHT muss man sagen, was verneint wird. „NICHT groß“ meint die zwei Felder ohne gelbe Folie, auch wenn auf einem davon die grüne liegt. Ganz unbedeckt ist nur das eine Feld „NICHT (groß ODER rot)“. Außerdem heißt „nicht groß“ nur deshalb „klein“, weil wir vereinbart haben, dass jeder Knopf entweder groß oder klein ist. Allgemein meint NICHT alle übrigen Fälle in der Menge, über die wir gerade sprechen. In der klassischen Logik ist „nicht nicht A“ dasselbe wie A.
 - **Einschließendes und ausschließendes Oder.** Das logische ODER schließt „beides“ ein. Das ausschließende „entweder … oder“ bedeutet „mindestens eines, aber nicht beides“, also (A ∨ B) ∧ ¬(A ∧ B). „Nicht beides“ allein reicht nicht, denn das wäre auch bei „keins“ erfüllt. Mit den Folien sind es die einfach bedeckten Felder. In der Informatik heißt diese Verknüpfung XOR.
 - **ODER umfasst UND.** Das doppelt bedeckte Feld gehört immer zu den bedeckten. Bleiben beim Aufsteh-Spiel dieselben Karten liegen, stehen bei ODER deshalb nie weniger auf als bei UND: Zusätzlich stehen genau die auf, die genau eine Ja-Karte haben. Gleich viele sind es also genau dann, wenn niemand genau eine Ja-Karte hat. Tauscht jemand zwischen den Runden seine Karten aus, ist das nicht mehr sicher.
-- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ob ein Feld leer ist, ob eine Regel es verbietet und ob ein Satz es meint, sind drei verschiedene Fragen, und jede wird für sich beantwortet. Die dritte passt nur zu Sätzen, die allein von den beiden Fragen des Blatts abhängen, wie „groß ODER rot“.
+- **Drei Fragen an dasselbe Feld.** Das ist der wichtigste Zusammenhang zwischen den ersten drei Stationen. Ob ein Feld leer ist, ob eine Regel es verbietet und ob ein Satz es meint, sind drei verschiedene Fragen, und jede wird für sich beantwortet. Die zweite und die dritte passen nur zu Regeln und Sätzen, die allein von den beiden Fragen des Blatts abhängen, wie „Jeder große Knopf ist rot“ und „groß ODER rot“.
 
   | Station | Frage an das Feld | Beispiel „groß und blau“ in Adas Aufbau mit den Folien |
   |---|---|---|
@@ -237,7 +237,7 @@ Diese Station verbindet die Unterscheidungen aus Station 0. Ihre wichtigste Bots
   | 1 | Erlaubt die Regel, dass etwas darin liegt? | Die Regel „Jeder große Knopf ist rot“ verbietet es. |
   | 2 | Meint der Satz dieses Feld? | „groß ODER rot“ meint es, „groß UND rot“ nicht. |
 
-  Weil dort trotzdem ein Knopf liegt, stimmt die Regel für Adas Dose nicht. Beim Formkarten-Stapel in Station 1 dagegen war das Feld „rot, aber eckig“ leer und verboten, und dort stimmte die Regel.
+  Weil dort trotzdem ein Knopf liegt, stimmt die Regel für Adas Dose nicht. Beim ursprünglichen Formkarten-Stapel in Station 1, noch ohne das rote Quadrat, war das Feld „rot, aber eckig“ dagegen leer und verboten, und dort stimmte die Regel.
 
 - **Die Regeln von De Morgan.** „Nicht (A und B)“ meint dieselben Felder wie „nicht A oder nicht B“, und „nicht (A oder B)“ dieselben wie „nicht A und nicht B“. Benannt sind sie nach dem Mathematiker Augustus De Morgan aus dem 19. Jahrhundert. Weil es nur vier Felder gibt, ist der Vergleich Feld für Feld ein vollständiger Beweis. Abzählen genügt nicht: „Groß oder rot“ und „nicht (groß und rot)“ meinen je drei Felder, aber verschiedene.
 - **Schalter als Modell.** Zwei Schalter in Reihe lassen Strom nur durch, wenn beide geschlossen sind, das ist UND. Elektrisch parallel genügt einer, das ist ODER. Das ist ein Funktionsmodell. In Computerchips bilden Transistoren elektronische Logikgatter, aus denen größere Schaltungen gebaut werden. Eine KI wie Bit ist ein Programm, das auf solcher Hardware läuft.
@@ -257,10 +257,10 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 
 ### Lösungen
 
-- Rückblick: Ins leere Fach durfte etwas hinein, es lag nur gerade nichts darin. Ins verbotene Feld darf nichts hinein, solange die Regel gilt. Die Wetterregel verbietet „Regen, aber trocken“.
+- Rückblick: Verboten war das Feld „rot, aber eckig“, solange die Regel gilt. Das andere, „blau und eckig“, war nur gerade leer, dorthin durften die blauen Quadrate. Die Wetterregel verbietet „Regen, aber trocken“.
 - Schanzentest 1: „Klein UND blau“ meint ein Feld, nämlich „klein und blau“. „Klein ODER blau“ meint drei Felder, alle außer „groß und rot“. „NICHT klein“ meint die beiden linken Felder.
 - Schanzentest 2: Nein. Wer bei UND aufsteht, hat zwei Ja-Karten, also auch mindestens eine. Er steht bei ODER ebenfalls auf.
-- Schanzentest 3: Bei „Dieser Knopf ist groß“ zeigt sie „Nein“, bei „Dieser Knopf ist NICHT groß“ zeigt sie „Ja“.
+- Schanzentest 3: Bei „Dieser Knopf ist groß“ kommt „Nein“ nach oben, bei „Dieser Knopf ist NICHT groß“ „Ja“.
 - Für Große 4: „klein und blau“, denn da stimmt nur klein, und „groß und rot“, denn da stimmt nur rot. Bei „klein und rot“ stimmt beides, bei „groß und blau“ keines.
 - Für Große 5: Im ersten Paar sind beide Male dieselben drei Felder ausgemalt, alle außer „groß und rot“. Im zweiten Paar ist beide Male nur „klein und blau“ ausgemalt. Das sind die beiden Regeln von De Morgan.
 - Für Große 6: Ja, denn du hast in jedes Feld einen passenden Knopf gelegt. Nein, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für diese Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel.
@@ -278,7 +278,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, doppelte Verneinung und De Morgan. (Volltext)
 - Cornell University, CS 3410: [From Transistors to Logic Gates and Logic Circuits](https://www.cs.cornell.edu/courses/cs3410/2019sp/schedule/slides/02-gates-notes.pdf) (Vorlesungsunterlagen)
 
-**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `4ea59b0`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `7dc0acd`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 

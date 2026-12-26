@@ -6,14 +6,14 @@
 
 Wenn … dann. Ein Pfeil verbindet zwei Unterscheidungen, und er zeigt nur in eine Richtung.
 
-**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und auf dem Vier-Felder-Blatt das Feld, das eine Regel verbietet, auch wenn gerade zwei Felder leer sind. Die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“ sind Zugabe.
+**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und auf dem Vier-Felder-Blatt das Feld, das eine Regel verbietet, auch wenn gerade zwei Felder leer sind. Dazu legt es ein blaues Quadrat selbst ins richtige Feld und sagt, warum es dort liegen darf. Die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“ sind Zugabe.
 
 ## Was du brauchst
 
 - Straßenkreide für den Hof oder einen sicheren Gehweg, zusammen mit einem Erwachsenen. Drinnen geht auch Malerkrepp auf dem Boden.
 - das **Vier-Felder-Blatt**: ein großes Blatt Papier, mit einem Strich längs und einem Strich quer in vier gleich große Felder geteilt. Es sieht aus wie die beiden Schachteln mit den vier Fächern aus Station 0, von oben betrachtet. Station 2 braucht es wieder.
-- Bildkarten: Regen und nasse Straße, kein Regen und trockene Straße, kein Regen und ein Rasensprenger, der die Straße nass macht. Für Große kommt eine vierte Karte dazu: Es regnet, aber unter einer Brücke ist die Straße trocken.
-- Formkarten: rote Kreise, blaue Kreise und blaue Quadrate. Für Große kommt ein rotes Quadrat dazu.
+- Bildkarten: Regen und nasse Straße, kein Regen und trockene Straße, kein Regen und ein Rasensprenger, der die Straße nass macht. Für Große liegt eine vierte Karte getrennt bereit, sie kommt erst in Aufgabe 4 dazu: Es regnet, aber unter einer Brücke ist die Straße trocken.
+- Formkarten: rote Kreise, blaue Kreise und blaue Quadrate. Für Große liegt ein rotes Quadrat getrennt bereit, es kommt erst in Aufgabe 5 dazu.
 - einen Apfel und eine Banane
 - Papier und Stifte
 
@@ -27,7 +27,7 @@ Wenn … dann. Ein Pfeil verbindet zwei Unterscheidungen, und er zeigt nur in ei
 ## 1 · Rückblick
 
 - Wie viele Fächer gibt es bei zwei Ja-Nein-Fragen?
-- Wenn in einem Fach kein Knopf liegt, so wie bei Ada im Fach klein, rot, vier Löcher: Darf dort nichts hinein, oder ist nur gerade nichts da?
+- Stell dir vor, du nimmst aus einem Fach den einzigen Knopf heraus. Darf er wieder hinein, oder darf dort jetzt nichts mehr liegen?
 
 ## 2 · Rätsel zuerst
 
@@ -93,7 +93,7 @@ Ada räumt die Bildkarten weg. Die erste Frage heißt jetzt: Bist du rot? Die zw
 
 „Nein. Blaue Karten dürfen auch rund sein. Die Regel legt nur fest, wie die roten sind.“
 
-Mama sammelt die Karten wieder ein, zieht eine aus dem Stapel und versteckt sie hinter dem Rücken. „Sie ist rund“, verrät sie.
+Mama sammelt die Karten wieder ein, mischt sie und legt den Stapel verdeckt hin. Dann zieht sie eine Karte und versteckt sie hinter dem Rücken. „Sie ist rund“, verrät sie.
 
 „Dann kann sie rot sein oder blau“, sagt Ada. „Das weiß ich nicht.“
 
@@ -225,12 +225,12 @@ Station 1 ist die Wurzel des zweiten Fadens. Station 2 (UND, ODER, NICHT) verbin
 
 ### Lösungen
 
-- Rückblick: Bei zwei Fragen sind es vier Fächer. Verboten ist so ein Fach nicht, es liegt nur gerade kein passender Knopf darin.
+- Rückblick: Bei zwei Fragen sind es vier Fächer. Der Knopf darf wieder hinein. Das Fach ist nur gerade leer, verboten ist es nicht.
 - Schanzentest 1: Das weiß man nicht. Es kann ein Apfel sein, aber auch eine Banane oder ein anderes Obst. Die Regel sagt: Jeder Apfel ist Obst. Sie sagt nicht: Jedes Obst ist ein Apfel.
 - Schanzentest 2: das Feld „Apfel, aber kein Obst“.
 - Schanzentest 3: Hier gibt es zwei Dinge zu sehen. Erstens, ob das Kind das verbotene Feld richtig zeigt. Zweitens, ob seine Regel für alles stimmt, wovon sie spricht. Wer für eine Schale mit einer Banane sagt „Jede Banane ist ein Apfel“ und auf das Feld „Banane, aber kein Apfel“ zeigt, hat das verbotene Feld richtig gefunden, aber eine Regel aufgestellt, die für diese Schale nicht stimmt.
-- Für Große 4: ins verbotene Feld „Regen, aber trocken“. Für alle unsere Karten zusammen stimmt die Regel dann nicht mehr. Man könnte sie einschränken, etwa auf ungeschützte Stellen, müsste die neue Regel aber wieder prüfen. Weil die alte Regel widerlegt ist, darf man sich auch beim Schluss von „trocken“ auf „kein Regen“ nicht mehr auf sie stützen. Für die echte Straße braucht es einen echten Fall, zum Beispiel einen Blick unter eine Brücke, während es regnet.
-- Für Große 5: Für den alten Stapel stimmte die Regel. Im neuen Stapel liegt das rote Quadrat im verbotenen Feld „rot, aber eckig“. Ein einziges Gegenbeispiel genügt, und die Regel ist für diesen Stapel widerlegt.
+- Für Große 4: ins verbotene Feld „Regen, aber trocken“. Für alle unsere Karten zusammen stimmt die Regel dann nicht mehr. Man könnte sie einschränken, etwa auf ungeschützte Stellen, müsste die neue Regel aber wieder prüfen. Weil die alte Regel widerlegt ist, darf man sich auch beim Schluss von „trocken“ auf „kein Regen“ nicht mehr auf sie stützen. Für die echte Straße braucht es einen echten Fall: eine Stelle, an der es rundherum regnet und die Straße im selben Moment trocken ist, zum Beispiel unter einer Brücke.
+- Für Große 5: Für den alten Stapel stimmte die Regel. Im neuen Stapel gehört das rote Quadrat ins verbotene Feld „rot, aber eckig“. Ein einziges Gegenbeispiel genügt, und die Regel ist für diesen Stapel widerlegt.
 - Für Große 6: die Karte „Regen“, denn auf ihrer Rückseite muss „nass“ stehen, und die Karte „trocken“, denn auf ihrer Rückseite darf nicht „Regen“ stehen. Die Karten „kein Regen“ und „nass“ können nicht gegen die Regel verstoßen. Nach dem Umdrehen weiß man es für diese vier Karten sicher, über andere Karten sagt das nichts. Zeigt schon die erste umgedrehte Karte einen Verstoß, kann man aufhören: Dann hat Bit sicher nicht recht.
 
 ### Quellen
@@ -248,7 +248,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Dan Sperber, Francesco Cara & Vittorio Girotto (1995): [Relevance theory explains the selection task](https://www.dan.sperber.fr/wp-content/uploads/2009/09/SperberCaraGirotto.pdf). *Cognition* 57, 31–95. (Volltext, S. 32–33)
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, Implikation und Modus tollens. (Volltext)
 
-**Prüfstand:** Zuletzt gegengelesen am 25.12.2026 von ChatGPT und Perplexity, in der Fassung `4ea59b0`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
+**Prüfstand:** Zuletzt gegengelesen am 26.12.2026 von ChatGPT und Perplexity, in der Fassung `7dc0acd`. Die Änderungen danach sind noch nicht gegengelesen. Alle Funde stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team).
 
 ---
 
