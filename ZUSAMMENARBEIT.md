@@ -17,7 +17,7 @@ An diesem Projekt arbeiten vier: ein Mensch und drei KIs. Damit wir uns gegensei
 2. **Entwurf:** Claude schreibt die Station ins Repo.
 3. **Prüfung:** Claude legt den Auftrag für die Runde in PRUEFAUFTRAG.md ab und lädt ihn mit hoch. Perplexity und ChatGPT lesen ihn über einen kurzen, gleichbleibenden Auftrag, unabhängig voneinander.
 4. **Rückmeldung:** Der Mensch bringt Claude die Rückmeldungen, jeweils mit Absender.
-5. **Einarbeiten:** Claude arbeitet sie ein oder begründet, warum nicht. Wo es geht, korrigiert Claude durch Streichen statt Ergänzen, denn jeder neue Satz kann neue Fehler bringen. Danach verfolgt Claude jede geänderte Bedingung bis in Lösungen und Merksätze, hält bei jeder Veränderung am Material fest, welche späteren Aufgaben den alten Aufbau voraussetzen, rechnet alle Aufgaben nach und liest die ganze Station von vorn. Auch die Irrtumsleiter liest Claude dann als Ganzes und passt ältere Einträge an, die ein neuer berichtigt. Bei Streit entscheidet der Mensch.
+5. **Einarbeiten:** Claude arbeitet sie ein oder begründet, warum nicht. C-Funde übernimmt Claude nach der Regel im Entscheidungsbuch, die übrigen kommen auf die Parkliste. Wo es geht, korrigiert Claude durch Streichen statt Ergänzen, denn jeder neue Satz kann neue Fehler bringen. Danach verfolgt Claude jede geänderte Bedingung bis in Lösungen und Merksätze, hält bei jeder Veränderung am Material fest, welche späteren Aufgaben den alten Aufbau voraussetzen, rechnet alle Aufgaben nach und liest die ganze Station von vorn. Auch die Irrtumsleiter liest Claude dann als Ganzes und passt ältere Einträge an, die ein neuer berichtigt. Bei Streit entscheidet der Mensch.
 6. **Praxistest:** Der Mensch probiert die Station mit echten Dingen aus.
 
 Die große Runde lohnt sich für fertige Stationen, nicht für jeden Satz. Sonst wird der Dirigent zum Postboten.
@@ -89,7 +89,7 @@ Regeln:
 - Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
 - Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
 - Schreib die Geschichte nicht um, mach nur Vorschläge.
-- Was im Entscheidungsbuch schon entschieden ist, zählt nicht als Fund, außer es ist sachlich falsch.
+- Was im Entscheidungsbuch entschieden ist oder auf der Parkliste steht, zählt nicht als Fund, außer es ist sachlich falsch.
 - Antworte als Tabelle mit den Spalten Stelle, Schwere, Problem, Vorschlag, Beleg. Schwere A heißt falsch oder widersprüchlich, B missverständlich, C Verbesserungsvorschlag.
 - Nenne alles, was du findest, die schwersten zuerst. Findest du nichts, schreib das ausdrücklich.
 - Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
@@ -120,11 +120,17 @@ Regeln:
 - Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
 - Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
 - Schreib die Geschichte nicht um, mach nur Vorschläge.
-- Was im Entscheidungsbuch schon entschieden ist, zählt nicht als Fund, außer es ist sachlich falsch.
+- Was im Entscheidungsbuch entschieden ist oder auf der Parkliste steht, zählt nicht als Fund, außer es ist sachlich falsch.
 - Antworte als Tabelle mit den Spalten Stelle, Schwere, Problem, Vorschlag, Beleg. Schwere A heißt falsch oder widersprüchlich, B missverständlich, C Verbesserungsvorschlag.
 - Nenne alles, was du findest, die schwersten zuerst. Findest du nichts, schreib das ausdrücklich.
 - Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
 ```
+
+## Parkliste
+
+Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen. Ein Vorschlag kommt hierher, wenn er weder verhindert, dass ein Kind etwas Falsches lernt, noch eine Aufgabe erst sicher macht, und wenn er den Text länger machen würde. Was hier steht, zählt nicht als offener Fund. Beim Praxistest sehen wir die Liste noch einmal an, denn ein echtes Kind zeigt am besten, was wirklich fehlt.
+
+Noch leer.
 
 ## Irrtumsleiter fürs Team
 
@@ -223,3 +229,4 @@ Regeln:
 | 25.12.2026 | Das Fundament steht erst, wenn kein A, kein B und kein C mehr zu finden ist, egal, wie lange wir dafür brauchen. Daran messen wir es: Beide Gegenleser finden zweimal hintereinander, jeweils in einem neuen Chat und an derselben unveränderten Fassung, nichts mehr, was nicht schon entschieden ist. | Auf den ersten drei Stationen baut alles Weitere auf. |
 | 25.12.2026 | Alle Gegenleser bekommen denselben Kernauftrag: Gegenbeispiele suchen, das Material Schritt für Schritt durch die Station verfolgen und geänderte Stellen in allen erlaubten Lagen prüfen. Dazu kommt jeweils ihre Spezialität. | Bei der Prüfung von `4ea59b0` fand ChatGPT 18 Funde und Perplexity keinen, weil beide verschieden gesucht hatten. Ein „nichts gefunden“ zählt nur so viel wie die Suche dahinter. |
 | 26.12.2026 | Den Auftrag jeder Prüfrunde legt Claude in PRUEFAUFTRAG.md ab und lädt ihn mit den Stationen hoch. Der Mensch gibt den Gegenlesern nur noch zwei kurze Aufträge, die immer gleich bleiben. | Weniger Kopierarbeit für den Menschen, und alle Gegenleser lesen denselben Auftrag. |
+| 26.12.2026 | A- und B-Funde werden immer sofort behoben. Einen C-Fund übernimmt Claude nur, wenn er verhindert, dass ein Kind etwas Falsches lernt, wenn eine Aufgabe ohne ihn nicht sicher klappt oder wenn er den Text nicht länger macht. Die übrigen kommen mit Grund auf die Parkliste und zählen nicht als offene Funde. Der Mensch hat diese Entscheidung Claude überlassen. | Jeder neue Satz kann neue Fehler bringen. Erst wenn die Texte aufhören zu wachsen, kann eine Prüfrunde ohne Fund ausgehen. |
