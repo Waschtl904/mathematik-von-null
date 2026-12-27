@@ -4,7 +4,7 @@
 
 **Abschnitt:** Ganz unten · **Ada:** etwa 6 Jahre · verbindet Unterscheidungen
 
-Drei kleine Wörter, aus denen man große Gedanken baut. Und weil eines davon im Alltag mehrere Bedeutungen hat, lernen wir hier, genau festzulegen, wann ein Satz stimmt.
+Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „oder“ im Alltag mehrere Bedeutungen hat, lernen wir hier, genau festzulegen, wann ein Satz stimmt.
 
 **Das reicht für heute:** Dein Kind zeigt mit den Folien, einen Auftrag nach dem anderen, welche Felder „groß UND rot“, „groß ODER rot“ und „NICHT groß“ meinen. Wer nur so weit kommt, springt danach gleich zur Vereinbarung am Ende von Abschnitt 4 und zeigt „groß ODER rot“ dann noch einmal, diesmal ohne den Hinweis „mindestens eine Folie“. Alles andere ist Zugabe.
 
@@ -17,6 +17,8 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil eines davon im
 - für jede Person am Tisch Karten zum Hinlegen: „Hunger: ja“, „Hunger: nein“, „Socken: ja“ und „Socken: nein“
 - Papier und Stifte
 - **Für Große, nur zusammen mit einem Erwachsenen:** eine 4,5-Volt-Flachbatterie, ein Lämpchen für 4,5 Volt mit Fassung, fünf Kabel mit Krokodilklemmen und zwei Schalter. Die Sicherheitshinweise dazu stehen beim Schanzentest.
+
+**Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei.
 
 **Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, vor jedem Aufruf sitzen alle, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
 
@@ -106,7 +108,7 @@ Ada zeigt auf einen großen Knopf auf dem Blatt und legt die Ja-Nein-Karte vor s
 
 „Und jetzt zweimal: Dieser Knopf ist NICHT NICHT groß.“ Ada dreht noch einmal. „Ja! Zweimal NICHT, und ich bin wieder am Anfang.“
 
-Der Knopf hat sich die ganze Zeit nicht verändert. Nur der Satz war jedes Mal ein anderer, und mit ihm die Antwort.
+Der Knopf hat sich die ganze Zeit nicht verändert. Nur der Satz war jedes Mal ein anderer, und jedes NICHT hat die Antwort umgedreht.
 
 ### Mamas Frage
 
@@ -248,9 +250,9 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 
 ### Warum so: der Forschungsgrund
 
-- **Kinder verstehen „oder“ manchmal wie „und“, aber nicht immer.** Singh und Kollegen (2016) ließen englischsprachige Kinder aus Ottawa zwischen 3;9 und 6;4 Jahren beurteilen, ob eine Handpuppe einen „oder“-Satz zu einem Bild richtig verwendet. Viele Kinder hielten den Satz vor allem dann für richtig, wenn beides zutraf. Erwachsene hielten ihn in beiden Fällen meist für richtig. Die Hauptanalyse umfasste nur jene 31 von 56 Kindern, die mindestens 16 von 20 Kontrollfragen zu „und“ richtig beantwortet hatten. Mit allen 56 Kindern fielen die Ergebnisse ähnlich aus. Einen Zusammenhang mit dem Alter fanden die Autoren nicht. Sie erklären das Muster mit einem eigenen Modell, nach dem Kinder die einschließende Bedeutung kennen, den Satz aber anders verstärken als Erwachsene. Das ist ihr Vorschlag, kein gesicherter Konsens.
+- **Kinder verstehen „oder“ manchmal wie „und“, aber nicht immer.** Singh und Kollegen (2016) ließen englischsprachige Kinder aus Ottawa zwischen 3;9 und 6;4 Jahren beurteilen, ob eine Handpuppe mit einem „oder“-Satz zu einem Bild recht hat. Viele Kinder hielten den Satz vor allem dann für richtig, wenn beides zutraf. Erwachsene hielten ihn in beiden Fällen meist für richtig. Die Hauptanalyse umfasste nur jene 31 von 56 Kindern, die mindestens 16 von 20 Kontrollfragen zu „und“ richtig beantwortet hatten. Mit allen 56 Kindern fielen die Ergebnisse ähnlich aus. Einen Zusammenhang mit dem Alter fanden die Autoren nicht. Sie erklären das Muster mit einem eigenen Modell, nach dem Kinder die einschließende Bedeutung kennen, den Satz aber anders verstärken als Erwachsene. Das ist ihr Vorschlag, kein gesicherter Konsens.
 - **In einer deutschen Studie ließen Kinder „oder“ meist auch gelten, wenn nur eines zutraf.** Sauerland und Yatsushiro (2018) ließen Berliner Kinder beurteilen, ob die Vorhersage einer Handpuppe zum Ende einer Geschichte passt. In der Gruppe der Vier- bis Sechsjährigen galten einfache „oder“-Sätze in 73 Prozent der Antworten als passend, wenn nur eines zutraf, und in 68 Prozent, wenn beides zutraf. Wer „oder“ wie „und“ versteht, hätte den ersten Fall abgelehnt.
-- **Mit klarerem Kontext verschwindet die UND-Lesart oft.** Skordos und Kollegen (2020) fanden das Muster bei englischsprachigen Vorschulkindern zunächst wieder, doch in Situationen, in denen klarer war, worauf die sprechende Person hinauswollte, verschwand es fast ganz. Bei rumänischsprachigen Kindern (Bleotu und Kollegen 2025) wurden die UND-Antworten seltener, sobald weitere, nicht genannte Gegenstände zu sehen waren, blieben bei einer bestimmten Form des „oder“ aber häufiger. Ergebnisse hängen also von Sprache, Situation und Aufgabe ab.
+- **Mit klarerem Kontext wird die UND-Lesart seltener.** Skordos und Kollegen (2020) fanden das Muster bei englischsprachigen Vorschulkindern zunächst wieder, doch in Situationen, in denen klarer war, worauf die sprechende Person hinauswollte, verschwand es fast ganz. Bei rumänischsprachigen Kindern (Bleotu und Kollegen 2025) wurden die UND-Antworten seltener, sobald weitere, nicht genannte Gegenstände zu sehen waren, blieben bei einer bestimmten Form des „oder“ aber häufiger. Ergebnisse hängen also von Sprache, Situation und Aufgabe ab.
 - **Was daraus für die Station folgt.** Adas erste Antwort ist eine mögliche Lesart. Aus einer einzelnen Antwort lässt sich keine Entwicklungsstufe ablesen, und in der deutschen Studie war diese Lesart nicht die übliche. Ob dein Kind Ja oder Nein sagt: Halt danach auch einen kleinen roten, einen großen roten und einen kleinen blauen Knopf hoch. Weitere Antworten und die Begründung deines Kindes helfen bei der Deutung. Den kleinen blauen braucht es, weil nur bei ihm ein Kind, das „oder“ einschließend versteht, anders antwortet als eines, das einfach immer Ja sagt. Ein Nein beim Rätsel kann auch heißen, dass es nur auf die Farbe geachtet hat. Das Rätsel verlangt wie die Studien ein Urteil über einen Satz und keinen Handgriff, denn bei Handlungsaufträgen zeigt sich die UND-Lesart laut Singh und Kollegen weniger deutlich. Unser Knopfrätsel selbst ist nicht geprüft.
 - **Ja-Nein-Frage oder Auswahlfrage.** „Magst du Kuchen oder Eis?“ kann fragen, ob man überhaupt eines davon möchte, oder dazu auffordern, eines auszuwählen. Biezma und Rawlins (2012) beschreiben für das Englische, dass vor allem die Satzmelodie am Ende die beiden unterscheidet: Fällt sie, ist eine Auswahl gemeint, steigt sie, eine Ja-Nein-Frage. Bits „Ja“ ist der alte Logikerwitz dazu. Mamas Frage war eine Auswahlfrage, und daraus folgt noch nicht, wie Erwachsene „oder“ in Aussagesätzen verstehen.
 - **Folien, Karten und Tabellen** sind unsere Umsetzung von „Greifen, sehen, schreiben“ aus Station 0. Die Folien hat ChatGPT als Gegenleser vorgeschlagen, ausprobiert sind sie noch nicht. Die Zeichen ∧, ∨ und ¬ sind nur ein Angebot für Große. Die Gründe für Irrtumsleiter, „Erklär es Bit“ und den Umgang mit Fehlern stehen in Station 0.
@@ -278,7 +280,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, doppelte Verneinung und De Morgan. (Volltext)
 - Cornell University, CS 3410: [From Transistors to Logic Gates and Logic Circuits](https://www.cs.cornell.edu/courses/cs3410/2019sp/schedule/slides/02-gates-notes.pdf) (Vorlesungsunterlagen)
 
-**Prüfstand:** Die Fassung der aktuellen Prüfrunde steht im [Prüfauftrag](https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md). Gefundene Fehler stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team), geparkte Vorschläge auf der [Parkliste](../../ZUSAMMENARBEIT.md#parkliste).
+**Prüfstand:** Die Fassung der aktuellen Prüfrunde steht im [Prüfauftrag](https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md). Gefundene Fehler stehen in der [Team-Irrtumsleiter](../../IRRTUMSLEITER.md), geparkte Vorschläge auf der [Parkliste](../../ZUSAMMENARBEIT.md#parkliste).
 
 ---
 

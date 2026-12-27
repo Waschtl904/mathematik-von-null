@@ -15,7 +15,7 @@ An diesem Projekt arbeiten vier: ein Mensch und drei KIs. Damit wir uns gegensei
 
 1. **Impuls:** Der Mensch gibt eine Idee, einen Wunsch oder eine Fangfrage.
 2. **Entwurf:** Claude schreibt die Station ins Repo.
-3. **Prüfung:** Claude legt den Auftrag für die Runde in PRUEFAUFTRAG.md ab und lädt ihn mit hoch. Perplexity und ChatGPT lesen ihn über einen kurzen, gleichbleibenden Auftrag, unabhängig voneinander.
+3. **Prüfung:** Claude legt den Auftrag für die Runde in PRUEFAUFTRAG.md ab und lädt ihn mit hoch. Perplexity und ChatGPT, bei der Abschlussprüfung auch ein neuer Claude-Chat, lesen ihn über einen kurzen, gleichbleibenden Auftrag, unabhängig voneinander.
 4. **Rückmeldung:** Der Mensch bringt Claude die Rückmeldungen, jeweils mit Absender.
 5. **Einarbeiten:** Claude arbeitet sie ein oder begründet, warum nicht. C-Funde übernimmt Claude nach der Regel im Entscheidungsbuch, die übrigen kommen auf die Parkliste. Wo es geht, korrigiert Claude durch Streichen statt Ergänzen, denn jeder neue Satz kann neue Fehler bringen. Danach verfolgt Claude jede geänderte Bedingung bis in Lösungen und Merksätze, hält bei jeder Veränderung am Material fest, welche späteren Aufgaben den alten Aufbau voraussetzen, rechnet alle Aufgaben nach und liest die ganze Station von vorn. Jeden neuen Satz mit „nur“, „muss“, „immer“ oder „nie“ prüft Claude einzeln: Ist die Bedingung wirklich nötig, oder ist sie bloß hinreichend? Und wo eine Bedingung dazukommt, prüft Claude, ob die alten noch dastehen. Auch die Irrtumsleiter liest Claude dann als Ganzes und passt ältere Einträge an, die ein neuer berichtigt. Bei Streit entscheidet der Mensch.
 6. **Praxistest:** Der Mensch probiert die Station mit echten Dingen aus.
@@ -42,7 +42,7 @@ Die große Runde lohnt sich für fertige Stationen, nicht für jeden Satz. Sonst
 
 ## Aufträge zum Kopieren
 
-**Am einfachsten:** Den Auftrag jeder Prüfrunde legt Claude in [PRUEFAUFTRAG.md](PRUEFAUFTRAG.md) ab. Dann genügen diese zwei kurzen Aufträge, die immer gleich bleiben, je in einem neuen Chat.
+**Am einfachsten:** Den Auftrag jeder Prüfrunde legt Claude in [PRUEFAUFTRAG.md](PRUEFAUFTRAG.md) ab. Dann genügen diese kurzen Aufträge, die immer gleich bleiben, je in einem neuen Chat.
 
 **Für Perplexity, kurz:**
 
@@ -62,68 +62,13 @@ https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md
 Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten.
 ```
 
-Die langen Aufträge darunter sind die Vorlage dafür und gehen auch direkt. Für eine andere Station den Link zur Station austauschen. Nicht jede KI kann die Raw-Links öffnen, deshalb steht die normale GitHub-Seite jeweils dabei. Bei einer Gesamtprüfung bekommen alle Gegenleser Links auf dieselbe feste Fassung.
-
-**Für Perplexity:**
+**Für Claude als dritten Gegenleser, kurz** (bei der Abschlussprüfung):
 
 ```
-Du bist Faktenprüfer in einem deutschsprachigen Lernprojekt namens „Mathematik von Null“.
-
-Lies zuerst das Briefing und die Spielregeln:
-https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/BRIEFING.md
-https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/ZUSAMMENARBEIT.md
-(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null)
-
-Lies dann die Station:
-https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/stationen/00-die-unterscheidung/README.md
-(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null/blob/main/stationen/00-die-unterscheidung/README.md)
-
-Deine Aufgabe: Prüfe im Abschnitt „Für Erwachsene“ jede Behauptung und jede Quelle. Stimmen Zitate, Jahreszahlen, Studiendetails und Zuschreibungen? Belegen die Quellen wirklich, was behauptet wird? Fehlt etwas Wichtiges, oder gibt es neuere Forschung, die widerspricht?
-
-Dazu kommt der Kernauftrag, den alle Gegenleser haben:
-- Such zu jedem Satz, jeder Aufgabe und jeder Lösung eine erlaubte Lage, in der sie nicht stimmen. Ein Fund braucht keine Quelle, ein Gegenbeispiel genügt.
-- Verfolg das Material Schritt für Schritt durch die Station: Was liegt wo, was wird weggenommen oder verschoben, und welche späteren Aufgaben setzen noch den alten Aufbau voraus?
-- Prüf jede Stelle, die seit der letzten Prüfung geändert wurde, in allen erlaubten Lagen, nicht nur daraufhin, ob der alte Fehler weg ist. Welche Stellen das sind, zeigen die Einträge mit dem Stand „behoben“ in der Irrtumsleiter.
-
-Regeln:
-- Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
-- Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
-- Schreib die Geschichte nicht um, mach nur Vorschläge.
-- Was im Entscheidungsbuch entschieden ist oder auf der Parkliste steht, zählt nicht als Fund, außer es ist sachlich falsch.
-- Antworte als Tabelle mit den Spalten Stelle, Schwere, Problem, Vorschlag, Beleg. Schwere A heißt falsch oder widersprüchlich, B missverständlich, C Verbesserungsvorschlag.
-- Nenne alles, was du findest, die schwersten zuerst. Findest du nichts, schreib das ausdrücklich.
-- Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
-```
-
-**Für ChatGPT:**
-
-```
-Du bist Mathe-Gegenleser in einem deutschsprachigen Lernprojekt namens „Mathematik von Null“.
-
-Lies zuerst das Briefing und die Spielregeln:
-https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/BRIEFING.md
-https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/ZUSAMMENARBEIT.md
-(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null)
-
-Lies dann die Station:
-https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/stationen/00-die-unterscheidung/README.md
-(falls das nicht geht: https://github.com/Waschtl904/mathematik-von-null/blob/main/stationen/00-die-unterscheidung/README.md)
-
-Deine Aufgabe: Prüfe die ganze Station auf mathematische Fehler, auch die Rätsel, den Schanzentest und die Lösungen. Prüfe außerdem, ob die Mathematik für Adas Alter machbar ist und ob die Erklärungen tragen. Schlag, wo es hilft, einen anderen Erklärungsweg vor.
-
-Dazu kommt der Kernauftrag, den alle Gegenleser haben:
-- Such zu jedem Satz, jeder Aufgabe und jeder Lösung eine erlaubte Lage, in der sie nicht stimmen. Ein Fund braucht keine Quelle, ein Gegenbeispiel genügt.
-- Verfolg das Material Schritt für Schritt durch die Station: Was liegt wo, was wird weggenommen oder verschoben, und welche späteren Aufgaben setzen noch den alten Aufbau voraus?
-- Prüf jede Stelle, die seit der letzten Prüfung geändert wurde, in allen erlaubten Lagen, nicht nur daraufhin, ob der alte Fehler weg ist. Welche Stellen das sind, zeigen die Einträge mit dem Stand „behoben“ in der Irrtumsleiter.
-
-Regeln:
-- Sei streng. Lob hilft uns nicht, gefundene Fehler schon.
-- Wenn du einen Link nicht öffnen kannst, sag das ausdrücklich, statt zu raten.
-- Schreib die Geschichte nicht um, mach nur Vorschläge.
-- Was im Entscheidungsbuch entschieden ist oder auf der Parkliste steht, zählt nicht als Fund, außer es ist sachlich falsch.
-- Antworte als Tabelle mit den Spalten Stelle, Schwere, Problem, Vorschlag, Beleg. Schwere A heißt falsch oder widersprüchlich, B missverständlich, C Verbesserungsvorschlag.
-- Nenne alles, was du findest, die schwersten zuerst. Findest du nichts, schreib das ausdrücklich.
-- Schließ mit einem Satz: Was ist das größte Risiko dieser Station?
+Du bist dritter Gegenleser im deutschsprachigen Lernprojekt „Mathematik von Null“. Dein Auftrag steht in dieser Datei, unter „Auftrag für Claude“ und in den Abschnitten für alle Gegenleser:
+https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md
+(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/PRUEFAUFTRAG.md)
+Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten.
 ```
 
 ## Parkliste
@@ -142,6 +87,7 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen. Ein
 | 26.12.2026 | ChatGPT | Station 0, Kasten „Für Erwachsene“: Der Satz, in dem alle Knöpfe auf „Bist du rot?“ mit Ja antworten, wechselt still zu einer anderen Dose, denn in Adas Dose gibt es auch blaue Knöpfe. „In einer anderen Dose“ ergänzen. | Der Satz ist als Bedingung gebaut und steht im Kasten für Erwachsene. Er behauptet nicht, dass Adas Dose nur rote Knöpfe enthält. Die Ergänzung würde den Text länger machen. |
 | 26.12.2026 | ChatGPT | Station 1, Lösung 4 für Große: Für die eingeschränkte Regel reichen die bisherigen Ergebnisse schon, denn die einzige Karte gegen die alte Regel ist die Brückenkarte. Statt „müsste die neue Regel aber wieder prüfen“ diese Abkürzung nennen. | Das Ablesen aus den bisherigen Ergebnissen ist schon eine Prüfung der neuen Regel, „wieder prüfen“ stimmt also. Weil die neue Regel um das bekannte Gegenbeispiel herum gebaut ist, passt sie auf diese Karten von selbst. Etwas Neues über sie erfährt man erst an neuen Fällen. Die Ergänzung würde den Text länger machen. |
 | 27.12.2026 | Perplexity | Station 2, Kasten „Für Erwachsene“: Zhu und Chen (2026, *Lingua* 333) ergänzen. Laut ihrer Zusammenfassung lieferte eine bisher verwendete Versuchsanordnung einschließende Antworten sogar bei „und“, und mit einer anderen Anordnung fanden sie bei Kindern eine UND-Lesart des chinesischen „huò“ (oder). Knapp ergänzen, dass auch solche Anordnungen methodisch umstritten sind. | Die Studie widerspricht der Station nicht, sie stützt eher deren vorsichtige Aussage, dass die Ergebnisse von Sprache, Situation und Aufgabe abhängen. Perplexity kannte nur die Zusammenfassung, und wir haben die Studie selbst nicht gefunden. Die Ergänzung würde den Text länger machen. |
+| 27.12.2026 | einem neuen Claude-Chat | Station 2, Folien: Farbige Folien verfärben die Knöpfe darunter, ein roter Knopf sieht unter Grün dunkelbraun aus, ein blauer unter Gelb dunkelgrün. Farblose Folien mit gelbem und grünem Rand verwenden. Das löst auch den geparkten Punkt zum doppelt bedeckten Feld. | Welche Felder ein Satz meint, zeigen die Folien, nicht die Farbe der Knöpfe darunter, und welche Farbe ein Knopf hat, weiß das Kind vom Einsortieren. Der Vorschlag beruht auf einer Modellrechnung. Beim Praxistest probieren wir beide Folienpunkte zusammen aus. Die Änderung würde viele Stellen in Station 2 betreffen. |
 
 ## Irrtumsleiter fürs Team
 
@@ -151,7 +97,7 @@ Die Irrtumsleiter steht in einer eigenen Datei: [IRRTUMSLEITER.md](IRRTUMSLEITER
 
 | Datum | Entscheidung | Grund |
 |---|---|---|
-| 24.12.2026 | Das Ziel der Reise ist P vs NP statt der Riemannschen Vermutung. | Die RH gilt seit November 2026 als bewiesen, formal geprüft in Lean. |
+| 24.12.2026 | Das Ziel der Reise ist P vs NP statt der Riemannschen Vermutung. | Die RH gilt seit November 2026 als bewiesen, formal geprüft in Lean ([The Decoder](https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/?cmpscreencustom=1)). |
 | 24.12.2026 | Die Lernende ist eine erdachte Tochter, die mit dem Stoff wächst und schnell älter werden darf. Arbeitsname: Ada. | Sie steht für einen Menschen, dem man liebevoll und mit Leidenschaft etwas für die Zukunft beibringen will. |
 | 25.12.2026 | Station 0 „Die Unterscheidung“ ist das Muster für alle Stationen. | An ihr wird der Rhythmus jeder Station erprobt. |
 | 25.12.2026 | Wir arbeiten zu viert mit festen Rollen nach diesen Spielregeln. | Damit sich alle gegenseitig beflügeln, statt sich zu bremsen. |
@@ -164,3 +110,4 @@ Die Irrtumsleiter steht in einer eigenen Datei: [IRRTUMSLEITER.md](IRRTUMSLEITER
 | 26.12.2026 | Der Prüfstand am Ende jeder Station nennt keine Fassung mehr. Er verweist auf den Prüfauftrag, die Irrtumsleiter und die Parkliste. Vorläufig von Claude entschieden, der Mensch kann es kippen. | Sonst müsste man nach jeder Runde die Stationen ändern, nur um den Prüfstand nachzutragen, und keine Fassung bliebe für die zweite Abschlussrunde unverändert. |
 | 26.12.2026 | Die Irrtumsleiter steht in einer eigenen Datei, IRRTUMSLEITER.md. Der Prüfauftrag führt ihre offenen Einträge selbst auf. Vorläufig von Claude entschieden, der Mensch kann es kippen. | Perplexity bekam ZUSAMMENARBEIT.md nur gekürzt und konnte das Entscheidungsbuch nicht lesen. |
 | 27.12.2026 | Neue Studien kommen nur in die Stationen, wenn sie einer Aussage widersprechen oder sie missverständlich machen. Studien, die eine Aussage nur stützen oder ergänzen, nehmen wir nicht auf. Vorläufig von Claude entschieden, der Mensch kann es kippen. | Sonst wachsen die Kästen für Erwachsene mit jeder Runde, und jeder neue Satz kann neue Fehler bringen. Der Prüfauftrag fragt ohnehin nach Forschung, die widerspricht. |
+| 27.12.2026 | Zur Abschlussprüfung gehört ein dritter Gegenleser: ein neuer Claude-Chat, der diesen Verlauf nicht kennt. Das Fundament steht erst, wenn auch er an derselben unveränderten Fassung nichts mehr findet. Entscheidung des Menschen. | Der Mensch wollte wissen, ob auch Claude als dritter Prüfer nichts mehr findet. Der erste neue Claude-Chat fand Fehler, die beide anderen Gegenleser übersehen hatten. |

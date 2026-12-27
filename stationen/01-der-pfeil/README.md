@@ -6,7 +6,7 @@
 
 Wenn … dann. Ein Pfeil verbindet zwei Unterscheidungen, und er zeigt nur in eine Richtung.
 
-**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und dazu die Karte, auf der die Straße ohne Regen nass ist. Auf dem Vier-Felder-Blatt zeigt es das Feld, das eine Regel verbietet, auch wenn gerade zwei Felder leer sind, und legt ein blaues Quadrat selbst ins richtige Feld. Warum es dort liegen darf, kann es sagen oder zeigen. Die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“ sind Zugabe.
+**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und dazu die Karte, auf der die Straße ohne Regen nass ist. Auf dem Vier-Felder-Blatt zeigt es das Feld, das eine Regel verbietet, auch wenn gerade zwei Felder leer sind, und legt ein blaues Quadrat selbst ins richtige Feld. Zugabe sind die Frage, warum es dort liegen darf, und die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“.
 
 ## Was du brauchst
 
@@ -19,7 +19,7 @@ Wenn … dann. Ein Pfeil verbindet zwei Unterscheidungen, und er zeigt nur in ei
 
 **Vorher vereinbaren:**
 
-- **Das Blatt:** Links und oben heißt Ja, rechts und unten heißt Nein. Die erste Frage entscheidet über links und rechts, die zweite über oben und unten. Bei einer Wenn-dann-Regel ist der Wenn-Teil die erste Frage und der Dann-Teil die zweite, beide genau so, wie sie dastehen, auch mit einem „nicht“ darin.
+- **Das Blatt:** Links und oben heißt Ja, rechts und unten heißt Nein. Die erste Frage entscheidet über links und rechts, die zweite über oben und unten. Bei einer Wenn-dann-Regel ist der Wenn-Teil die erste Frage und der Dann-Teil die zweite, beide genau so, wie sie dastehen, auch mit einem „nicht“ darin. Steht ein „nicht“ darin, fragen wir mit „Stimmt das?“: „Es regnet nicht. Stimmt das?“ Denn auf „Regnet es nicht?“ antwortet man bei Sonne meist mit Nein, und das führt ins falsche Feld.
 - **Die Bilder:** Eine Wolke mit Tropfen heißt „es regnet“, eine Sonne heißt „es regnet nicht“. Sonnenregen gibt es in diesem Spiel nicht. Eine Pfütze heißt „die Straße ist nass“, eine helle Straße ohne Pfütze heißt „die Straße ist trocken“, und etwas dazwischen gibt es auch nicht. Bei den Formkarten zählt das Zeichen auf der Karte: seine Farbe und ob es rund oder eckig ist.
 - **Der Augenblick:** Jede Bildkarte zeigt einen einzigen Moment an einer einzigen Stelle der Straße. Auf einer anderen Karte dürfen Moment und Stelle andere sein. „Es regnet“ meint das Wetter rund um diese Stelle.
 - **Die Regel:** Nehmen wir eine Regel ins Spiel, dann gilt sie dort, außer wir wollen sie gerade prüfen. Ob sie draußen immer stimmt, ist eine eigene Frage. Die stellen wir erst am Ende.
@@ -143,7 +143,7 @@ Ada schaut auf das Blatt.
 
 „Bei nass ist beides möglich, Regen oder kein Regen. Bei rund auch, rot oder blau. Aber bei trocken weiß ich es, solange die Regel gilt: Dort regnet es gerade nicht. Und bei eckig auch: Die Karte ist nicht rot. Sonst gehörte sie ja ins verbotene Feld.“
 
-Erst jetzt bekommt ihre Entdeckung einen Namen: Ein Wenn-dann-Satz ist ein **Versprechen**, dass von allem, wofür er gelten soll, nichts in ein bestimmtes Feld gehört. Und ein Pfeil hat eine **Richtung**.
+Erst jetzt bekommt ihre Entdeckung einen Namen: Ein Wenn-dann-Satz ist ein **Versprechen**: Von allem, wofür er gelten soll, gehört nichts in ein bestimmtes Feld. Und ein Pfeil hat eine **Richtung**.
 
 „Und stimmt die Regel wirklich?“, fragt Bit.
 
@@ -180,7 +180,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Malen un
 **Für Große:**
 
 4. Jetzt prüfen wir die Wetterregel an unseren Karten. Leg die drei Bildkarten wieder so auf das Blatt wie vorhin und nimm die vierte dazu: Es regnet, aber unter der Brücke ist die Straße trocken. In welches Feld gehört sie? Stimmt die Regel noch für alle unsere Karten?
-5. Leg ein rotes Quadrat in den Stapel mit den Formkarten und zeig es Bit. Was wird aus der Regel „Jede rote Karte ist rund“?
+5. Leg ein rotes Quadrat in den Stapel mit den Formkarten. Was wird aus der Regel „Jede rote Karte ist rund“?
 6. Das Kartenrätsel: Mama beschreibt heimlich vier neue Karten. Auf jeder steht auf einer Seite entweder „Regen“ oder „kein Regen“ und auf der anderen entweder „nass“ oder „trocken“. Sie legt sie so hin, dass du „Regen“, „kein Regen“, „nass“ und „trocken“ siehst. Im Spiel kennst du von jeder Karte nur die Aufschrift, die oben liegt. Bit behauptet über diese vier Karten: Wenn auf einer Seite „Regen“ steht, steht auf der anderen „nass“. Welche Karten musst du umdrehen, um sicher zu wissen, ob Bit recht hat? Such sie aus, bevor du die erste umdrehst.
 
 Wenn eine Antwort anders ist als unsere Lösung, kann sie trotzdem richtig sein. Frag nach, wie das Kind darauf gekommen ist.
@@ -197,7 +197,7 @@ Mit dieser Station beginnt der zweite Faden. Der Pfeil begleitet uns bis zum Sch
 
 ### Die Mathematik dahinter
 
-- **Die Implikation.** In der klassischen Aussagenlogik ist A → B genau dann falsch, wenn A wahr und B falsch ist. In den drei anderen Fällen ist A → B wahr, auch wenn A gar nicht eintritt. Dass unsere Wetterregel über Fälle ohne Regen nichts verbietet, wirkt seltsam, folgt aber genau aus dieser Festlegung.
+- **Die Implikation.** In der klassischen Aussagenlogik ist A → B genau dann falsch, wenn A wahr und B falsch ist. In den drei anderen Fällen ist A → B wahr, auch wenn A gar nicht eintritt. Dass unsere Wetterregel in Fällen ohne Regen als wahr zählt, wirkt seltsam, folgt aber genau aus dieser Festlegung.
 - **Einzelfall und Regel.** „Wenn es regnet, ist die Straße nass“ meint hier nicht einen einzigen Fall, sondern alle Fälle einer bestimmten Menge: alle Karten im Stapel oder alle Momente an allen Stellen, von denen man spricht. Gilt die Regel, gehört kein Fall dieser Menge ins verbotene Feld. Zu jeder Regel gehört deshalb die Frage: Für welche Fälle soll sie gelten? Mit Regeln wie der Wetterregel meinen wir in dieser Station Behauptungen darüber, wie die Fälle sind. Eine Vorschrift wie „Wer Bier trinkt, muss über 19 sein“ ist etwas anderes: Ein Verstoß widerlegt sie nicht, er verletzt sie.
 - **Was zu einem Fall gehört.** Bei der Wetterregel gehören Regen und Straße in jedem Fall zum selben Moment und zur selben Stelle, sonst gehen die Schlüsse schief: Eine Straße, auf die am Morgen Regen fiel, kann am Nachmittag trocken sein. Von Fall zu Fall dürfen Moment und Stelle wechseln. Andere Regeln verbinden verschiedene Zeitpunkte, etwa das Aufräumen und das Eis danach. Wichtig ist nur, dass klar ist, was zu einem Fall gehört.
 - **Leer ist nicht dasselbe wie verboten.** Bei Adas drei Fragen in Station 0 war ein Fach leer, aber nicht verboten: Unter ihren Knöpfen war nur gerade keiner, der hineingehörte. Hier verbietet die Regel ein Feld: Solange sie gilt, gehört keiner ihrer Fälle hinein. Dass ein Feld leer ist, verrät allein noch nicht, ob es auch verboten ist. Deshalb liegen beim Formkarten-Spiel zuerst nur die Kreise auf dem Blatt: Dann sind zwei Felder leer, aber nur eines ist verboten. In Station 2 kommt eine dritte Frage dazu.
@@ -216,7 +216,7 @@ Station 1 ist die Wurzel des zweiten Fadens. Station 2 (UND, ODER, NICHT) verbin
 ### Warum so: der Forschungsgrund
 
 - **Wie Menschen „wenn“ bewerten, hängt von Alter und Situation ab.** In einer Studie von Gauffroy und Barrouillet überwog bei Kindern der 3. Klasse, im Mittel gut acht Jahre alt, die Lesart, als hieße „wenn A, dann B“ dasselbe wie „A und B“. Viele Schülerinnen und Schüler der 6. und 9. Klasse hielten auch „nicht A, aber B“ für falsch, ließen „weder A noch B“ aber offen. Das ist nicht dasselbe wie „genau dann, wenn“, das in der Studie niemand zeigte. Erwachsene bewerteten in der uneingeschränkten Fassung beide Fälle ohne A überwiegend als unentschieden. Mit einem eingeschränkten Kontext änderten sich die Antworten deutlich: Dann bewerteten die Erwachsenen „nicht A, aber B“ in 62 Prozent der Antworten als falsch. Die Studie erfasst, wie Menschen einzelne Fälle beurteilen. Ein allgemeines Urteil darüber, wie gut sie logisch schließen, folgt daraus nicht. Die klassische Wahrheitsfunktion in dieser Station ist eine bewusste Festlegung.
-- **Sichtbare Alternativen helfen schon Vorschulkindern.** Bei Evcen und Barner (2025) verstanden Vier- und Fünfjährige Wenn-dann-Sätze meist wörtlich, wenn sichtbar war, dass das Ergebnis auch auf einem zweiten Weg zustande kommen konnte, und sonst nur selten. Die beiden vermuten, dass es Kindern eher schwerfällt, von selbst an Alternativen zu denken, als logisch zu schließen. Abschließend geklärt ist das nicht. Unsere eigene Übertragung davon ist der Rasensprenger, der als zweiter Pfeil sichtbar auf dem Boden steht.
+- **Sichtbare Alternativen helfen schon Vorschulkindern.** Im ersten Versuch von Evcen und Barner (2025) verstanden Vier- und Fünfjährige Wenn-dann-Sätze meist wörtlich, wenn sichtbar war, dass das Ergebnis auch auf einem zweiten Weg zustande kommen konnte, und ohne zweiten Weg nur selten. Die beiden vermuten, dass es Kindern eher schwerfällt, von selbst an Alternativen zu denken, als logisch zu schließen. Abschließend geklärt ist das nicht. Unsere eigene Übertragung davon ist der Rasensprenger, der als zweiter Pfeil sichtbar auf dem Boden steht.
 - **Der Rückschluss ist schwer, und der Inhalt zählt.** In einer Studie von Rojas-Barahona und Kollegen (2008) mit 180 Drei- bis Fünfjährigen kam der Schluss von „nicht B“ auf „nicht A“ bei Bildaufgaben selten vor. Bei Chao und Cheng (2000) zogen ihn 15 von 16 Kindern, im Mittel gut viereinhalb Jahre alt, wenn es um eine begründete Vorschrift ging. Bei einer willkürlichen Festlegung waren es 5 von 16, etwa so viele, wie man durch bloßes Raten erwarten würde. Die Gruppen waren mit je 16 Kindern allerdings klein. Deshalb ist der Rückschluss bei uns Zugabe, und Kind und Erwachsener erarbeiten ihn gemeinsam.
 - **Ein Keim, kein Lernziel.** Das angeleitete Sortieren halten wir für Fünf- bis Sechsjährige für machbar. Eine Altersgrenze legen wir nicht fest. Das volle Verständnis wächst in den Stationen 7 und 11 nach. Das ist unsere didaktische Einschätzung.
 - **„Wenn“ und „sonst nicht“.** Geis und Zwicky beschrieben 1971, dass ein Satz wie „Wenn du den Rasen mähst, bekommst du fünf Dollar“ zu der Folgerung einlädt: „Wenn nicht, dann nicht.“ Kai von Fintel bestreitet, dass diese Ergänzung zuverlässig entsteht, und schlägt für viele Beispiele eine schwächere vor, etwa dass es das Geld nicht bedingungslos gibt. Was Mama meint, gilt also nur für diese Szene.
@@ -248,7 +248,7 @@ In Klammern steht, was uns davon wirklich vorlag.
 - Dan Sperber, Francesco Cara & Vittorio Girotto (1995): [Relevance theory explains the selection task](https://www.dan.sperber.fr/wp-content/uploads/2009/09/SperberCaraGirotto.pdf). *Cognition* 57, 31–95. (Volltext, S. 32–33)
 - Kevin C. Klement: [Propositional Logic](https://iep.utm.edu/propositional-logic-sentential-logic/). *Internet Encyclopedia of Philosophy*. Grundlage für Wahrheitstafeln, Implikation und Modus tollens. (Volltext)
 
-**Prüfstand:** Die Fassung der aktuellen Prüfrunde steht im [Prüfauftrag](https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md). Gefundene Fehler stehen in der [Team-Irrtumsleiter](../../ZUSAMMENARBEIT.md#irrtumsleiter-fürs-team), geparkte Vorschläge auf der [Parkliste](../../ZUSAMMENARBEIT.md#parkliste).
+**Prüfstand:** Die Fassung der aktuellen Prüfrunde steht im [Prüfauftrag](https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md). Gefundene Fehler stehen in der [Team-Irrtumsleiter](../../IRRTUMSLEITER.md), geparkte Vorschläge auf der [Parkliste](../../ZUSAMMENARBEIT.md#parkliste).
 
 ---
 
