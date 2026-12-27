@@ -6,7 +6,7 @@
 
 Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Spur.
 
-**Das reicht für heute:** Dein Kind ordnet Knöpfe nach der Frage „Bist du groß?“ richtig in die zwei Schachteln ein und zeigt dann, wie die Frage „Bist du rot?“ jedes Fach in zwei teilt. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Alles andere ist Zugabe.
+**Das reicht für heute:** Dein Kind ordnet Knöpfe nach der Frage „Bist du groß?“ richtig in die zwei Schachteln ein und zeigt dann, wie die Frage „Bist du rot?“ jede Schachtel in zwei Fächer teilt. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Alles andere ist Zugabe.
 
 ## Was du brauchst
 
@@ -35,7 +35,7 @@ Ada sitzt am Küchentisch. Vor ihr steht eine Dose voller Knöpfe, daneben zwei 
 
 „Dann mach ich das für dich“, sagt Ada. „Aber wie? Welcher Knopf kommt wohin?“
 
-„Das darfst du bestimmen“, sagt Bit. „Denk dir eine Frage aus, auf die jeder Knopf mit Ja oder Nein antwortet. Wer Ja sagt, kommt in die linke Schachtel. Wer Nein sagt, in die rechte.“
+„Das darfst du bestimmen“, sagt Bit. „Denk dir eine Frage aus, auf die jeder Knopf mit Ja oder Nein antwortet, am besten eine ohne „nicht“ oder „kein“. Wer Ja sagt, kommt in die linke Schachtel. Wer Nein sagt, in die rechte.“
 
 > **Rätsel für dich:** Welche Frage würdest du den Knöpfen stellen? Sag es, bevor du weiterliest.
 
@@ -183,7 +183,7 @@ Wenn eine Antwort anders ist als unsere Lösung, kann sie trotzdem richtig sein.
 
 ## Was Bit heute über Menschen gelernt hat
 
-Als Ada fad wurde, hat sie nach Abkürzungen gesucht. Das machen viele Menschen so.
+Als es Ada fad wurde, hat sie nach Abkürzungen gesucht. Das machen viele Menschen so.
 
 ---
 
@@ -200,7 +200,7 @@ Kleists Zweizeiler ist eine literarische Pointe, kein Lerngesetz. Er erinnert un
 
 - **Die Unterscheidung als Anfang.** Wir wählen die Unterscheidung als Ausgangspunkt dieses Lernwegs: Etwas gehört dazu oder nicht. Aus ihr werden später Wahrheitswerte (wahr oder falsch), Mengen (drin oder draußen) und Binärziffern (1 oder 0). Einen verwandten formalen Zugang wählt George Spencer-Brown in *Laws of Form* (1969): Er setzt die Idee der Unterscheidung an den Anfang und baut daraus einen Kalkül. Das ist kein Beleg für einen kleinsten Baustein des Denkens, sondern eine Entscheidung für einen Anfang.
 - **Sortieren heißt zuordnen.** Es genügt nicht, dass in jeder Schachtel gleichartige Knöpfe liegen, denn das wäre auch bei vertauschten Schachteln der Fall. Sortiert ist erst, wenn jeder Knopf in dem Fach liegt, das zu seinen Antworten gehört. Deshalb hängt es von der Frage ab, ob etwas sortiert ist.
-- **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen kann man 2ⁿ Antwortfolgen aufschreiben, also gibt es 2ⁿ Fächer. Manche davon bleiben leer, weil gerade kein passender Knopf da ist, wie Adas Fach 0 1 1. Andere können gar nicht belegt sein, weil ihre Antworten nicht zusammenpassen: Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 immer leer. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Aus 1 0 1 und 0 0 0 werden 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
+- **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen kann man 2ⁿ Antwortfolgen aufschreiben, also gibt es 2ⁿ Fächer. Manche davon können leer bleiben, weil gerade kein passender Knopf da ist, wie Adas Fach 0 1 1. Andere können gar nicht belegt sein, wenn ihre Antworten nicht zusammenpassen: Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 immer leer. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Aus 1 0 1 und 0 0 0 werden 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
 - **Jeder Knopf kommt an die Reihe.** Kennt man die Antworten nicht, muss man jeden Knopf berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann können zwei Hände oder ein Sieb zwar Zeit sparen, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man eine Prüfung nur, wenn ihre Antwort schon aus dem folgt, was man vorher wusste oder bei früheren Prüfungen erfahren hat. Wer zum Beispiel sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen.
 - **Trennen und Neues erfahren sind zweierlei.** „Bist du ein Knopf?“ trennt nichts, und wir erfahren auch nichts Neues, denn die Antwort kannten wir vorher. Sagen dagegen alle Knöpfe auf „Bist du rot?“ Ja, wird ebenfalls nichts getrennt. Aber wer das vorher nicht wusste, hat etwas über die Dose gelernt.
 - **Bit: Ziffer und Maß.** Eine Binärziffer, kurz Bit, kann 0 oder 1 sein. Bit ist außerdem eine Maßeinheit für Information. Genau ein Bit liefert zum Beispiel die Antwort auf eine Ja-Nein-Frage, bei der vorher beide Antworten gleich wahrscheinlich waren. Sind sie es nicht, liefert die Antwort im Durchschnitt weniger. Bekannt wurde das Wort 1948 durch Claude Shannons Informationstheorie, und Shannon schrieb es selbst John W. Tukey zu.
