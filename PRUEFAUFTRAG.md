@@ -2,30 +2,30 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der immer gleich bleibt und hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `5c2c6f5`, bereitgestellt am 26.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `f99847e`, bereitgestellt am 27.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln, mit Parkliste und Entscheidungsbuch:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/stationen/02-und-oder-nicht/README.md
 
-Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/5c2c6f5de249333566a794ffa6b983ed51f29bdc/IRRTUMSLEITER.md
+Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/IRRTUMSLEITER.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/7c0c958...5c2c6f5
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/5c2c6f5...f99847e
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `5c2c6f5`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `f99847e`.
 
 ## Auftrag für Perplexity
 
-Du bist Faktenprüfer. Prüfe in den Kästen „Für Erwachsene“ jede Behauptung und jede Quelle. Stimmen Zitate, Jahreszahlen, Studiendetails und Zuschreibungen? Belegen die Quellen wirklich, was behauptet wird? Gibt es neuere Forschung, die widerspricht?
+Du bist Faktenprüfer. Prüfe in den Kästen „Für Erwachsene“ jede Behauptung und jede Quelle. Stimmen Zitate, Jahreszahlen, Studiendetails und Zuschreibungen? Belegen die Quellen wirklich, was behauptet wird? Gibt es neuere Forschung, die widerspricht? Forschung, die eine Aussage nur stützt oder ergänzt, nehmen wir laut Entscheidungsbuch nicht auf.
 
 ## Auftrag für ChatGPT
 
@@ -43,8 +43,7 @@ Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegen
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
-| 26.12.2026 | Claude | ChatGPT | Mit den Klammern in Station 2 ist überall festgelegt, wie weit ein „nicht“ reicht. | In Station 1 stand noch „nicht A → nicht B“. Man kann das auch als „nicht (A → nicht B)“ lesen: Gilt weder A noch B, ist die gemeinte Formel wahr und die andere falsch. Jetzt steht dort „(nicht A) → (nicht B)“. Beim Durchsuchen aller Stationen fiel außerdem „Aus A → B folgt nicht B → A“ auf, das sich als „(nicht B) → A“ lesen ließ. Jetzt heißt es „folgt B → A nicht“. | Eine Schreibweise in einer Station eingeführt und die anderen Stationen nicht danach durchsucht. | behoben |
-| 26.12.2026 | Claude | Perplexity | Im Prüfauftrag steht „no equivalence interpretation was observed“ auf S. 381. | Der Absatz läuft über den Seitenwechsel, und der Satz steht auf S. 382. Jetzt nennt der Prüfauftrag S. 381–382. | Eine Seitenangabe aus einer Zusammenfassung übernommen, ohne den Seitenwechsel nachzusehen. | behoben |
+| 27.12.2026 | Claude | ChatGPT | Im Eintrag zur Seitenangabe steht, der Satz stehe auf S. 382. | Er beginnt schon auf S. 381, nur die zitierte Stelle steht auf S. 382. Jetzt steht es so im Eintrag. | Die Beschreibung eines Fehlers nicht so genau geprüft wie den Fehler selbst. | behoben |
 
 ## Hinweise zur Quellenprüfung
 
