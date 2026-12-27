@@ -2,26 +2,26 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der immer gleich bleibt und hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `f99847e`, bereitgestellt am 27.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `48e0d0f`, bereitgestellt am 27.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln, mit Parkliste und Entscheidungsbuch:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/48e0d0f93777e78e209e61206f9e59a0b36392b4/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/48e0d0f93777e78e209e61206f9e59a0b36392b4/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/48e0d0f93777e78e209e61206f9e59a0b36392b4/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/48e0d0f93777e78e209e61206f9e59a0b36392b4/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/48e0d0f93777e78e209e61206f9e59a0b36392b4/stationen/02-und-oder-nicht/README.md
 
-Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/f99847e72ae9a71d0e27fcfef435544ba45eda58/IRRTUMSLEITER.md
+Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/48e0d0f93777e78e209e61206f9e59a0b36392b4/IRRTUMSLEITER.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/5c2c6f5...f99847e
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/f99847e...48e0d0f
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `f99847e`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `48e0d0f`.
 
 ## Auftrag für Perplexity
 
@@ -30,6 +30,10 @@ Du bist Faktenprüfer. Prüfe in den Kästen „Für Erwachsene“ jede Behauptu
 ## Auftrag für ChatGPT
 
 Du bist Mathe-Gegenleser. Prüfe alle drei Stationen auf mathematische und logische Fehler, auch in Geschichten, Rätseln, Schanzentests und Lösungen. Prüfe, ob das Vier-Felder-Blatt und die drei Fragen an ein Feld (leer, verboten, nicht gemeint) überall gleich verwendet werden. Prüfe, ob die Mindestziele („Das reicht für heute“) zu Adas Alter passen.
+
+## Auftrag für Claude
+
+Du bist dritter Gegenleser. Die Stationen hat ein anderer Claude-Chat geschrieben. Lies sie wie fremde Arbeit, streng und ohne Rücksicht. Führ beide Aufträge oben aus, den für Perplexity und den für ChatGPT. Wo du Code ausführen kannst, rechne die Aufgaben und Lösungen nach, statt sie nur zu lesen. Reichen deine Webabrufe nicht für alles, nenne, was offen bleibt.
 
 ## Kernauftrag für alle Gegenleser
 
@@ -43,7 +47,17 @@ Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegen
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
-| 27.12.2026 | Claude | ChatGPT | Im Eintrag zur Seitenangabe steht, der Satz stehe auf S. 382. | Er beginnt schon auf S. 381, nur die zitierte Stelle steht auf S. 382. Jetzt steht es so im Eintrag. | Die Beschreibung eines Fehlers nicht so genau geprüft wie den Fehler selbst. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Bei Evcen und Barner verstanden Kinder „wenn“ ohne sichtbaren zweiten Weg nur selten wörtlich. | Das galt für den ersten Versuch. Im zweiten verstanden sie Sätze, deren Dann-Teil ohnehin gilt, meist wörtlich, und einen zweiten Weg beschreibt die Studie dort nicht. Jetzt steht „Im ersten Versuch“ und „ohne zweiten Weg nur selten“. | Das Ergebnis eines Versuchs als Ergebnis der ganzen Studie geschrieben. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Eine Frage mit „nicht“ lässt sich auf dem Blatt wie jede andere mit Ja oder Nein beantworten. | Auf „Regnet es nicht?“ antwortet man bei Sonne meist mit Nein, und damit landet etwa die Sprengerkarte bei der Regel „Wenn es nicht regnet, ist die Straße trocken“ im falschen Feld. Jetzt fragen wir in Station 1 und im Briefing wie in Station 2 mit „Stimmt das?“. | Die Logik der Frage geprüft, aber nicht, wie man im Deutschen auf sie antwortet. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Mit fünf bis sechs kann ein Kind sagen oder zeigen, warum das blaue Quadrat in seinem Feld liegen darf. | Das blaue Quadrat ist der Fall „weder A noch B“, den in unserer Quelle selbst Drittklässler meist für falsch hielten, und der Kasten nennt das Verständnis dafür einen Keim, kein Lernziel. Jetzt ist die Begründung Zugabe. | Ein Mindestziel verschärft, ohne es mit dem eigenen Kasten abzugleichen. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Bei der Ja-Nein-Karte ändert sich mit jedem Satz auch die Antwort. | Die Antworten lauten Ja, Nein, Ja. Dass die dritte wieder der ersten gleicht, ist gerade die Entdeckung. Jetzt heißt es „jedes NICHT hat die Antwort umgedreht“. | Einen Satz für die Erzählung geschrieben und nicht gegen den Ablauf geprüft. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | An der Implikation wirkt seltsam, dass die Wetterregel über Fälle ohne Regen nichts verbietet. | Seltsam wirkt, dass sie dort als wahr zählt. Die Erwachsenen in unserer Quelle nannten solche Fälle in der uneingeschränkten Fassung meist unentschieden. Jetzt steht es so im Kasten. | Nicht genau benannt, was an der Festlegung überrascht. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Mit klarerem Kontext verschwindet die UND-Lesart oft. | Fast verschwunden ist sie nur bei Skordos und Kollegen. Bei Bleotu und Kollegen wurde sie seltener, blieb aber. Jetzt heißt die Überschrift „wird seltener“. | Die Überschrift nach der deutlicheren der beiden Studien formuliert. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Bruner warnte, dass Lernenden ohne die ersten beiden Formen Bilder fehlen. | Er schrieb, dass sie ihnen fehlen können („may not possess the imagery“). Jetzt steht „womöglich“. | Beim Wiedergeben einer Quelle aus einem Möglich ein Sicher gemacht. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Von UND, ODER und NICHT hat nur eines im Alltag mehrere Bedeutungen. | Auch „und“ ist mehrdeutig: „die großen und die roten Knöpfe“ meint drei Felder. Jetzt steht „vor allem ‚oder‘“. | Nur an das Wort gedacht, um das es in der Station hauptsächlich geht. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Bei Singh und Kollegen beurteilten die Kinder, ob die Handpuppe einen „oder“-Satz richtig verwendet. | Sie beurteilten, ob die Handpuppe mit ihrem Satz zum Bild recht hat. Jetzt steht es so im Kasten. | Eine Frage nach der Wahrheit als Frage nach dem Sprachgebrauch beschrieben. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Die Warnung vor kleinen Knöpfen in Station 0 genügt. | Station 2 verwendet dieselben Knöpfe und kann auch allein aufgeschlagen werden. Jetzt steht die Warnung auch dort. | Sicherheitshinweise nicht mit dem Material in jede Station mitgenommen. | behoben |
+| 27.12.2026 | Claude | einem neuen Claude-Chat | Merksatz, Aufgaben und Wege durchs Repo sind fertig. | Der Merksatz in Station 1 war für Fünf- bis Sechsjährige zu verschachtelt, „zeig es Bit“ in Aufgabe 5 geht zu Hause nicht, der Prüfstand führte auf einen Platzhalter, die Übersicht hatte keine Links, und die langen Aufträge in ZUSAMMENARBEIT.md waren veraltet. Alles ist geändert, ohne die Stationen länger zu machen. | Auf den Inhalt geachtet, weniger auf Lesbarkeit und auf die Wege dazwischen. | behoben |
 
 ## Hinweise zur Quellenprüfung
 
