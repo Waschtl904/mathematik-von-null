@@ -13,8 +13,8 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „o
 - die Knopfdose aus Station 0, darin mindestens ein Knopf von jeder dieser vier Sorten: groß und rot, groß und blau, klein und rot, klein und blau
 - das Vier-Felder-Blatt aus Station 1, leer geräumt: links die großen Knöpfe, rechts die kleinen, oben die roten, unten die blauen
 - zwei durchsichtige Folien, weder rot noch blau: eine gelbe, die genau die beiden linken Felder bedeckt, und eine grüne, die genau die beiden oberen Felder bedeckt
-- ein Kärtchen, auf dessen einer Seite „Ja“ und auf der anderen „Nein“ steht
-- für jede Person am Tisch Karten zum Hinlegen: „Hunger: ja“, „Hunger: nein“, „Socken: ja“ und „Socken: nein“
+- ein Kärtchen, auf dessen einer Seite „Ja“ mit einem Haken ✓ und auf der anderen „Nein“ mit einem Kreuz ✗ steht
+- für jede Person am Tisch Karten zum Hinlegen: „Hunger: ja“, „Hunger: nein“, „Socken: ja“ und „Socken: nein“. Malt auf jede Karte ein Bild, einen Teller oder eine Socke, und einen Haken ✓ für ja oder ein Kreuz ✗ für nein, damit auch Kinder sie verstehen, die noch nicht lesen können.
 - Papier und Stifte
 - **Für Große, nur zusammen mit einem Erwachsenen:** eine 4,5-Volt-Flachbatterie, ein Lämpchen für 4,5 Volt mit Fassung, fünf Kabel mit Krokodilklemmen und zwei Schalter. Die Sicherheitshinweise dazu stehen beim Schanzentest.
 
@@ -84,9 +84,9 @@ Am Abend legt jeder am Tisch zwei Karten vor sich hin. Eine sagt, ob man Hunger 
 | Papa | nein | ja |
 | Oma | nein | nein |
 
-Bit ruft: „Steht auf, wer laut seinen Karten Hunger hat UND Socken anhat!“ Nur Mama steht auf.
+Bit ruft: „Es zählen nur eure Karten! Steht auf, wer Hunger hat UND Socken anhat!“ Nur Mama steht auf.
 
-Alle setzen sich wieder, und die Karten bleiben liegen. „Und jetzt: Steht auf, wer laut seinen Karten Hunger hat ODER Socken anhat, so wie ich es meine!“ Mama, Ada und Papa stehen auf. Nur Oma bleibt sitzen.
+Alle setzen sich wieder, und die Karten bleiben liegen. „Und jetzt, wieder nur nach den Karten: Steht auf, wer Hunger hat ODER Socken anhat, so wie ich es meine!“ Mama, Ada und Papa stehen auf. Nur Oma bleibt sitzen.
 
 „Bei ODER stehen immer mehr auf!“, staunt Ada.
 
@@ -106,7 +106,7 @@ Ada zeigt auf einen großen Knopf auf dem Blatt und legt die Ja-Nein-Karte vor s
 
 „Dieser Knopf ist NICHT groß. Stimmt das?“ Ada dreht die Karte um: „Nein.“
 
-„Und jetzt zweimal: Dieser Knopf ist NICHT NICHT groß.“ Ada dreht noch einmal. „Ja! Zweimal NICHT, und ich bin wieder am Anfang.“
+„Und jetzt zweimal: Dieser Knopf ist NICHT NICHT groß. Stimmt das?“ Ada dreht noch einmal. „Ja! Zweimal NICHT, und ich bin wieder am Anfang.“
 
 Der Knopf hat sich die ganze Zeit nicht verändert. Nur der Satz war jedes Mal ein anderer, und jedes NICHT hat die Antwort umgedreht.
 

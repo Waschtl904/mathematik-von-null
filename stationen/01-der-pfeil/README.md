@@ -6,7 +6,7 @@
 
 Wenn … dann. Ein Pfeil verbindet zwei Unterscheidungen, und er zeigt nur in eine Richtung.
 
-**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und dazu die Karte, auf der die Straße ohne Regen nass ist. Auf dem Vier-Felder-Blatt zeigt es mit deiner Hilfe das Feld, das eine Regel verbietet, auch wenn gerade zwei Felder leer sind, und legt ein blaues Quadrat selbst ins richtige Feld. Alles andere ist Zugabe, auch die Frage, warum es dort liegen darf, und die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“.
+**Das reicht für heute:** Dein Kind zeigt am Pfeilplan die zwei Wege zur nassen Straße und dazu die Karte, auf der die Straße ohne Regen nass ist. Auf dem Vier-Felder-Blatt zeigt es mit deiner Hilfe das Feld, das nach einer Regel verboten ist, auch wenn gerade zwei Felder leer sind, und legt ein blaues Quadrat selbst ins richtige Feld. Alles andere ist Zugabe, auch die Frage, warum es dort liegen darf, und die Schlüsse von „trocken“ auf „kein Regen“ und von „eckig“ auf „nicht rot“.
 
 ## Was du brauchst
 
@@ -137,7 +137,7 @@ Bit denkt lange nach. Dann sagt es: „Ihr hört manchmal mehr, als gesagt wird.
 
 Ada schaut auf das Blatt.
 
-„Jede Wenn-dann-Regel verbietet nur ein einziges Feld: erst Ja, dann Nein. Regen, aber trocken. Rot, aber eckig. Auf unserem Blatt ist das immer links unten, so wie wir es eingerichtet haben. Die anderen drei Felder verbietet sie nicht.“
+„Jede Wenn-dann-Regel verbietet nur ein einziges Feld: erst Ja, dann Nein. Regen, aber trocken. Rot, aber eckig. Auf unserem Blatt ist das immer links unten, so wie wir es eingerichtet haben. Sie verbietet die anderen drei Felder nicht.“
 
 „Und wenn ich nur das Ende kenne?“, fragt Bit.
 
@@ -175,7 +175,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Malen un
 
 1. Es gilt: Wenn es ein Apfel ist, dann ist es Obst. Mama denkt sich etwas aus und verrät nur: „Es ist Obst.“ Ist es ein Apfel? Zum Überlegen helfen ein Apfel und eine Banane auf dem Tisch.
 2. Welches Feld ist nach der Apfel-Regel verboten?
-3. Erfinde eine eigene Wenn-dann-Regel, zum Beispiel über das Obst in eurer Obstschale. Mal einen Pfeil dafür und zeig, welches Feld sie verbietet. Stimmt deine Regel für alles, wovon sie spricht? Wie findest du es heraus?
+3. Erfinde eine eigene Wenn-dann-Regel, zum Beispiel über das Obst in eurer Obstschale. Mal einen Pfeil dafür und zeig, welches Feld nach ihr verboten ist. Stimmt deine Regel für alles, wovon sie spricht? Wie findest du es heraus?
 
 **Für Große:**
 

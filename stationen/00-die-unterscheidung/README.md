@@ -6,7 +6,7 @@
 
 Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Schanze.
 
-**Das reicht für heute:** Dein Kind probiert seine eigene Frage an ein paar Knöpfen aus. Dann ordnet es die Knöpfe wie Ada nach „Bist du groß?“ richtig in die zwei Schachteln ein und zeigt, wie „Bist du rot?“ jede Schachtel in zwei Fächer teilt. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Ist die Geduld knapp, nehmt ihr nur diese vier und springt nach dem Einordnen gleich zu „Zwei Fragen, vier Fächer“. Alles andere ist Zugabe.
+**Das reicht für heute:** Dein Kind ordnet Knöpfe wie Ada nach „Bist du groß?“ richtig in die zwei Schachteln ein und zeigt, wie „Bist du rot?“ jede Schachtel in zwei Fächer teilt. Vorher darf es eine eigene Frage an ein paar Knöpfen ausprobieren. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Ist die Geduld knapp, nehmt ihr nur diese vier und springt nach dem Einordnen gleich zu „Zwei Fragen, vier Fächer“. Alles andere ist Zugabe.
 
 ## Was du brauchst
 
@@ -19,9 +19,9 @@ Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unters
 **Vorher vereinbaren:**
 
 - **Die Knöpfe:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts.
-- **Die Fragen:** Gefragt wird nur nach etwas, das sich beim Sortieren nicht ändert. Eine Frage wie „Liegst du in der rechten Schachtel?“ geht also nicht. Fragt immer nur nach einer Sache, ohne Verneinung und ohne „oder“, zum Beispiel „Bist du rot?“. So ist klar, was Ja und Nein heißen. Die erste Frage darf sich dein Kind selbst ausdenken und an ein paar Knöpfen ausprobieren. Danach kommen die Knöpfe zurück in die Dose, und ihr nehmt Adas Fragen, erst „Bist du groß?“, dann „Bist du rot?“, denn Sieb, Fächer und Baum bauen auf ihnen auf.
-- **Schachteln und Fächer:** Die erste Frage entscheidet über die Schachteln: Ja links beim Haken ✓, Nein rechts beim Kreuz ✗. Die zweite entscheidet über die Fächer darin: Ja hinten, Nein vorne. Kommt eine dritte Frage dazu, legt ihr vorher fest, auf welche Seite der neuen Wände Ja kommt.
-- **Die Antworten:** Knöpfe sprechen natürlich nicht: „Der Knopf sagt Ja“ heißt, für diesen Knopf ist die Antwort Ja, und die gibt dein Kind. Bekommen alle Knöpfe dieselbe Antwort, etwa bei „Bist du ein Knopf?“, ist auch das sortiert, aber getrennt hat die Frage nichts. Dann sucht ihr eine, bei der manche Knöpfe Ja bekommen und manche Nein. Nimmt dein Kind später Bits Vorschlag an, alle Knöpfe in eine Schachtel zu schütten, zeig auf einen Knopf, der dann in der falschen Schachtel liegt, und frag, welche Antwort er bekommt.
+- **Die Fragen:** Gefragt wird nur nach etwas, das sich beim Sortieren nicht ändert. Eine Frage wie „Liegst du in der rechten Schachtel?“ geht also nicht. Fragt immer nur nach einer Sache, ohne Verneinung und ohne „oder“, zum Beispiel „Bist du rot?“. So ist klar, was Ja und Nein heißen. Eine eigene Frage darf sich dein Kind ausdenken und an ein paar Knöpfen ausprobieren. Danach kommen die Knöpfe zurück in die Dose, und ihr nehmt Adas Fragen, erst „Bist du groß?“, dann „Bist du rot?“, denn Sieb, Fächer und Baum bauen auf ihnen auf.
+- **Schachteln und Fächer:** Die erste Frage entscheidet über die Schachteln: Ja links beim Haken ✓, Nein rechts beim Kreuz ✗. Die zweite entscheidet über die Fächer darin: Ja hinten, Nein vorne.
+- **Die Antworten:** Knöpfe sprechen natürlich nicht: „Der Knopf sagt Ja“ heißt, für diesen Knopf ist die Antwort Ja, und die gibt dein Kind. Bekommen alle Knöpfe dieselbe Antwort, etwa bei „Bist du ein Knopf?“, ist auch das sortiert, aber getrennt hat die Frage hier nichts. Nimmt dein Kind später Bits Vorschlag an, alle Knöpfe in eine Schachtel zu schütten, zeig auf einen Knopf, der dann in der falschen Schachtel liegt, und frag, welche Antwort er bekommt.
 
 **Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei. Auch für Größere gilt: Knöpfe kommen nie in den Mund.
 
@@ -170,7 +170,7 @@ Ada erklärt Bit, warum es mit jeder Frage doppelt so viele Fächer werden. Bit 
 
 „Dann war mein Trick gar nicht so falsch“, sagt Bit. „Ich hatte nur die falsche Frage dazu.“
 
-> **Für dich:** Erklär jemandem, warum es mit jeder Frage doppelt so viele Fächer werden: einem Kuscheltier, einem Geschwisterchen oder einem Erwachsenen.
+> **Für dich:** Erklär jemandem, warum es mit jeder Frage doppelt so viele Fächer werden: einem Kuscheltier oder einem Erwachsenen.
 
 ## 7 · Schanzentest
 

@@ -42,38 +42,38 @@ Die große Runde lohnt sich für fertige Stationen, nicht für jeden Satz. Sonst
 
 ## Aufträge zum Kopieren
 
-**Am einfachsten:** Den Auftrag jeder Prüfrunde legt Claude in [PRUEFAUFTRAG.md](https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md) ab. Dann genügen diese kurzen Aufträge, die immer gleich bleiben, je in einem neuen Chat.
+**Am einfachsten:** Den Auftrag jeder Prüfrunde legt Claude in [PRUEFAUFTRAG.md](https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md) ab. Die drei kurzen Aufträge dazu bekommst du von Claude jede Runde fertig, je für einen neuen Chat: mit der Fassung und mit Links, die fest auf diese Runde zeigen. Denn auf Links zu main antworten Abrufdienste manchmal mit einer alten gespeicherten Kopie. So sehen die Aufträge aus, [Fassung] und [Commit] setzt Claude ein:
 
 **Für Perplexity, kurz:**
 
 ```
-Du bist Faktenprüfer im deutschsprachigen Lernprojekt „Mathematik von Null“. Dein Auftrag steht in dieser Datei, unter „Auftrag für Perplexity“ und in den Abschnitten für alle Gegenleser:
-https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md
-(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/PRUEFAUFTRAG.md)
-Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten.
+Du bist Faktenprüfer im deutschsprachigen Lernprojekt „Mathematik von Null“. Es geht um die Fassung [Fassung]. Dein Auftrag steht in dieser Datei, unter „Auftrag für Perplexity“ und in den Abschnitten für alle Gegenleser:
+https://github.com/Waschtl904/mathematik-von-null/blob/[Commit]/PRUEFAUFTRAG.md
+(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/[Commit]/PRUEFAUFTRAG.md)
+Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten. Nennt die Datei eine andere Fassung, sag das ebenfalls.
 ```
 
 **Für ChatGPT, kurz:**
 
 ```
-Du bist Mathe-Gegenleser im deutschsprachigen Lernprojekt „Mathematik von Null“. Dein Auftrag steht in dieser Datei, unter „Auftrag für ChatGPT“ und in den Abschnitten für alle Gegenleser:
-https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md
-(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/PRUEFAUFTRAG.md)
-Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten.
+Du bist Mathe-Gegenleser im deutschsprachigen Lernprojekt „Mathematik von Null“. Es geht um die Fassung [Fassung]. Dein Auftrag steht in dieser Datei, unter „Auftrag für ChatGPT“ und in den Abschnitten für alle Gegenleser:
+https://github.com/Waschtl904/mathematik-von-null/blob/[Commit]/PRUEFAUFTRAG.md
+(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/[Commit]/PRUEFAUFTRAG.md)
+Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten. Nennt die Datei eine andere Fassung, sag das ebenfalls.
 ```
 
-**Für Claude als dritten Gegenleser, kurz** (bei der Abschlussprüfung):
+**Für Claude als dritten Gegenleser, kurz:**
 
 ```
-Du bist dritter Gegenleser im deutschsprachigen Lernprojekt „Mathematik von Null“. Dein Auftrag steht in dieser Datei, unter „Auftrag für Claude“ und in den Abschnitten für alle Gegenleser:
-https://github.com/Waschtl904/mathematik-von-null/blob/main/PRUEFAUFTRAG.md
-(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/main/PRUEFAUFTRAG.md)
-Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten.
+Du bist dritter Gegenleser im deutschsprachigen Lernprojekt „Mathematik von Null“. Es geht um die Fassung [Fassung]. Dein Auftrag steht in dieser Datei, unter „Auftrag für Claude“ und in den Abschnitten für alle Gegenleser:
+https://github.com/Waschtl904/mathematik-von-null/blob/[Commit]/PRUEFAUFTRAG.md
+(Rohfassung: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/[Commit]/PRUEFAUFTRAG.md)
+Lies die Datei ganz und führ den Auftrag vollständig aus. Kannst du sie nicht öffnen, sag das, statt zu raten. Nennt die Datei eine andere Fassung, sag das ebenfalls.
 ```
 
 ## Parkliste
 
-Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen. Ein Vorschlag kommt hierher, wenn er weder verhindert, dass ein Kind etwas Falsches lernt, noch eine Aufgabe erst sicher macht, und wenn er den Text länger machen würde. Was hier steht, zählt nicht als offener Fund. Beim Praxistest sehen wir die Liste noch einmal an, und erst recht, wenn einmal ein Kind mitprobiert.
+Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen, weil sie weder verhindern, dass ein Kind etwas Falsches lernt, noch eine Aufgabe erst sicher machen. Bis das Fundament steht, kommt jeder solche Vorschlag hierher, auch wenn er den Text nicht länger machen würde (Endspurt, siehe Entscheidungsbuch). Was hier steht, zählt nicht als offener Fund. Beim Praxistest sehen wir die Liste noch einmal an, und erst recht, wenn einmal ein Kind mitprobiert.
 
 | Datum | Vorschlag von | Vorschlag | Warum geparkt |
 |---|---|---|---|
@@ -105,6 +105,9 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen. Ein
 | 28.12.2026 | einem neuen Claude-Chat | Station 0, Vereinbarung: statt „Bist du ein Knopf?“ das Beispiel „Kann man dich essen?“ aus dem Praxistest nehmen, damit Bits Pointe nicht vorweggenommen wird. | Die Vereinbarung lesen Erwachsene, das Kind hört Bits Pointe trotzdem zum ersten Mal. Und „Kann man dich essen?“ passt schlecht neben die Warnung, dass Knöpfe nie in den Mund kommen. |
 | 28.12.2026 | einem neuen Claude-Chat | Station 0, Kleist: den Zeilenumbruch im Zweizeiler sichtbar machen, denn ohne Umbruchzeichen laufen beide Verse in einer Zeile. | Der Wortlaut stimmt, es geht nur um die Darstellung. |
 | 28.12.2026 | ChatGPT | Irrtumsleiter: in überholten Einträgen „Jetzt gilt“ durch „Zunächst galt“ ersetzen oder auf die spätere Korrektur verweisen. | Die Einleitung der Irrtumsleiter sagt schon, dass „Was wirklich war“ den Stand von damals beschreibt und der heutige Text weiter sein kann. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 0, Vereinbarung: „außer es war schon Adas Frage“, damit ein Kind, das selbst „Bist du groß?“ fragt, nicht noch einmal dasselbe sortiert. | Dann sortiert das Kind eben ein zweites Mal nach derselben Frage. Das schadet nicht und braucht keinen eigenen Satz. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 2, Kasten zu Singh und Kollegen: die Altersspanne 3;9 bis 6;4 zum Satz über die 31 Kinder der Hauptanalyse verschieben. | Laut Manuskript gilt die Spanne schon für die Stichprobe von 56 Kindern, im Mittel 4;11, und ebenso für die 31. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 1, Kartenrätsel: die Metaanalyse von Ragni, Kola und Johnson-Laird (2018) einbeziehen, die eher auf ein Fünftel kommen könnte. | Geprüft: Im Text heißt es, bei abstrakten Regeln wähle kaum jemand das Gegenbeispiel. Die 19 Prozent in Tabelle 4 beziehen sich offenbar nur auf die vier typischen Kartenwahlen. Die Angabe nach Sperber und Kollegen bleibt, laut Entscheidungsbuch nehmen wir keine bloß ergänzende Studie auf. |
 
 ## Irrtumsleiter fürs Team
 
