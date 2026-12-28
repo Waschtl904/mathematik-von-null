@@ -20,7 +20,7 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „o
 
 **Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei. Auch für Größere gilt: Knöpfe kommen nie in den Mund.
 
-**Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, vor jedem Aufruf sitzt jeder wieder an seinem Platz vor seinen Karten, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
+**Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, vor jedem Aufruf sitzt jeder wieder an seinem Platz vor seinen Karten, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Wer bei den Folien nicht dabei war, erfährt vor dem Aufsteh-Spiel, was Bit mit ODER meint: Bei ODER steht auch auf, wer zwei Haken vor sich hat. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
 
 ## 1 · Rückblick
 
@@ -211,7 +211,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-V
 6. Jetzt prüfen wir die Regel „Jeder große Knopf aus deiner Dose ist rot“. Räum das Blatt leer und leg in jedes Feld genau einen passenden Knopf. Stell dann dem Feld „groß und blau“ drei Fragen. Liegt gerade ein Knopf darin? Verbietet die Regel dieses Feld? Und meint der Satz „groß ODER rot“ dieses Feld? Was verraten dir die ersten beiden Antworten zusammen? Leg dann den großen blauen Knopf neben das Blatt, er bleibt einer der Knöpfe aus deiner Dose, und stell die drei Fragen noch einmal.
 7. Mit einem Erwachsenen: Ein geschlossener Schalter lässt Strom durch, das ist 1, ein offener nicht, das ist 0. Baut nacheinander zwei Stromkreise. Im ersten soll das Lämpchen genau dann leuchten, wenn beide Schalter geschlossen sind. Im zweiten soll es genau dann leuchten, wenn mindestens einer geschlossen ist. Probiert jedes Mal alle vier Schalterstellungen aus.
 
-**Sicherheitshinweise für Aufgabe 7:** Nur mit der Flachbatterie, nie an der Steckdose. Jeder Weg, auf dem Strom fließen kann, muss durch das Lämpchen führen. Die beiden Pole der Batterie dürfen nie direkt miteinander verbunden werden, sonst werden Kabel und Batterie heiß. Vor jedem Umbau wird die Batterie abgeklemmt, und ein Erwachsener prüft den Aufbau, bevor sie wieder angeschlossen wird.
+**Sicherheitshinweise für Aufgabe 7:** Nur mit der Flachbatterie, nie an der Steckdose. Jeder Weg, auf dem Strom fließen kann, muss durch das Lämpchen führen. Die beiden Pole der Batterie dürfen nie direkt miteinander verbunden werden, sonst werden Kabel und Batterie heiß. Vor jedem Umbau wird die Batterie abgeklemmt, und ein Erwachsener prüft den Aufbau, bevor sie angeschlossen wird.
 
 Wenn eine Antwort anders ist als unsere Lösung, kann sie trotzdem richtig sein. Frag nach, wie das Kind darauf gekommen ist.
 

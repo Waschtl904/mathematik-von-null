@@ -105,7 +105,7 @@ Mama denkt sich eine andere aus. „Diese ist eckig.“
 
 ### Sehen
 
-Ada malt ihren Pfeilplan auf Papier:
+Ada malt ihren Pfeilplan auf Papier, mit Wolke, Pfütze und Sprenger. In Worten sieht er so aus:
 
 ```
 Regen ──→ nass ←── Sprenger
@@ -175,7 +175,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Malen un
 
 1. Es gilt: Wenn es ein Apfel ist, dann ist es Obst. Mama denkt sich etwas aus und verrät nur: „Es ist Obst.“ Ist es ein Apfel? Zum Überlegen helfen ein Apfel und eine Banane auf dem Tisch.
 2. Die Apfel-Regel verbietet ein Feld. Welches?
-3. Erfinde eine eigene Wenn-dann-Regel, zum Beispiel über das Obst in eurer Obstschale. Mal einen Pfeil dafür. Deine Regel verbietet ein Feld. Zeig es. Stimmt deine Regel für alles, wovon sie spricht? Wie findest du es heraus?
+3. Erfinde eine eigene Wenn-dann-Regel darüber, wie etwas ist, zum Beispiel über das Obst in eurer Obstschale. Mal einen Pfeil dafür. Deine Regel verbietet ein Feld. Zeig es. Stimmt deine Regel für alles, wovon sie spricht? Wie findest du es heraus?
 
 **Für Große:**
 
@@ -217,7 +217,7 @@ Station 1 ist die Wurzel des zweiten Fadens. Station 2 (UND, ODER, NICHT) verbin
 
 - **Wie Menschen „wenn“ bewerten, hängt von Alter und Situation ab.** In einer Studie von Gauffroy und Barrouillet überwog bei Kindern der 3. Klasse, im Mittel gut acht Jahre alt, die Lesart, als hieße „wenn A, dann B“ dasselbe wie „A und B“. Viele Schülerinnen und Schüler der 6. und 9. Klasse hielten auch „nicht A, aber B“ für falsch, ließen „weder A noch B“ aber offen. Das ist nicht dasselbe wie „genau dann, wenn“, das in der Studie niemand zeigte. Erwachsene bewerteten in der uneingeschränkten Fassung beide Fälle ohne A überwiegend als unentschieden. Mit einem eingeschränkten Kontext änderten sich die Antworten deutlich: Dann bewerteten die Erwachsenen „nicht A, aber B“ in 62 Prozent der Antworten als falsch. Die Studie erfasst, wie Menschen einzelne Fälle beurteilen. Ein allgemeines Urteil darüber, wie gut sie logisch schließen, folgt daraus nicht. Die klassische Wahrheitsfunktion in dieser Station ist eine bewusste Festlegung.
 - **Sichtbare Alternativen helfen schon Vorschulkindern.** Im ersten Versuch von Evcen und Barner (2025) verstanden Vier- und Fünfjährige Wenn-dann-Sätze meist wörtlich, wenn sichtbar war, dass das Ergebnis auch auf einem zweiten Weg zustande kommen konnte, und ohne sichtbaren zweiten Weg nur selten. Die beiden vermuten, dass es Kindern eher schwerfällt, von selbst an Alternativen zu denken, als logisch zu schließen. Abschließend geklärt ist das nicht. Unsere eigene Übertragung davon ist der Rasensprenger, der als zweiter Pfeil sichtbar auf dem Boden steht.
-- **Der Rückschluss ist schwer, und der Inhalt zählt.** In einer Studie von Rojas-Barahona und Kollegen (2008) mit 180 Drei- bis Fünfjährigen kam der Schluss von „nicht B“ auf „nicht A“ bei Bildaufgaben selten vor. Bei Chao und Cheng (2000), deren Kinder im Mittel gut viereinhalb Jahre alt waren, zogen ihn 15 von 16 auch auf Nachfrage, wenn es um eine begründete Vorschrift ging. Bei einer willkürlichen Festlegung wählten ihn zuerst 11 von 16, doch nach der Nachfrage blieben nur 5 dabei, etwa so viele, wie man durch bloßes Raten erwarten würde. Die Gruppen waren mit je 16 Kindern allerdings klein. Deshalb ist der Rückschluss bei uns Zugabe, und Kind und Erwachsener erarbeiten ihn gemeinsam.
+- **Der Rückschluss ist schwer, und der Inhalt zählt.** In einer Studie von Rojas-Barahona und Kollegen (2008) mit 180 Drei- bis Fünfjährigen kam der Schluss von „nicht B“ auf „nicht A“ bei Bildaufgaben selten vor. In der Studie von Chao und Cheng (2000) mit 32 Kindern, im Mittel gut viereinhalb Jahre alt, zogen ihn 15 von 16 auch auf Nachfrage, wenn es um eine begründete Vorschrift ging. Bei einer willkürlichen Festlegung wählten ihn zuerst 11 von 16, doch nach der Nachfrage blieben nur 5 dabei, etwa so viele, wie man durch bloßes Raten erwarten würde. Die Gruppen waren mit je 16 Kindern allerdings klein. Deshalb ist der Rückschluss bei uns Zugabe, und Kind und Erwachsener erarbeiten ihn gemeinsam.
 - **Ein Keim, kein Lernziel.** Das angeleitete Sortieren halten wir für Fünf- bis Sechsjährige für machbar. Eine Altersgrenze legen wir nicht fest. Das volle Verständnis wächst in den Stationen 7 und 11 nach. Das ist unsere didaktische Einschätzung.
 - **„Wenn“ und „sonst nicht“.** Geis und Zwicky beschrieben 1971, dass ein Satz wie „Wenn du den Rasen mähst, bekommst du fünf Dollar“ zu der Folgerung einlädt: „Wenn nicht, dann nicht.“ Kai von Fintel bestreitet, dass diese Ergänzung zuverlässig entsteht, und schlägt für viele Beispiele eine schwächere vor, etwa dass es das Geld nicht bedingungslos gibt. Was Mama meint, gilt also nur für diese Szene.
 - **Das Kartenrätsel.** In abstrakten Fassungen von Wasons Aufgabe wählt nur etwa ein Zehntel der Befragten genau die zwei nötigen Karten. Bei der Vorschrift „Wer Bier trinkt, muss über 19 sein“, die auf Griggs und Cox (1982) zurückgeht, wählt dagegen eine Mehrheit richtig. So fassen es Sperber, Cara und Girotto (1995) zusammen. Der Unterschied liegt nicht nur am vertrauten Inhalt: Bei der Bier-Vorschrift sucht man Verstöße gegen eine Vorschrift, bei unserer Wetterregel prüft man, ob eine Beschreibung stimmt. Ob unsere Alltagsbilder das Rätsel überhaupt erleichtern, ist offen, darum steht es unter „Für Große“.

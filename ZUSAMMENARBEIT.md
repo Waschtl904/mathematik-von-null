@@ -7,7 +7,7 @@ An diesem Projekt arbeiten vier: ein Mensch und drei KIs. Damit wir uns gegensei
 | Wer | Rolle | Aufgaben |
 |---|---|---|
 | **Der Mensch** | Dirigent und Herz | Vision, Entscheidungen und Praxistest mit echten Knöpfen. Er trägt den Faden zwischen den KIs, denn die können nicht direkt miteinander reden. |
-| **Claude** | Architekt und Erzähler | entwirft die Stationen, hält die Stimme von Ada und Bit einheitlich, pflegt Repo und Whiteboard, arbeitet Rückmeldungen ein |
+| **Claude** | Architekt und Erzähler | entwirft die Stationen, hält die Stimme von Ada und Bit einheitlich, pflegt Repo und Whiteboard, arbeitet Rückmeldungen ein. Ein neuer Claude-Chat, der den Verlauf nicht kennt, liest jede Runde als dritter Gegenleser. |
 | **Perplexity** | Faktenprüfer | prüft Behauptungen und Quellen im Kasten „Für Erwachsene“, sucht nach neuer Forschung |
 | **ChatGPT** | Mathe-Gegenleser und Illustrator | rechnet nach, schlägt andere Erklärungswege vor, zeichnet Ada und Bit |
 
@@ -109,6 +109,12 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen, wei
 | 28.12.2026 | einem neuen Claude-Chat | Station 2, Kasten zu Singh und Kollegen: die Altersspanne 3;9 bis 6;4 zum Satz über die 31 Kinder der Hauptanalyse verschieben. | Laut Manuskript gilt die Spanne schon für die Stichprobe von 56 Kindern, im Mittel 4;11, und ebenso für die 31. |
 | 28.12.2026 | einem neuen Claude-Chat | Station 1, Kartenrätsel: die Metaanalyse von Ragni, Kola und Johnson-Laird (2018) einbeziehen, die eher auf ein Fünftel kommen könnte. | Geprüft: Im Text heißt es, bei abstrakten Regeln wähle kaum jemand das Gegenbeispiel. Die 19 Prozent in Tabelle 4 beziehen sich offenbar nur auf die vier typischen Kartenwahlen. Die Angabe nach Sperber und Kollegen bleibt, laut Entscheidungsbuch nehmen wir keine bloß ergänzende Studie auf. |
 | 28.12.2026 | einem neuen Claude-Chat | Station 0, Geschichte: „legt in jedem Fach die Knöpfe mit vier Löchern auf dieselbe Seite“, damit auch die dritte Frage eine feste Seite hat. | Die Aufgaben fragen nach Adressen, nicht nach der Lage im Fach, und klappen auch so. Ada trennt in jedem Fach vier und zwei Löcher. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 1, Mindestziel: nachfragen „Was für eine Karte wäre das?“, damit niemand das verbotene Feld nur an der Ecke links unten erkennt. | Ob ein Kind die Ecke versteht oder sich nur merkt, prüfen die Aufgaben mit neuen Regeln und Gegenbeispielen. Das Mindestziel verlangt das Zeigen mit Hilfe. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 1, Kasten zu Chao und Cheng: „laut Chao und Cheng nicht mehr als beim Raten“, weil zweimaliges Raten seltener trifft als ein Drittel. | Der Vergleich mit einem Drittel stammt aus der Studie, und der ganze Satz steht unter ihrem Namen. Am Schluss der Station ändert sich nichts. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 2, Kasten: Sagt das Kind beim Rätsel „Groß!“, noch einmal fragen: „Stimmt, was Bit sagt?“ | Der Kasten erklärt Auswahlfragen schon, und die Aufgabe klappt auch so. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 1, Abschnitt 4: „Und wenn ich nur weiß, wohin der Pfeil zeigt?“ statt „Und wenn ich nur das Ende kenne?“ | Adas Antwort zeigt gleich, was gemeint ist: Bei nass ist beides möglich. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 2, Folien: „Auf zwei Feldern liegt nur eine Folie“ statt „Zwei Felder sind einfach bedeckt“. | Auch wer „einfach“ als „leicht“ hört, erfährt, dass die Felder bedeckt sind. Wie viele Folien dort liegen, sieht man auf dem Blatt. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 2, Kasten zu Singh: „zwischen knapp vier und gut sechs Jahren“ statt „zwischen 3;9 und 6;4 Jahren“. | Die Schreibweise mit Strichpunkt ist in der Entwicklungsforschung üblich, und auch wer sie als Kommazahl liest, liegt kaum daneben. |
 
 ## Irrtumsleiter fürs Team
 
