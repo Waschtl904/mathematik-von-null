@@ -25,7 +25,7 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „o
 ## 1 · Rückblick
 
 - Beim Formkarten-Spiel in Station 1 waren zuerst zwei Felder leer. Welches davon war verboten, und in welches durften die blauen Quadrate?
-- Welches Feld verbietet die Regel „Wenn es regnet, ist die Straße nass“?
+- Welches Feld ist nach der Regel „Wenn es regnet, ist die Straße nass“ verboten?
 
 Heute kommt eine dritte Frage dazu: Welche Felder meint ein Satz?
 
@@ -53,7 +53,7 @@ Ada legt in jedes Feld einen passenden Knopf. Dann legt sie die gelbe Folie übe
 
 Ein Feld ist jetzt doppelt bedeckt: groß und rot. Zwei Felder sind einfach bedeckt: groß und blau, klein und rot. Und ein Feld bleibt unbedeckt: klein und blau.
 
-„Groß UND rot“, sagt Bit. „Wo liegen beide Folien?“
+„Groß UND rot“, sagt Bit. „Wo liegen beide Folien übereinander?“
 
 Ada zeigt auf das doppelt bedeckte Feld.
 
@@ -163,7 +163,7 @@ Bit ist eine Weile still. Dann sagt es: „Weißt du was? Ich bin ein Programm. 
 
 Ada schaut auf die Folien.
 
-„UND ist da, wo beide Folien liegen. ODER, wie Bit es meint, ist da, wo eine Folie liegt oder beide. Entweder-oder ist da, wo genau eine liegt. Und bei NICHT groß schaue ich nur auf die gelbe: überall, wo die gelbe fehlt.“
+„UND ist da, wo beide Folien übereinanderliegen. ODER, wie Bit es meint, ist da, wo eine Folie liegt oder beide. Entweder-oder ist da, wo genau eine liegt. Und bei NICHT groß schaue ich nur auf die gelbe: überall, wo die gelbe fehlt.“
 
 „Aber das Wort ‚oder‘ benutzen die Leute verschieden“, sagt Bit. „Was machen wir da?“
 
@@ -188,7 +188,7 @@ Ada erklärt Bit, warum „groß ODER rot“ mehr Felder meint als „groß UND 
 
 „Gibt es ein Feld, das bei UND dabei ist, aber bei ODER nicht?“
 
-Ada überlegt. „Nein. Wo beide Folien liegen, ist das Feld ja auch bedeckt.“
+Ada überlegt. „Nein. Wo beide Folien übereinanderliegen, ist das Feld ja auch bedeckt.“
 
 „Dann können beim Aufsteh-Spiel bei ODER nie weniger aufstehen als bei UND.“
 
@@ -202,7 +202,7 @@ Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Folien-V
 
 1. Verschieb die Folien: Die gelbe soll jetzt „klein“ zeigen, die grüne „blau“. Welches Feld meint „klein UND blau“? Welche Felder meint „klein ODER blau“? Und welche meint „NICHT klein“? Leg die Folien danach wieder zurück.
 2. Beim Aufsteh-Spiel bleiben die Karten liegen. Kann dann bei UND jemals jemand aufstehen, der bei ODER sitzen bleibt? Wie kommst du darauf?
-3. Zeig auf einen kleinen Knopf und nimm die Ja-Nein-Karte. Welche Seite legst du bei „Dieser Knopf ist groß“ nach oben? Und welche bei „Dieser Knopf ist NICHT groß“?
+3. Zeig auf einen kleinen Knopf und nimm die Ja-Nein-Karte. Welche Seite legst du bei „Dieser Knopf ist groß. Stimmt das?“ nach oben? Und welche bei „Dieser Knopf ist NICHT groß. Stimmt das?“ nach oben?
 
 **Für Große:**
 
@@ -262,7 +262,7 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 - Rückblick: Die Regel verbot das Feld „rot, aber eckig“. Das andere, „blau und eckig“, war nur gerade leer, dorthin durften die blauen Quadrate. Die Wetterregel verbietet „Regen, aber trocken“.
 - Schanzentest 1: „Klein UND blau“ meint ein Feld, nämlich „klein und blau“. „Klein ODER blau“ meint drei Felder, alle außer „groß und rot“. „NICHT klein“ meint die beiden linken Felder.
 - Schanzentest 2: Nein. Wer bei UND aufsteht, hat zwei Ja-Karten vor sich, also auch mindestens eine. Er steht bei ODER ebenfalls auf.
-- Schanzentest 3: Bei „Dieser Knopf ist groß“ kommt „Nein“ nach oben, bei „Dieser Knopf ist NICHT groß“ „Ja“.
+- Schanzentest 3: Bei „Dieser Knopf ist groß. Stimmt das?“ kommt „Nein“ nach oben, bei „Dieser Knopf ist NICHT groß. Stimmt das?“ „Ja“.
 - Für Große 4: „klein und blau“, denn da stimmt nur klein, und „groß und rot“, denn da stimmt nur rot. Bei „klein und rot“ stimmt beides, bei „groß und blau“ keines.
 - Für Große 5: Im ersten Paar sind beide Male dieselben drei Felder ausgemalt, alle außer „groß und rot“. Im zweiten Paar ist beide Male nur „klein und blau“ ausgemalt. Das sind die beiden Regeln von De Morgan.
 - Für Große 6: Ja, denn du hast in jedes Feld genau einen passenden Knopf gelegt. Ja, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für die Knöpfe aus deiner Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel. Liegt der Knopf neben dem Blatt, heißt es: Nein, Ja, Ja. Der Satz meint das Feld weiter, auch wenn es leer ist, und für die Knöpfe aus deiner Dose stimmt die Regel weiterhin nicht, denn der große blaue Knopf gehört ja noch dazu.

@@ -101,6 +101,10 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen. Ein
 | 28.12.2026 | dem Menschen im Praxistest | Station 0, Greifen: Hilfsfragen zum Fühlen, etwa schwer oder leicht, glatt oder rau. | Bits Frage klappt auch mit einer knappen Antwort wie „größer als ein kleiner“. Hilfsfragen wären eine Zugabe. |
 | 28.12.2026 | dem Menschen im Praxistest | Station 0: Antwortet das Kind mit einer Zahl, etwa „zwei und zwei“, nachfragen, welche Knöpfe es meint. | Das ergibt sich im Gespräch, und ein eigener Hinweis würde den Text länger machen. |
 | 28.12.2026 | dem Menschen im Praxistest | Station 0, Geschichte: der Irrtum „zwei Hände und zwei Augen, also vier Knöpfe auf einmal“ und die Einsicht „Augen können sehen, aber nicht sortieren“. | Ein schöner Irrtum für die Geschichte oder den Comic. Im Endspurt bauen wir die Geschichte nicht um. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 0, Vereinbarung: nur nach etwas fragen, „das man sehen oder fühlen kann“, weil bei „Bist du schön?“ niemand prüfen kann, ob richtig sortiert ist. | Die eigene Frage probiert das Kind nur an ein paar Knöpfen aus, und die Antwort gibt es selbst. Danach geht es mit Adas Fragen weiter, die man sehen oder fühlen kann. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 0, Vereinbarung: statt „Bist du ein Knopf?“ das Beispiel „Kann man dich essen?“ aus dem Praxistest nehmen, damit Bits Pointe nicht vorweggenommen wird. | Die Vereinbarung lesen Erwachsene, das Kind hört Bits Pointe trotzdem zum ersten Mal. Und „Kann man dich essen?“ passt schlecht neben die Warnung, dass Knöpfe nie in den Mund kommen. |
+| 28.12.2026 | einem neuen Claude-Chat | Station 0, Kleist: den Zeilenumbruch im Zweizeiler sichtbar machen, denn ohne Umbruchzeichen laufen beide Verse in einer Zeile. | Der Wortlaut stimmt, es geht nur um die Darstellung. |
+| 28.12.2026 | ChatGPT | Irrtumsleiter: in überholten Einträgen „Jetzt gilt“ durch „Zunächst galt“ ersetzen oder auf die spätere Korrektur verweisen. | Die Einleitung der Irrtumsleiter sagt schon, dass „Was wirklich war“ den Stand von damals beschreibt und der heutige Text weiter sein kann. |
 
 ## Irrtumsleiter fürs Team
 

@@ -69,11 +69,11 @@ Ada legt die Bildkarten hin. Regen und nasse Straße: links oben. Kein Regen und
 
 „Und links unten?“, fragt Bit. „Regen, aber trocken?“
 
-Ada überlegt. „Da darf nichts hin. Das verbietet die Regel.“
+Ada überlegt. „Da darf nichts hin. Die Regel verbietet das.“
 
 „Also leer, so wie das Fach bei deinen Knöpfen?“
 
-„Leer ist es auch“, sagt Ada. „Aber bei den Knöpfen war nur gerade nichts da. Dieses Feld verbietet die Regel. Solange sie gilt, bleibt es leer.“
+„Leer ist es auch“, sagt Ada. „Aber bei den Knöpfen war nur gerade nichts da. Die Regel verbietet dieses Feld. Solange sie gilt, bleibt es leer.“
 
 „Und die Karte mit dem Sprenger? Ist die gegen die Regel?“
 
@@ -174,7 +174,7 @@ Ada erklärt Bit, warum eine nasse Straße noch nicht heißt, dass es regnet. Bi
 Diese Aufgaben löst man durch Herleiten, nicht durch Erinnern. Zeigen, Malen und Sortieren sind dabei erlaubt.
 
 1. Es gilt: Wenn es ein Apfel ist, dann ist es Obst. Mama denkt sich etwas aus und verrät nur: „Es ist Obst.“ Ist es ein Apfel? Zum Überlegen helfen ein Apfel und eine Banane auf dem Tisch.
-2. Welches Feld verbietet die Apfel-Regel?
+2. Welches Feld ist nach der Apfel-Regel verboten?
 3. Erfinde eine eigene Wenn-dann-Regel, zum Beispiel über das Obst in eurer Obstschale. Mal einen Pfeil dafür und zeig, welches Feld sie verbietet. Stimmt deine Regel für alles, wovon sie spricht? Wie findest du es heraus?
 
 **Für Große:**
