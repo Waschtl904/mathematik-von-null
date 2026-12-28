@@ -6,19 +6,19 @@
 
 Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Schanze.
 
-**Das reicht für heute:** Dein Kind ordnet Knöpfe nach der Frage „Bist du groß?“ richtig in die zwei Schachteln ein und zeigt dann, wie die Frage „Bist du rot?“ jede Schachtel in zwei Fächer teilt. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Alles andere ist Zugabe.
+**Das reicht für heute:** Dein Kind ordnet Knöpfe nach einer Frage, etwa „Bist du groß?“, richtig in die zwei Schachteln ein und zeigt dann, wie eine Frage nach etwas anderem, etwa „Bist du rot?“, jede Schachtel in zwei Fächer teilt. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Ist die Geduld knapp, sortiert ihr nur diese vier und springt gleich zu „Zwei Fragen, vier Fächer“. Alles andere ist Zugabe.
 
 ## Was du brauchst
 
 - eine Dose mit gemischten Knöpfen: große und kleine, rote und blaue, mit zwei und mit vier Löchern
-- zwei Schachteln, zum Beispiel Schuhkartons, die nebeneinanderstehen
+- zwei Schachteln, zum Beispiel Schuhkartons, die nebeneinanderstehen: die linke mit einem Haken ✓ für Ja, die rechte mit einem Kreuz ✗ für Nein
 - ein paar Stücke Pappe für Trennwände
 - ein Stück Pappe mit Löchern als Sieb: Die kleinen Knöpfe passen durch, die großen nicht
 - Papier und Stifte
 
-**Vorher vereinbaren:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts. Gefragt wird nur nach etwas, das sich beim Sortieren nicht ändert. Eine Frage wie „Liegst du in der rechten Schachtel?“ geht also nicht. Steckt in der Frage eine Verneinung, etwa „nicht“, „kein“ oder „weder … noch“, stellt ihr sie als Satz mit „Stimmt das?“: „Dieser Knopf ist nicht rot. Stimmt das?“ So ist klar, was Ja und Nein heißen.
+**Vorher vereinbaren:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts. Gefragt wird nur nach etwas, das sich beim Sortieren nicht ändert. Eine Frage wie „Liegst du in der rechten Schachtel?“ geht also nicht. Fragt immer nur nach einer Sache, ohne Verneinung und ohne „oder“, zum Beispiel „Bist du rot?“. So ist klar, was Ja und Nein heißen. Knöpfe sprechen natürlich nicht: „Der Knopf sagt Ja“ heißt, für diesen Knopf ist die Antwort Ja, und die gibt dein Kind. Bekommen alle Knöpfe dieselbe Antwort, etwa bei „Bist du ein Knopf?“, ist auch das sortiert, aber getrennt hat die Frage nichts. Dann sucht ihr eine, bei der manche Knöpfe Ja bekommen und manche Nein.
 
-**Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei.
+**Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei. Auch für Größere gilt: Knöpfe kommen nie in den Mund.
 
 ## 1 · Rückblick
 
@@ -29,7 +29,7 @@ Für Station 0 gibt es noch keine frühere Station. Also fragen wir das Leben:
 
 ## 2 · Rätsel zuerst
 
-Ada sitzt am Küchentisch. Vor ihr steht eine Dose voller Knöpfe, daneben zwei leere Schachteln. An der Dose lehnt ein Tablet. Darin wohnt Bit, eine kleine KI.
+Ada sitzt am Küchentisch. Vor ihr steht eine Dose voller Knöpfe, daneben zwei leere Schachteln, die linke mit einem Haken ✓, die rechte mit einem Kreuz ✗. An der Dose lehnt ein Tablet. Darin wohnt Bit, eine kleine KI.
 
 „Ich würde so gern Knöpfe sortieren“, sagt Bit. „Aber ich habe keine Hände.“
 
@@ -199,7 +199,7 @@ Kleists Zweizeiler ist eine literarische Pointe, kein Lerngesetz. Er erinnert un
 ### Die Mathematik dahinter
 
 - **Die Unterscheidung als Anfang.** Wir wählen die Unterscheidung als Ausgangspunkt dieses Lernwegs: Etwas gehört dazu oder nicht. Aus ihr werden später Wahrheitswerte (wahr oder falsch), Mengen (drin oder draußen) und Binärziffern (1 oder 0). Einen verwandten formalen Zugang wählt George Spencer-Brown in *Laws of Form* (1969): Er setzt die Idee der Unterscheidung an den Anfang und baut daraus einen Kalkül. Das ist kein Beleg für einen kleinsten Baustein des Denkens, sondern eine Entscheidung für einen Anfang.
-- **Sortieren heißt zuordnen.** Es genügt nicht, dass in jeder Schachtel gleichartige Knöpfe liegen, denn das wäre auch bei vertauschten Schachteln der Fall. Sortiert ist erst, wenn jeder Knopf in dem Fach liegt, das zu seinen Antworten gehört. Deshalb hängt es von der Frage ab, ob etwas sortiert ist.
+- **Sortieren heißt zuordnen.** Es genügt nicht, dass in jeder Schachtel gleichartige Knöpfe liegen, denn das wäre auch bei vertauschten Schachteln der Fall. Sortiert ist erst, wenn jeder Knopf in dem Fach liegt, das zu seinen Antworten gehört. Deshalb hängt es von der Frage ab, ob etwas sortiert ist. Nimmt dein Kind Bits Vorschlag an, alle Knöpfe in eine Schachtel zu schütten, zeig auf einen Knopf, der dann in der falschen Schachtel liegt, und frag, welche Antwort er bekommt.
 - **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen kann man 2ⁿ Antwortfolgen aufschreiben, also gibt es 2ⁿ Fächer. Manche davon können leer bleiben, weil gerade kein passender Knopf da ist, wie Adas Fach 0 1 1. Andere können gar nicht belegt sein, wenn ihre Antworten nicht zusammenpassen: Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 immer leer. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Aus 1 0 1 und 0 0 0 werden 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
 - **Jeder Knopf kommt an die Reihe.** Kennt man die Antworten nicht, muss man jeden Knopf berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann können zwei Hände oder ein Sieb zwar Zeit sparen, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man eine Prüfung nur, wenn ihre Antwort schon aus dem folgt, was man vorher wusste oder bei früheren Prüfungen erfahren hat. Wer zum Beispiel sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen.
 - **Trennen und Neues erfahren sind zweierlei.** „Bist du ein Knopf?“ trennt nichts, und wir erfahren auch nichts Neues, denn die Antwort kannten wir vorher. Sagen dagegen alle Knöpfe auf „Bist du rot?“ Ja, wird ebenfalls nichts getrennt. Aber wer das vorher nicht wusste, hat etwas über die Dose gelernt.

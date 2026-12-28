@@ -18,7 +18,7 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „o
 - Papier und Stifte
 - **Für Große, nur zusammen mit einem Erwachsenen:** eine 4,5-Volt-Flachbatterie, ein Lämpchen für 4,5 Volt mit Fassung, fünf Kabel mit Krokodilklemmen und zwei Schalter. Die Sicherheitshinweise dazu stehen beim Schanzentest.
 
-**Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei.
+**Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei. Auch für Größere gilt: Knöpfe kommen nie in den Mund.
 
 **Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, vor jedem Aufruf sitzt jeder wieder an seinem Platz vor seinen Karten, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
 
@@ -51,7 +51,7 @@ Ada schaut den Knopf lange an. „Hm. Dann vielleicht doch?“
 
 Ada legt in jedes Feld einen passenden Knopf. Dann legt sie die gelbe Folie über die beiden linken Felder, dort liegen die großen Knöpfe. Die grüne Folie legt sie über die beiden oberen Felder, dort liegen die roten.
 
-Ein Feld ist jetzt doppelt bedeckt: groß und rot. Zwei Felder sind einfach bedeckt: groß und blau, klein und rot. Und ein Feld bleibt frei: klein und blau.
+Ein Feld ist jetzt doppelt bedeckt: groß und rot. Zwei Felder sind einfach bedeckt: groß und blau, klein und rot. Und ein Feld bleibt unbedeckt: klein und blau.
 
 „Groß UND rot“, sagt Bit. „Wo liegen beide Folien?“
 
@@ -61,7 +61,7 @@ Ada zeigt auf das doppelt bedeckte Feld.
 
 Ada zeigt auf drei Felder.
 
-„Und wo liegt genau eine?“
+„Und wo liegt genau eine Folie?“
 
 Ada zeigt auf zwei Felder: groß und blau, klein und rot.
 
@@ -251,7 +251,7 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 ### Warum so: der Forschungsgrund
 
 - **Kinder verstehen „oder“ manchmal wie „und“, aber nicht immer.** Singh und Kollegen (2016) ließen englischsprachige Kinder aus Ottawa zwischen 3;9 und 6;4 Jahren beurteilen, ob eine Handpuppe mit einem „oder“-Satz zu einem Bild recht hat. Viele Kinder hielten den Satz vor allem dann für richtig, wenn beides zutraf. Erwachsene hielten ihn meist für richtig, ob nur eines oder beides zutraf. Die Hauptanalyse umfasste nur jene 31 von 56 Kindern, die mindestens 16 von 20 Kontrollfragen zu „und“ richtig beantwortet hatten. Mit allen 56 Kindern fielen die Ergebnisse ähnlich aus. Einen Zusammenhang mit dem Alter fanden die Autoren nicht. Sie erklären das Muster mit einem eigenen Modell, nach dem Kinder die einschließende Bedeutung kennen, den Satz aber anders verstärken als Erwachsene. Das ist ihr Vorschlag, kein gesicherter Konsens.
-- **In einer deutschen Studie ließen Kinder „oder“ meist auch gelten, wenn nur eines zutraf.** Sauerland und Yatsushiro (2018) ließen Berliner Kinder beurteilen, ob die Vorhersage einer Handpuppe zum Ende einer Geschichte passt. In der Gruppe der Vier- bis Sechsjährigen galten einfache „oder“-Sätze in 73 Prozent der Antworten als passend, wenn nur eines zutraf, und in 68 Prozent, wenn beides zutraf. Wer „oder“ wie „und“ versteht, hätte den ersten Fall abgelehnt.
+- **In einer deutschen Studie ließen Kinder „oder“ meist auch gelten, wenn nur eines zutraf.** Sauerland und Yatsushiro (2018) ließen Berliner Kinder beurteilen, ob die Vorhersage einer Puppe auf dem Bildschirm zum Ende einer Geschichte passt. In der Gruppe der Vier- bis Sechsjährigen galten einfache „oder“-Sätze in 73 Prozent der Antworten als passend, wenn nur eines zutraf, und in 68 Prozent, wenn beides zutraf. Wer „oder“ wie „und“ versteht, hätte den ersten Fall abgelehnt.
 - **Mit klarerem Kontext wird die UND-Lesart seltener.** Skordos und Kollegen (2020) fanden das Muster bei englischsprachigen Vorschulkindern zunächst wieder, doch in Situationen, in denen klarer war, worauf die sprechende Person hinauswollte, verschwand es fast ganz. Bei rumänischsprachigen Kindern (Bleotu und Kollegen 2025) wurden die UND-Antworten seltener, sobald weitere, nicht genannte Gegenstände zu sehen waren, blieben bei einer bestimmten Form des „oder“ aber häufiger. Ergebnisse hängen also von Sprache, Situation und Aufgabe ab.
 - **Was daraus für die Station folgt.** Adas erste Antwort ist eine mögliche Lesart. Aus einer einzelnen Antwort lässt sich keine Entwicklungsstufe ablesen, und in der deutschen Studie war diese Lesart nicht die übliche. Ob dein Kind Ja oder Nein sagt: Halt gleich nach dem Rätsel, noch vor den Folien, auch einen kleinen roten, einen großen roten und einen kleinen blauen Knopf hoch. Weitere Antworten und die Begründung deines Kindes helfen bei der Deutung. Den kleinen blauen braucht es, weil nur bei ihm ein Kind, das „oder“ einschließend versteht, anders antwortet als eines, das einfach immer Ja sagt. Ein Nein beim Rätsel kann auch heißen, dass es nur auf die Farbe geachtet hat. Das Rätsel verlangt wie die Studien ein Urteil über einen Satz und keinen Handgriff. Unser Knopfrätsel selbst ist nicht geprüft.
 - **Ja-Nein-Frage oder Auswahlfrage.** „Magst du Kuchen oder Eis?“ kann fragen, ob man überhaupt eines davon möchte, oder dazu auffordern, eines auszuwählen. Biezma und Rawlins (2012) beschreiben für das Englische, dass vor allem die Satzmelodie am Ende die beiden unterscheidet: Fällt sie, ist eine Auswahl gemeint, steigt sie, eine Ja-Nein-Frage. Bits „Ja“ ist der alte Logikerwitz dazu. Mamas Frage war eine Auswahlfrage, und daraus folgt noch nicht, wie Erwachsene „oder“ in Aussagesätzen verstehen.
