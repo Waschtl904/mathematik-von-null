@@ -2,26 +2,26 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der immer gleich bleibt und hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `77c9286`, bereitgestellt am 28.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `7b8d45f`, bereitgestellt am 28.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln, mit Parkliste und Entscheidungsbuch:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/77c92867026ff51653049a4e2873079da176172c/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/77c92867026ff51653049a4e2873079da176172c/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7b8d45f590fa1cc66063babab8cd5d7394ab2421/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7b8d45f590fa1cc66063babab8cd5d7394ab2421/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/77c92867026ff51653049a4e2873079da176172c/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/77c92867026ff51653049a4e2873079da176172c/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/77c92867026ff51653049a4e2873079da176172c/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7b8d45f590fa1cc66063babab8cd5d7394ab2421/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7b8d45f590fa1cc66063babab8cd5d7394ab2421/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7b8d45f590fa1cc66063babab8cd5d7394ab2421/stationen/02-und-oder-nicht/README.md
 
-Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/77c92867026ff51653049a4e2873079da176172c/IRRTUMSLEITER.md
+Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/7b8d45f590fa1cc66063babab8cd5d7394ab2421/IRRTUMSLEITER.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/2cfcb66...77c9286
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/77c9286...7b8d45f
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `77c9286`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `7b8d45f`.
 
 ## Auftrag für Perplexity
 
@@ -47,17 +47,19 @@ Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegen
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
-| 27.12.2026 | Claude | einem neuen Claude-Chat | Mit fünf bis sechs kann ein Kind sagen oder zeigen, warum das blaue Quadrat in seinem Feld liegen darf. | Das blaue Quadrat ist der Fall „weder A noch B“, den in unserer Quelle selbst Drittklässler meist für falsch hielten, und der Kasten nennt das Verständnis dafür einen Keim, kein Lernziel. Jetzt ist die Begründung Zugabe. | Ein Mindestziel verschärft, ohne es mit dem eigenen Kasten abzugleichen. | behoben |
-| 27.12.2026 | Claude | einem neuen Claude-Chat und ChatGPT | Mit „Stimmt das?“ bei „nicht“ sind Fragen mit Verneinung eindeutig. | Dasselbe passiert bei „kein“: Auf „Ist es kein Apfel?“ antwortet man bei einer Birne meist mit Nein, und die Birne landet im falschen Feld. Jetzt gilt die Regel in Station 1 und im Briefing für jede Verneinung, etwa „nicht“ oder „kein“, und Bit rät in Station 0 zu einer Frage ohne Verneinung. | Eine Korrektur an das gefundene Wort gebunden statt an die Sache. | behoben |
-| 27.12.2026 | Claude | einem neuen Claude-Chat | Mit der Begründung als Zugabe passt das Mindestziel von Station 1 zum Kasten. | Auch das verbotene Feld neben einem erlaubten leeren Feld zu zeigen, verlangt die Unterscheidung beim Fall „weder A noch B“. Jetzt zeigt das Kind es mit Hilfe eines Erwachsenen, wie es der Kasten mit dem angeleiteten Sortieren meint. | Beim Abgleich mit dem Kasten nur den beanstandeten Satz geprüft, nicht das ganze Mindestziel. | behoben |
-| 27.12.2026 | Claude | einem neuen Claude-Chat | „Genau eine Ja-Karte haben“ ist beim Aufsteh-Spiel eindeutig. | Laut Materialliste hat jede Person zwei Ja-Karten. Gemeint sind die Karten, die vor ihr liegen. Jetzt steht „vor sich haben“, auch in der Lösung. | Die Materialliste beim Formulieren nicht mitgelesen. | behoben |
-| 27.12.2026 | Claude | einem neuen Claude-Chat und ChatGPT | Wortwahl und Aufgaben in den Stationen sind fertig. | Kleinere Stellen: „kein Regen“ auf den Rätselkarten enthält das Wort „Regen“, jetzt steht „Sonne“; „Jede rote Karte ist rund“ wurde nie als Wenn-dann-Satz ausgesprochen, jetzt sagt Bit es; der Merksatz ist kürzer; „Warum nicht?“ verriet die Antwort; bei Chao und Cheng fehlte „auch auf Nachfrage“; im Kasten zu De Morgan stand „oder“ klein; „Die stellen wir erst am Ende“ stimmte nicht; „beschreibt“ heißt jetzt „beschriftet“; das Mindestziel von Station 0 sagt „Schachtel“ statt „Fach“; und es heißt „Als es Ada fad wurde“. | Beim Korrigieren nicht jede Stelle so wörtlich gelesen wie ein Kind oder wie Bit. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Wird das Mindestziel von Station 1 leichter, bleibt der Rückblick von Station 2 passend. | Der Rückblick fragte weiter nach der Begründung, die in Station 1 jetzt Zugabe ist. Jetzt fragt er, welches Feld verboten war und wohin die blauen Quadrate durften. | Eine Änderung am Mindestziel nicht bis in den Rückblick der nächsten Station verfolgt. | behoben |
 | 28.12.2026 | Claude | einem neuen Claude-Chat | Der Hinweis „mindestens eine Folie“ ist für Sechsjährige klar. | „Mindestens“ verstehen viele Kinder in diesem Alter noch nicht sicher, und wer nur „eine“ hört, zeigt zwei statt drei Felder. Jetzt fragt Bit: „Welche Felder sind bedeckt?“, und auch Ada sagt es vor der Vereinbarung ohne „mindestens“. | Ein Wort aus der Logik in einen Hinweis für Kinder übernommen. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Mit „auch auf Nachfrage“ beim ersten Wert ist klar, was die Zahlen bei Chao und Cheng zählen. | Auch die 5 von 16 gelten erst nach der Nachfrage, zuerst wählten bei der willkürlichen Festlegung 11 von 16 den richtigen Schluss. Jetzt steht beides da. | Eine Korrektur nur an den ersten von zwei gleichartigen Werten gesetzt. | behoben |
 | 28.12.2026 | Claude | ChatGPT | „Am besten eine ohne ‚nicht‘ oder ‚kein‘“ verhindert Fragen mit Verneinung in Station 0. | Der Satz lässt sie weiter zu, und es gibt Verneinungen ohne diese Wörter, etwa „weder … noch“. Jetzt gilt in Station 0 dieselbe Vereinbarung wie in Station 1: Eine Frage mit Verneinung stellen wir als Satz mit „Stimmt das?“. | Eine weiche Empfehlung gegeben statt derselben Vereinbarung wie in den anderen Stationen. | behoben |
-| 28.12.2026 | Claude | ChatGPT | Mit „vor sich haben“ ist beim Aufsteh-Spiel klar, welche Karten zu wem gehören. | Tauschen zwei die Plätze, liegen andere Karten vor ihnen, und die Aussage über einzelne Personen stimmt nicht mehr. Jetzt sitzt vor jedem Aufruf jeder wieder an seinem Platz vor seinen Karten. | Eine neue Formulierung nicht gegen alle erlaubten Handgriffe geprüft. | behoben |
 | 28.12.2026 | Claude | einem neuen Claude-Chat | Die übrigen Formulierungen sind fertig. | Kleinere Stellen: „Warum?“ in Aufgabe 2 klang, als ginge es, jetzt heißt es „Wie kommst du darauf?“; die drei weiteren Knöpfe hält man jetzt gleich nach dem Rätsel hoch, noch vor den Folien; Aufgabe 7 sagt, dass ein geschlossener Schalter Strom durchlässt; Aufgabe 5 erklärt die Klammer; im Mindestziel von Station 1 ist alles andere Zugabe; bei De Morgan heißt es „aber nicht dieselben“; Station 0 beginnt mit „unsere Schanze“; und Oser und Kollegen sind als Zuschreibung von Hascher und Hagenauer gekennzeichnet. | Neue Wörter und Hinweise nicht aus der Sicht eines Kindes gelesen, das sie zum ersten Mal hört. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | Mit „Stimmt das?“ wird in Station 0 jede Sortierfrage mit Verneinung eindeutig. | „Bist du rot oder nicht?“ wird damit zu einem Satz, der immer stimmt, und „Bist du groß oder rot?“ bleibt mehrdeutig. Jetzt gilt in Station 0 eine einfachere Regel: nur nach einer Sache fragen, ohne Verneinung und ohne „oder“. | Eine Regel dreimal nachgebessert, statt sie zu vereinfachen. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | Nach der neuen Frage „Welche Felder sind bedeckt?“ bleibt Bits nächste Frage verständlich. | „Und wo liegt genau eine?“ bezog sich auf „Folie“ in der alten Frage, und dieses Wort fehlte jetzt. Jetzt heißt es „genau eine Folie“. | Einen Satz geändert, ohne den nächsten mitzulesen. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | Bei Sauerland und Yatsushiro gab eine Handpuppe die Vorhersage ab. | Die Puppe erschien auf einem Bildschirm. Jetzt steht „eine Puppe auf dem Bildschirm“. Bei Singh und Kollegen war es tatsächlich eine Handpuppe. | Vermutlich das Detail aus der Studie von Singh und Kollegen übertragen. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | „Ein Feld bleibt frei“ ist eindeutig. | In dem Feld liegt ein Knopf, nur keine Folie, und „frei“ klingt nach „leer“, also nach dem Wort, das die Stationen sorgfältig von anderen trennen. Jetzt heißt es „unbedeckt“. | Ein Alltagswort nicht gegen die Begriffe der Station geprüft. | behoben |
+| 28.12.2026 | Claude | dem Menschen im Praxistest | „Linke“ und „rechte Schachtel“ reichen einer Fünfjährigen. | Im Praxistest fragte das Kind, auf welcher Schachtel Nein steht. Jetzt bekommen die Schachteln gleich zu Beginn einen Haken ✓ für Ja und ein Kreuz ✗ für Nein, auch in Adas Geschichte. | Eine Aufgabe nur mit den Augen eines Erwachsenen gelesen. | behoben |
+| 28.12.2026 | Claude | dem Menschen im Praxistest | Dass „jeder Knopf antwortet“, versteht ein Kind als Spiel. | Das Kind sagte: „Knöpfe können nicht sprechen“, und wusste dann nicht mehr, was es fragen sollte. Jetzt steht unter „Vorher vereinbaren“, dass das Kind für den Knopf antwortet. | Ein Bild benutzt, ohne zu sagen, dass es ein Bild ist. | behoben |
+| 28.12.2026 | Claude | dem Menschen im Praxistest | Die Frage, die sich ein Kind ausdenkt, trennt die Knöpfe. | Das Kind fragte: „Kann man dich essen?“ Dann bekommen alle Knöpfe Nein, alles liegt sortiert in einer Schachtel, und Bits Witz mit dem Schütten wäre richtig. Jetzt steht unter „Vorher vereinbaren“, dass ihr dann eine Frage sucht, die trennt. | Nur an die Frage aus der Geschichte gedacht, nicht an die Fragen echter Kinder. | behoben |
+| 28.12.2026 | Claude | dem Menschen im Praxistest | Wie Ada erkennt jedes Kind Bits Schütt-Idee als Fehler. | Das müde Kind nahm sie einfach an und wollte fernsehen. Jetzt steht im Kasten für Erwachsene, was dann hilft. | Vom Kind in der Geschichte auf jedes Kind geschlossen. | behoben |
+| 28.12.2026 | Claude | dem Menschen im Praxistest | Das Mindestziel darf die Sortierfragen vorgeben, und die ganze Dose passt in eine Sitzung. | Das Kind wählte seine Frage selbst, „Bist du blau?“, und die ganze Dose verbrauchte die Geduld, bevor die Fächer drankamen. Jetzt nennt das Mindestziel die Fragen nur als Beispiel und sagt, wann man gleich zu den Fächern springt. | Das Mindestziel nicht gegen die eigene Regel „Das darfst du bestimmen“ geprüft. | behoben |
+| 28.12.2026 | Claude | dem Menschen im Praxistest | Die Warnung für Kinder unter drei Jahren genügt. | Das Kind fragte, ob man Knöpfe essen kann. Jetzt steht in Station 0 und 2: Auch für Größere gilt, Knöpfe kommen nie in den Mund. | Sicherheit nur nach dem Alter beurteilt, nicht danach, was Kinder ausprobieren. | behoben |
 
 ## Hinweise zur Quellenprüfung
 
