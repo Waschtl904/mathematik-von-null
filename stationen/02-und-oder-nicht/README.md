@@ -14,7 +14,7 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „o
 - das Vier-Felder-Blatt aus Station 1, leer geräumt: links die großen Knöpfe, rechts die kleinen, oben die roten, unten die blauen
 - zwei durchsichtige Folien, weder rot noch blau: eine gelbe, die genau die beiden linken Felder bedeckt, und eine grüne, die genau die beiden oberen Felder bedeckt
 - ein Kärtchen, auf dessen einer Seite „Ja“ mit einem Haken ✓ und auf der anderen „Nein“ mit einem Kreuz ✗ steht
-- für jede Person am Tisch Karten zum Hinlegen: „Hunger: ja“, „Hunger: nein“, „Socken: ja“ und „Socken: nein“. Malt auf jede Karte ein Bild, einen Teller oder eine Socke, und einen Haken ✓ für ja oder ein Kreuz ✗ für nein, damit auch Kinder sie verstehen, die noch nicht lesen können.
+- für jede Person am Tisch Karten zum Hinlegen: „Hunger: ja“, „Hunger: nein“, „Socken: ja“ und „Socken: nein“. Malt auf jede Karte ein Bild, ein hungriges Gesicht oder eine Socke, und einen Haken ✓ für ja oder ein Kreuz ✗ für nein, damit auch Kinder sie verstehen, die noch nicht lesen können.
 - Papier und Stifte
 - **Für Große, nur zusammen mit einem Erwachsenen:** eine 4,5-Volt-Flachbatterie, ein Lämpchen für 4,5 Volt mit Fassung, fünf Kabel mit Krokodilklemmen und zwei Schalter. Die Sicherheitshinweise dazu stehen beim Schanzentest.
 
@@ -25,7 +25,7 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „o
 ## 1 · Rückblick
 
 - Beim Formkarten-Spiel in Station 1 waren zuerst zwei Felder leer. Welches davon war verboten, und in welches durften die blauen Quadrate?
-- Welches Feld ist nach der Regel „Wenn es regnet, ist die Straße nass“ verboten?
+- Die Regel „Wenn es regnet, ist die Straße nass“ verbietet ein Feld. Welches?
 
 Heute kommt eine dritte Frage dazu: Welche Felder meint ein Satz?
 
@@ -86,7 +86,7 @@ Am Abend legt jeder am Tisch zwei Karten vor sich hin. Eine sagt, ob man Hunger 
 
 Bit ruft: „Es zählen nur eure Karten! Steht auf, wer Hunger hat UND Socken anhat!“ Nur Mama steht auf.
 
-Alle setzen sich wieder, und die Karten bleiben liegen. „Und jetzt, wieder nur nach den Karten: Steht auf, wer Hunger hat ODER Socken anhat, so wie ich es meine!“ Mama, Ada und Papa stehen auf. Nur Oma bleibt sitzen.
+Alle setzen sich wieder, und die Karten bleiben liegen. „Und jetzt zählen wieder nur eure Karten: Steht auf, wer Hunger hat ODER Socken anhat, so wie ich es meine!“ Mama, Ada und Papa stehen auf. Nur Oma bleibt sitzen.
 
 „Bei ODER stehen immer mehr auf!“, staunt Ada.
 
@@ -265,7 +265,7 @@ Station 5 (Mengen) macht aus den Folien überlappende Kreise, Station 7 (Wahrhei
 - Schanzentest 3: Bei „Dieser Knopf ist groß. Stimmt das?“ kommt „Nein“ nach oben, bei „Dieser Knopf ist NICHT groß. Stimmt das?“ „Ja“.
 - Für Große 4: „klein und blau“, denn da stimmt nur klein, und „groß und rot“, denn da stimmt nur rot. Bei „klein und rot“ stimmt beides, bei „groß und blau“ keines.
 - Für Große 5: Im ersten Paar sind beide Male dieselben drei Felder ausgemalt, alle außer „groß und rot“. Im zweiten Paar ist beide Male nur „klein und blau“ ausgemalt. Das sind die beiden Regeln von De Morgan.
-- Für Große 6: Ja, denn du hast in jedes Feld genau einen passenden Knopf gelegt. Ja, denn „groß, aber nicht rot“ ist genau das Feld, das die Regel verbietet. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für die Knöpfe aus deiner Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel. Liegt der Knopf neben dem Blatt, heißt es: Nein, Ja, Ja. Der Satz meint das Feld weiter, auch wenn es leer ist, und für die Knöpfe aus deiner Dose stimmt die Regel weiterhin nicht, denn der große blaue Knopf gehört ja noch dazu.
+- Für Große 6: Ja, denn du hast in jedes Feld genau einen passenden Knopf gelegt. Ja, denn die Regel verbietet genau das Feld „groß, aber nicht rot“. Ja, denn groß genügt. Die ersten beiden Antworten zusammen zeigen: Für die Knöpfe aus deiner Dose stimmt die Regel nicht, der große blaue Knopf ist ein Gegenbeispiel. Liegt der Knopf neben dem Blatt, heißt es: Nein, Ja, Ja. Der Satz meint das Feld weiter, auch wenn es leer ist, und für die Knöpfe aus deiner Dose stimmt die Regel weiterhin nicht, denn der große blaue Knopf gehört ja noch dazu.
 - Für Große 7: Für UND liegen die Schalter in Reihe: Batterie, Schalter 1, Schalter 2, Lämpchen und zurück zur Batterie. Für ODER liegen sie elektrisch parallel: Sie bilden zwei getrennte Wege zwischen denselben zwei Punkten, und von dort führt der Strom durch das Lämpchen zurück zur Batterie. In der Reihenfolge 00, 01, 10, 11 leuchtet das Lämpchen bei UND nur bei 11, bei ODER bei 01, 10 und 11.
 
 ### Quellen
