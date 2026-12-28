@@ -4,7 +4,7 @@
 
 **Abschnitt:** Ganz unten · **Ada:** etwa 5 Jahre · **Faden 1** beginnt hier
 
-Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Spur.
+Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unterscheidet man. Hier beginnt unsere Schanze.
 
 **Das reicht für heute:** Dein Kind ordnet Knöpfe nach der Frage „Bist du groß?“ richtig in die zwei Schachteln ein und zeigt dann, wie die Frage „Bist du rot?“ jede Schachtel in zwei Fächer teilt. Für den Anfang genügen vier Knöpfe: ein großer roter, ein großer blauer, ein kleiner roter und ein kleiner blauer. Alles andere ist Zugabe.
 
@@ -16,7 +16,7 @@ Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unters
 - ein Stück Pappe mit Löchern als Sieb: Die kleinen Knöpfe passen durch, die großen nicht
 - Papier und Stifte
 
-**Vorher vereinbaren:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts. Gefragt wird nur nach etwas, das sich beim Sortieren nicht ändert. Eine Frage wie „Liegst du in der rechten Schachtel?“ geht also nicht.
+**Vorher vereinbaren:** In unserer Dose ist jeder Knopf entweder groß oder klein, entweder rot oder blau, und er hat entweder zwei oder vier Löcher. Knöpfe, die nicht genau in eine Sorte passen, zum Beispiel zweifarbige, oder bei denen wir uns nicht einig sind, kommen vorher heraus. So sind acht Sorten möglich. In Adas Dose fehlt eine davon, du wirst noch sehen, welche. Fehlt in deiner Dose auch eine Sorte, macht das nichts. Gefragt wird nur nach etwas, das sich beim Sortieren nicht ändert. Eine Frage wie „Liegst du in der rechten Schachtel?“ geht also nicht. Steckt in der Frage eine Verneinung, etwa „nicht“, „kein“ oder „weder … noch“, stellt ihr sie als Satz mit „Stimmt das?“: „Dieser Knopf ist nicht rot. Stimmt das?“ So ist klar, was Ja und Nein heißen.
 
 **Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei.
 
@@ -35,7 +35,7 @@ Ada sitzt am Küchentisch. Vor ihr steht eine Dose voller Knöpfe, daneben zwei 
 
 „Dann mach ich das für dich“, sagt Ada. „Aber wie? Welcher Knopf kommt wohin?“
 
-„Das darfst du bestimmen“, sagt Bit. „Denk dir eine Frage aus, auf die jeder Knopf mit Ja oder Nein antwortet, am besten eine ohne „nicht“ oder „kein“. Wer Ja sagt, kommt in die linke Schachtel. Wer Nein sagt, in die rechte.“
+„Das darfst du bestimmen“, sagt Bit. „Denk dir eine Frage aus, auf die jeder Knopf mit Ja oder Nein antwortet. Wer Ja sagt, kommt in die linke Schachtel. Wer Nein sagt, in die rechte.“
 
 > **Rätsel für dich:** Welche Frage würdest du den Knöpfen stellen? Sag es, bevor du weiterliest.
 
@@ -214,7 +214,7 @@ Station 0 ist die Wurzel des ersten Fadens. Von oben betrachtet sehen die beiden
 
 - **Greifen, sehen, schreiben.** Jerome Bruner (1966) beschrieb drei Darstellungsformen: handelnd, bildhaft und symbolisch. Diese Reihenfolge hielt er für den üblichen Weg der Entwicklung. Er ließ aber zu, dass Lernende, die schon sicher mit Zeichen umgehen, die ersten beiden Formen überspringen, und warnte, dass ihnen dann womöglich Bilder fehlen, auf die sie zurückgreifen könnten, wenn die Zeichen nicht weiterhelfen. Die Reihenfolge Knöpfe, Baum, Zeichen ist deshalb bei uns eine Faustregel, keine starre Vorschrift. Uns sind die Übergänge in beide Richtungen wichtig, vom Knopf zum Baum und vom Baum zurück zum Knopf.
 - **Rätsel zuerst, bei den Jüngsten nur ganz kurz.** Eine Metaanalyse über 53 Studien fand insgesamt einen Vorteil, wenn Lernende erst probieren und danach die Erklärung bekommen. Bei Kindern der 2. bis 5. Klasse zeigten die Ergebnisse aber in die andere Richtung, zugunsten von „erst erklären, dann Aufgaben lösen“. Vorschulkinder kommen in der Zusammenfassung der Studie nicht vor. Für Ada ist das Rätsel deshalb nur eine Einladung von wenigen Sekunden, und die Hilfe folgt sofort. Das ist unsere didaktische Entscheidung, kein belegter Effekt.
-- **Der eingeplante Irrtum.** Hascher und Hagenauer betonen, dass es nicht reicht, niemanden bloßzustellen. Einen Fehler zu übergehen, nennen sie „ebenso wenig zielführend“. Nötig sind drei Schritte, die auf Oser und Kollegen (1999) zurückgehen: verstehen, was falsch war, klären, warum es passiert ist, und die richtige Lösung erarbeiten. Die Irrtumsleiter ist unsere Umsetzung davon. Die Untersuchung im selben Text befragte 72 Schülerinnen und Schüler ab der 3. Klasse. Sie prüft weder unsere Leiter noch Fünfjährige.
+- **Der eingeplante Irrtum.** Hascher und Hagenauer betonen, dass es nicht reicht, niemanden bloßzustellen. Einen Fehler zu übergehen, nennen sie „ebenso wenig zielführend“. Nötig sind drei Schritte, die sie auf Oser und Kollegen (1999) zurückführen: verstehen, was falsch war, klären, warum es passiert ist, und die richtige Lösung erarbeiten. Die Irrtumsleiter ist unsere Umsetzung davon. Die Untersuchung im selben Text befragte 72 Schülerinnen und Schüler ab der 3. Klasse. Sie prüft weder unsere Leiter noch Fünfjährige.
 - **Erklär es Bit.** In einer Studie mit Achtklässlern verbrachten Lernende mehr Zeit mit dem Lernen, wenn sie es für eine Computerfigur taten, der sie etwas beibrachten, als wenn sie es für sich taten. Sie lernten dabei auch mehr, besonders die Leistungsschwächeren. Eine zweite Studie mit Fünftklässlern fand wieder mehr Lernzeit und ging der Frage nach, woran das liegt. Die Figur war ein interaktives Programm, das mit dem Gelernten Schlüsse zog. Dass es bei Fünfjährigen mit einer Geschichtenfigur oder einem Kuscheltier ähnlich wirkt, ist unsere Vermutung.
 - **Das Vorgehen besprechen, nie das Kind bewerten.** Fünf- bis Sechsjährige reagierten in Rollenspielen nach Kritik an ihrer Person hilfloser als nach Rückmeldung zu ihrem Vorgehen, und dasselbe galt für Lob der Person. Bit zeigt deshalb klar, wo etwas nicht passt, bewertet aber nie Ada selbst. Die Frage „Wie bist du darauf gekommen?“ ist unsere Stilentscheidung auf dieser Grundlage.
 
