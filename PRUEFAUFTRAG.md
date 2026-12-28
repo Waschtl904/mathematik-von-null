@@ -2,26 +2,26 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `2ee9bd7`, bereitgestellt am 28.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `1172555`, bereitgestellt am 28.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln, mit Parkliste und Entscheidungsbuch:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/2ee9bd7f3e1988016539b28ea1d0e1c8726faf33/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/2ee9bd7f3e1988016539b28ea1d0e1c8726faf33/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/11725553fe786652f78d711c4f510a5a4ef394b6/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/11725553fe786652f78d711c4f510a5a4ef394b6/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/2ee9bd7f3e1988016539b28ea1d0e1c8726faf33/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/2ee9bd7f3e1988016539b28ea1d0e1c8726faf33/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/2ee9bd7f3e1988016539b28ea1d0e1c8726faf33/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/11725553fe786652f78d711c4f510a5a4ef394b6/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/11725553fe786652f78d711c4f510a5a4ef394b6/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/11725553fe786652f78d711c4f510a5a4ef394b6/stationen/02-und-oder-nicht/README.md
 
-Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/2ee9bd7f3e1988016539b28ea1d0e1c8726faf33/IRRTUMSLEITER.md
+Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/11725553fe786652f78d711c4f510a5a4ef394b6/IRRTUMSLEITER.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/5751b0a...2ee9bd7
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/2ee9bd7...1172555
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `2ee9bd7`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `1172555`.
 
 ## Auftrag für Perplexity
 
@@ -47,14 +47,12 @@ Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegen
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Die Karten beim Aufsteh-Spiel und der Aufruf „laut seinen Karten“ sind für Sechsjährige klar. | Die Karten trugen nur Schrift, und „laut“ kennen viele Kinder nur als Gegenteil von leise. Dann richtet sich ein Kind nach echtem Hunger und echten Socken. Jetzt tragen die Karten ein Bild und einen Haken ✓ oder ein Kreuz ✗, ebenso das Ja-Nein-Kärtchen, und Bit ruft: „Es zählen nur eure Karten!“ | Material und Aufruf für Kinder geschrieben, die schon lesen können. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Mit vier Stellen ist die doppeldeutige Wortstellung bei „verbietet“ überall behoben. | Es gab weitere: „Die anderen drei Felder verbietet sie nicht“, „welches Feld sie verbietet“ und „das Feld, das eine Regel verbietet“. Jetzt steht auch dort die Regel vorne, oder es heißt „nach ihr verboten“. | Nach dem gefundenen Wortlaut gesucht statt nach der Satzform. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Ein Link auf main liefert jedem Gegenleser den neuesten Prüfauftrag. | Ein Abrufdienst lieferte eine gespeicherte Kopie vom Vortag mit einer alten Fassung. Jetzt nennen die kurzen Aufträge die Fassung und verlinken den Prüfauftrag fest auf die jeweilige Runde. | Angenommen, ein Link auf main sei immer frisch. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Ein Teller ist ein gutes Bild für Hunger. | Ein Teller zeigt Essen, nicht Hunger. Ein Kind kann „Teller mit Kreuz“ als „nichts zu essen, also Hunger“ lesen, also genau verkehrt. Jetzt zeigt die Karte ein hungriges Gesicht. | Ein Bild nur in der Bedeutung gelesen, die ich gemeint hatte. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | „Nach ihr verboten“ und „nur nach den Karten“ sind für Kinder klar. | „Nach“ kennen Kinder vor allem für Zeit und Richtung, und gerade hatte das Kind einen Pfeil gemalt. Dieselbe Hürde wie bei „laut“. Jetzt heißt es „Die Regel verbietet ein Feld. Welches?“ und „Jetzt zählen wieder nur eure Karten“. | Einen Fehler mit einem Wort behoben, das ein Kind genauso leicht falsch versteht. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Takt und Prüfauftrag beschreiben die kurzen Aufträge richtig. | Dort hießen sie noch „gleichbleibend“, obwohl sie jetzt jede Runde die Fassung und feste Links tragen, und der neue Claude-Chat kam nur bei der Abschlussprüfung vor. Jetzt nennt der Takt alle drei Gegenleser und keinen gleichbleibenden Auftrag mehr. | Einen Ablauf geändert, ohne alle Stellen mitzuändern, die ihn beschreiben. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat und ChatGPT | Nach den letzten Korrekturen steht bei „verbietet“ überall die Regel vorne. | In der Lösung zu „Für Große 6“ hieß es noch „das Feld, das die Regel verbietet“, und in Station 1 bezog sich „Sie verbietet …“ auf eine Regel vier Sätze davor. Jetzt steht an beiden Stellen „die Regel verbietet“. | Wieder nur nach einzelnen Formulierungen gesucht. Diesmal habe ich alle Sätze mit „verbiet“ und „verbot“ einzeln durchgesehen. | behoben |
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Bei Chao und Cheng waren die 16 Kinder mit der Vorschrift im Mittel gut viereinhalb Jahre alt. | Das Mittel von 4 Jahren und 7 Monaten gilt für alle 32 Kinder der Studie, ein Mittel je Gruppe nennt sie nicht. Jetzt steht das Alter bei der Studie. | Eine Angabe beim Umformulieren an die falsche Gruppe gehängt. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | Bei einer selbst erfundenen Regel widerlegt ein Gegenbeispiel sie immer. | Erfindet das Kind eine Vorschrift wie „Wenn die Ampel rot ist, bleibt man stehen“, widerlegt ein Verstoß sie nicht, er verletzt sie. So steht es auch im Kasten. Aufgabe 3 ließ beides zu. Jetzt soll die eigene Regel sagen, wie etwas ist. | Eine Aufgabe nicht gegen die Unterscheidung im eigenen Kasten gelesen. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | Beim Aufsteh-Spiel wissen alle Mitspieler, was Bit mit ODER meint. | Das wusste nur, wer bei den Folien dabei war, vereinbart wird es erst später. Versteht Papa „entweder … oder“ und bleibt mit zwei Haken sitzen, kann bei UND einer aufstehen und bei ODER keiner. Jetzt erfahren die anderen Mitspieler es vorher. | Eine Szene nur aus der Sicht des Kindes gelesen, nicht aus der Sicht der anderen Mitspieler. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | Der Pfeilplan in Worten genügt. | Laut Mindestziel zeigt das Kind am Pfeilplan zwei Wege, und in Worten kann es ihn nicht lesen. Jetzt malt Ada ihn mit Wolke, Pfütze und Sprenger, die Worte zeigen nur, wie er aussieht. | Dieselbe Lücke wie bei den Karten nicht an allen Stellen mit Schrift gesucht. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | „Bevor sie wieder angeschlossen wird“ deckt jede Prüfung des Stromkreises ab. | Wörtlich gilt das nur nach einem Umbau, nicht beim ersten Anschließen. Jetzt heißt es „bevor sie angeschlossen wird“. | Einen Sicherheitssatz nicht wörtlich gelesen. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | „Deren Kinder“ meint bei Chao und Cheng eindeutig die Kinder der Studie. | Man kann es auch als die eigenen Kinder der Forschenden lesen. Jetzt heißt es „In der Studie von Chao und Cheng (2000) mit 32 Kindern“. | Bei einer Korrektur eine neue Doppeldeutigkeit eingebaut. | behoben |
+| 28.12.2026 | Claude | einem neuen Claude-Chat | Mit dem Takt beschreiben die Spielregeln alle drei Gegenleser. | Die Tabelle der Rollen nannte nur Perplexity und ChatGPT. Jetzt steht dort auch der neue Claude-Chat. | Einen Ablauf an einer Stelle geändert, an einer anderen nicht. | behoben |
 
 ## Hinweise zur Quellenprüfung
 
