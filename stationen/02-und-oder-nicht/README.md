@@ -20,7 +20,7 @@ Drei kleine Wörter, aus denen man große Gedanken baut. Und weil vor allem „o
 
 **Achtung:** Kleine Knöpfe kann man verschlucken. Kinder unter drei Jahren spielen hier nicht mit, auch nicht nebenbei. Auch für Größere gilt: Knöpfe kommen nie in den Mund.
 
-**Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, vor jedem Aufruf sitzt jeder wieder an seinem Platz vor seinen Karten, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Wer bei den Folien nicht dabei war, erfährt vor dem Aufsteh-Spiel, was Bit mit ODER meint: Bei ODER steht auch auf, wer zwei Haken vor sich hat. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
+**Vorher vereinbaren:** Jeder Knopf im Spiel ist entweder groß oder klein und entweder rot oder blau. Knöpfe, die nicht genau in eine Sorte passen, oder bei denen man sich nicht einig ist, kommen vorher aus der Dose. „Nicht groß“ heißt damit: klein. Beim Aufsteh-Spiel spielen in beiden Runden dieselben Leute mit, vor jedem Aufruf sitzt jeder wieder an seinem Platz vor seinen Karten, und die Karten bleiben liegen, bis eine Runde mit UND und eine mit ODER gespielt ist. Wer bei den Folien nicht dabei war, erfährt vor dem Aufsteh-Spiel, was Bit mit ODER meint: Bei ODER steht auf, wer einen Haken vor sich hat, und auch, wer zwei hat. Nur wer zwei Kreuze hat, bleibt sitzen. Was das Wort „oder“ im Spiel bedeuten soll, vereinbaren Ada und Bit erst in Abschnitt 4.
 
 ## 1 · Rückblick
 
@@ -138,14 +138,14 @@ NICHT groß          □ ■
                     □ ■
 ```
 
-Dann macht sie dasselbe mit Tellern. Die erste Frage heißt: Liegt Kuchen darauf? Die zweite: Liegt Eis darauf? In jedes Feld schreibt sie, welche Wörter es meinen: **U** für UND, **O** für ODER, so wie Bit es meint, und **E** für „entweder … oder“.
+Dann macht sie dasselbe mit Tellern. Die erste Frage heißt: Liegt Kuchen darauf? Die zweite: Liegt Eis darauf? In jedes Feld schreibt sie, welche Wörter es meinen: UND, ODER, so wie Bit es meint, und „entweder … oder“.
 
 | | Kuchen | kein Kuchen |
 |---|---|---|
-| **Eis** | beides · U, O | nur Eis · O, E |
-| **kein Eis** | nur Kuchen · O, E | weder Kuchen noch Eis |
+| **Eis** | beides · UND, ODER | nur Eis · ODER, entweder … oder |
+| **kein Eis** | nur Kuchen · ODER, entweder … oder | weder Kuchen noch Eis |
 
-Mama wollte, dass Ada sich einen ihrer beiden Teller aussucht: nur Kuchen oder nur Eis. Das sind die beiden Felder mit E.
+Mama wollte, dass Ada sich einen ihrer beiden Teller aussucht: nur Kuchen oder nur Eis. Das sind die beiden Felder mit „entweder … oder“.
 
 ### Schreiben
 

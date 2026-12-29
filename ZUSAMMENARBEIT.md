@@ -115,6 +115,12 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen, wei
 | 28.12.2026 | einem neuen Claude-Chat | Station 1, Abschnitt 4: „Und wenn ich nur weiß, wohin der Pfeil zeigt?“ statt „Und wenn ich nur das Ende kenne?“ | Adas Antwort zeigt gleich, was gemeint ist: Bei nass ist beides möglich. |
 | 28.12.2026 | einem neuen Claude-Chat | Station 2, Folien: „Auf zwei Feldern liegt nur eine Folie“ statt „Zwei Felder sind einfach bedeckt“. | Auch wer „einfach“ als „leicht“ hört, erfährt, dass die Felder bedeckt sind. Wie viele Folien dort liegen, sieht man auf dem Blatt. |
 | 28.12.2026 | einem neuen Claude-Chat | Station 2, Kasten zu Singh: „zwischen knapp vier und gut sechs Jahren“ statt „zwischen 3;9 und 6;4 Jahren“. | Die Schreibweise mit Strichpunkt ist in der Entwicklungsforschung üblich, und auch wer sie als Kommazahl liest, liegt kaum daneben. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 1, Lösung 3: „Manchmal steckt das Ja schon in den Wörtern, wie bei ‚Jeder Apfel ist Obst‘.“ ergänzen. | Die Aufgabe lenkt mit der Obstschale auf endlich viele Fälle, und der Kasten erklärt, dass manchmal ein Argument statt Durchprüfen reicht. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 1, Material: auf die Sprengerkarte ausdrücklich eine Pfütze malen. | Die Karte zeigt einen Sprenger, der die Straße nass macht, und nass heißt im Spiel Pfütze. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 0 und 2: Ada und Mama lachen über Bits Irrtümer, besser „Halt“ statt Lachen. | Gelacht wird über einen Witz oder ein Missverständnis, nicht über Bit, und danach wird erklärt statt geschimpft. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 2, Aufsteh-Spiel: das Blatt mit den Knöpfen vorher außer Reichweite stellen. | Das Blatt wird erst danach wieder gebraucht, und Knöpfe, die dabei verrutschen, legt man zurück. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 0, Sieb: ein Schachteldeckel mit Löchern statt eines flachen Stücks Pappe. | Noch nicht ausprobiert, das klärt erst ein Praxistest. |
+| 29.12.2026 | ChatGPT | Station 1: beim Malen des Pfeilplans die drei Bildkarten wieder danebenlegen. | Die Karten liegen griffbereit, und das Mindestziel nennt die Sprengerkarte ausdrücklich. |
 
 ## Irrtumsleiter fürs Team
 
