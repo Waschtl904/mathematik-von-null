@@ -2,26 +2,26 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `177fd12`, bereitgestellt am 29.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `9cca755`, bereitgestellt am 29.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln, mit Parkliste und Entscheidungsbuch:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/9cca7557826850e2ab267e25723694497c0a5a5a/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/9cca7557826850e2ab267e25723694497c0a5a5a/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/9cca7557826850e2ab267e25723694497c0a5a5a/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/9cca7557826850e2ab267e25723694497c0a5a5a/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/9cca7557826850e2ab267e25723694497c0a5a5a/stationen/02-und-oder-nicht/README.md
 
-Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/IRRTUMSLEITER.md
+Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/9cca7557826850e2ab267e25723694497c0a5a5a/IRRTUMSLEITER.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/b613892...177fd12
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/177fd12...9cca755
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `177fd12`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `9cca755`.
 
 ## Auftrag für Perplexity
 
@@ -47,11 +47,12 @@ Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegen
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
-| 29.12.2026 | Claude | einem neuen Claude-Chat und ChatGPT | Mit „Bei ODER steht auch auf, wer zwei Haken vor sich hat“ wissen alle Mitspieler, was Bit meint. | Der Satz schloss nur „entweder … oder“ aus. Wer „oder“ wie „und“ versteht, blieb mit einem Haken sitzen. Jetzt steht der ganze Fall da: aufstehen mit einem oder zwei Haken, sitzen bleiben nur mit zwei Kreuzen. | Wieder nur die zuletzt gefundene Lesart ausgeschlossen, statt alle Fälle festzulegen. | behoben |
+| 29.12.2026 | Claude | einem neuen Claude-Chat und ChatGPT | Mit „Bei ODER steht auch auf, wer zwei Haken vor sich hat“ wissen alle Mitspieler, was Bit meint. | Der Satz schloss nur „entweder … oder“ aus. Wer „oder“ wie „und“ versteht, blieb mit einem Haken sitzen. Jetzt steht der ganze Fall da: aufstehen mit einem oder zwei Haken, sitzen bleiben mit zwei Kreuzen. | Wieder nur die zuletzt gefundene Lesart ausgeschlossen, statt alle Fälle festzulegen. | behoben |
 | 29.12.2026 | Claude | ChatGPT | „Nur wer zwei Kreuze hat, bleibt sitzen“ legt fest, was mit zwei Kreuzen geschieht. | Der Satz sagt nur: Wer sitzen bleibt, hat zwei Kreuze. Dass man mit zwei Kreuzen sitzen bleibt, sagt er nicht, also hätte Papa mit zwei Kreuzen aufstehen dürfen. Jetzt heißt es „Wer zwei Kreuze hat, bleibt sitzen“. | Ausgerechnet „nur“ falsch gesetzt, also genau den Unterschied zwischen „wenn“ und „nur wenn“ übersehen, um den es in Station 1 geht. | behoben |
-| 29.12.2026 | Claude | einem neuen Claude-Chat | Die Ansage zum ODER erreicht alle, die sie brauchen. | Sie galt nur für Mitspieler, die bei den Folien fehlten. Auch das Kind hatte dort nur gezeigt, welche Felder bedeckt sind, und kann „entweder … oder“ verstehen. Jetzt erfahren es alle vor dem Aufsteh-Spiel. | Angenommen, wer die Folien gesehen hat, versteht auch das Wort im Spiel gleich. | behoben |
-| 29.12.2026 | Claude | einem neuen Claude-Chat | Beim Aufsteh-Spiel ist klar, welche Karten vor jedem liegen. | Jede Person hat vier Karten. Bleiben die übrigen zwei offen liegen, hat jeder Haken und Kreuze vor sich, und die Ansage zum ODER passt nicht mehr. Jetzt kommen die anderen zwei umgedreht zur Seite. | Eine neue Ansage, die Haken vor sich zählt, nicht gegen das ganze Material gelesen. | behoben |
-| 29.12.2026 | Claude | einem neuen Claude-Chat | Der Satz über die Erwachsenen bei Singh und Kollegen sagt etwas über Erwachsene allgemein. | Es waren englischsprachige Erwachsene. In der deutschen Studie von Sauerland und Yatsushiro lehnten die meisten der 21 Erwachsenen den Satz ab, wenn beides zutraf. Deutschsprachige Eltern hätten für ihre Sprache das Gegenteil mitnehmen können. Jetzt steht beides da. | Einen Befund nicht auf die Sprache bezogen, um die es den Lesern geht. | behoben |
+| 29.12.2026 | Claude | einem neuen Claude-Chat | In „und auch, wer zwei hat“ und „Wer zwei Kreuze hat, bleibt sitzen“ ist klar, dass es um die zwei Karten vor einem geht. | Jeder hat vier Karten, also immer zwei Haken und zwei Kreuze. Wörtlich hätte jeder zugleich aufstehen und sitzen bleiben sollen. Jetzt legt die Vereinbarung fest, welche zwei Karten zählen, und jede Regel sagt „vor sich“. | Die übrigen Karten zur Seite gelegt, aber nicht jeden Satz der Ansage daraufhin gelesen, ob er sie noch mitzählt. | behoben |
+| 29.12.2026 | Claude | ChatGPT | Bei UND muss niemand eigens sagen, wer sitzen bleibt. | „Steht auf, wer … UND …“ sagt bloß, wer aufsteht. Dass alle anderen sitzen bleiben, braucht aber die Lösung zum Schanzentest 2. Jetzt steht in der Vereinbarung: Bei UND steht auf, wer zwei Haken vor sich hat, alle anderen bleiben sitzen. | Bei ODER beide Richtungen ausgeschrieben, bei UND nicht, weil es selbstverständlich schien. | behoben |
+| 29.12.2026 | Claude | ChatGPT und einem neuen Claude-Chat | Beim erneuten Aufsteh-Spiel liegen vor jedem seine Hunger- und seine Sockenkarte und sonst nichts. | Die Ja-Nein-Karte aus Abschnitt 3 blieb mit dem Haken nach oben vor Ada liegen und hätte mitgezählt werden können. Jetzt legt Ada sie danach weg, und die Vereinbarung sagt, welche zwei Karten zählen. | Das Material nur innerhalb des Aufsteh-Spiels verfolgt, nicht über die späteren Abschnitte hinweg. | behoben |
+| 29.12.2026 | Claude | ChatGPT | Der Satz über die 21 Erwachsenen bei Sauerland und Yatsushiro passt direkt hinter die Zahlen zu einfachen „oder“-Sätzen. | Die Erwachsenen beurteilten teils einfache „oder“-Sätze, teils Sätze mit „entweder … oder“. Die Quelle sagt, dass insgesamt die meisten ablehnten, wenn beides zutraf, aber nicht, wie viele in jeder Gruppe waren. Jetzt steht das so da. | Einen Befund über zwei Gruppen direkt hinter Zahlen zu einer Gruppe gestellt. | behoben |
 
 ## Hinweise zur Quellenprüfung
 
