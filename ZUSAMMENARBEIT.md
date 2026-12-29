@@ -123,6 +123,7 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen, wei
 | 29.12.2026 | ChatGPT | Station 1: beim Malen des Pfeilplans die drei Bildkarten wieder danebenlegen. | Die Karten liegen griffbereit, und das Mindestziel nennt die Sprengerkarte ausdrücklich. |
 | 29.12.2026 | einem neuen Claude-Chat | Station 0, Kasten „Jeder Knopf kommt an die Reihe“: „Solange man die Antwort eines Knopfs weder kennt noch erschließen kann, muss man ihn berücksichtigen.“ | Derselbe Absatz nennt die Ausnahme mit erschließbaren Antworten gleich danach. |
 | 29.12.2026 | einem neuen Claude-Chat | Station 1, Kasten „Was zu einem Fall gehört“: „sonst können die Schlüsse schiefgehen“ statt „sonst gehen die Schlüsse schief“. | Gemeint ist erkennbar, dass man sich auf solche Schlüsse dann nicht verlassen kann. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 2, Aufsteh-Spiel: „Die übrigen zwei Karten legt jeder umgedreht zur Seite“ statt „Die anderen zwei kommen umgedreht zur Seite“. | Dass Karten gemeint sind, zeigen der Satz davor und das Wort „umgedreht“. Die Materialliste nennt vier Karten für jede Person, und die Vereinbarung sagt jetzt, welche zwei zählen. |
 
 ## Irrtumsleiter fürs Team
 
