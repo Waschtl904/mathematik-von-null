@@ -121,6 +121,8 @@ Hier stehen Verbesserungsvorschläge (C), die wir bewusst nicht übernehmen, wei
 | 29.12.2026 | einem neuen Claude-Chat | Station 2, Aufsteh-Spiel: das Blatt mit den Knöpfen vorher außer Reichweite stellen. | Das Blatt wird erst danach wieder gebraucht, und Knöpfe, die dabei verrutschen, legt man zurück. |
 | 29.12.2026 | einem neuen Claude-Chat | Station 0, Sieb: ein Schachteldeckel mit Löchern statt eines flachen Stücks Pappe. | Noch nicht ausprobiert, das klärt erst ein Praxistest. |
 | 29.12.2026 | ChatGPT | Station 1: beim Malen des Pfeilplans die drei Bildkarten wieder danebenlegen. | Die Karten liegen griffbereit, und das Mindestziel nennt die Sprengerkarte ausdrücklich. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 0, Kasten „Jeder Knopf kommt an die Reihe“: „Solange man die Antwort eines Knopfs weder kennt noch erschließen kann, muss man ihn berücksichtigen.“ | Derselbe Absatz nennt die Ausnahme mit erschließbaren Antworten gleich danach. |
+| 29.12.2026 | einem neuen Claude-Chat | Station 1, Kasten „Was zu einem Fall gehört“: „sonst können die Schlüsse schiefgehen“ statt „sonst gehen die Schlüsse schief“. | Gemeint ist erkennbar, dass man sich auf solche Schlüsse dann nicht verlassen kann. |
 
 ## Irrtumsleiter fürs Team
 
