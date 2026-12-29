@@ -2,26 +2,26 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `b613892`, bereitgestellt am 29.12.2026.
+**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `177fd12`, bereitgestellt am 29.12.2026.
 
 ## Was du liest
 
 Lies genau diese Fassung, auch wenn es auf `main` schon eine neuere gibt.
 
 Briefing und Spielregeln, mit Parkliste und Entscheidungsbuch:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/b6138921077e64bef101dedeb41d1dc239389dcb/BRIEFING.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/b6138921077e64bef101dedeb41d1dc239389dcb/ZUSAMMENARBEIT.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/BRIEFING.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/ZUSAMMENARBEIT.md
 
 Die drei Stationen:
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/b6138921077e64bef101dedeb41d1dc239389dcb/stationen/00-die-unterscheidung/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/b6138921077e64bef101dedeb41d1dc239389dcb/stationen/01-der-pfeil/README.md
-- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/b6138921077e64bef101dedeb41d1dc239389dcb/stationen/02-und-oder-nicht/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/stationen/00-die-unterscheidung/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/stationen/01-der-pfeil/README.md
+- https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/stationen/02-und-oder-nicht/README.md
 
-Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/b6138921077e64bef101dedeb41d1dc239389dcb/IRRTUMSLEITER.md
+Die Irrtumsleiter steht in einer eigenen Datei und ist lang. Für diesen Auftrag brauchst du daraus nur die offenen Einträge, die unten stehen. Die ganze Leiter: https://raw.githubusercontent.com/Waschtl904/mathematik-von-null/177fd12077e50a14bb233a58410506c98fc58fd8/IRRTUMSLEITER.md
 
-Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/1172555...b613892
+Was sich seit der letzten Prüfung geändert hat: https://github.com/Waschtl904/mathematik-von-null/compare/b613892...177fd12
 
-Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `b613892`.
+Falls die Raw-Links nicht gehen: Das Repo ist öffentlich, github.com/Waschtl904/mathematik-von-null. Öffne dort die Fassung `177fd12`.
 
 ## Auftrag für Perplexity
 
@@ -47,11 +47,11 @@ Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegen
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
-| 28.12.2026 | Claude | einem neuen Claude-Chat | Beim Aufsteh-Spiel wissen alle Mitspieler, was Bit mit ODER meint. | Das wusste nur, wer bei den Folien dabei war, vereinbart wird es erst später. Versteht Papa „entweder … oder“ und bleibt mit zwei Haken sitzen, kann bei UND einer aufstehen und bei ODER keiner. Jetzt erfahren die anderen Mitspieler es vorher. | Eine Szene nur aus der Sicht des Kindes gelesen, nicht aus der Sicht der anderen Mitspieler. | behoben |
 | 29.12.2026 | Claude | einem neuen Claude-Chat und ChatGPT | Mit „Bei ODER steht auch auf, wer zwei Haken vor sich hat“ wissen alle Mitspieler, was Bit meint. | Der Satz schloss nur „entweder … oder“ aus. Wer „oder“ wie „und“ versteht, blieb mit einem Haken sitzen. Jetzt steht der ganze Fall da: aufstehen mit einem oder zwei Haken, sitzen bleiben nur mit zwei Kreuzen. | Wieder nur die zuletzt gefundene Lesart ausgeschlossen, statt alle Fälle festzulegen. | behoben |
-| 29.12.2026 | Claude | einem neuen Claude-Chat | „In abstrakten Fassungen wählt nur etwa ein Zehntel richtig“ gibt Sperber und Kollegen richtig wieder. | Das Zehntel gilt für die übliche abstrakte Fassung. Bei Regeln der Form „Wenn P, dann nicht Q“ wählen laut derselben Quelle etwa 60 Prozent richtig. Jetzt heißt es „in der üblichen abstrakten Fassung“. | Eine Zahl aus der Quelle weiter gefasst, als die Quelle sie meint. | behoben |
-| 29.12.2026 | Claude | einem neuen Claude-Chat | Die Buchstaben U, O und E in der Teller-Tabelle sind für Kinder klar. | Neben „Eis“ liest ein Kind E leicht als „Eis“, und O sieht aus wie die 0, die seit Station 0 Nein heißt. Jetzt stehen dort die Wörter. | Abkürzungen benutzt, die neben den Wörtern der Geschichte etwas anderes heißen. | behoben |
-| 29.12.2026 | Claude | einem neuen Claude-Chat | Bei Kamins und Dweck gilt die Angabe „Fünf- bis Sechsjährige“ auch für die Studie zum Lob. | Die Zusammenfassung nennt das Alter nur bei der Studie zur Kritik. Jetzt steht das Lob in einem eigenen Satz über eine zweite Studie. | Zwei Studien in einem Satz zusammengezogen. | behoben |
+| 29.12.2026 | Claude | ChatGPT | „Nur wer zwei Kreuze hat, bleibt sitzen“ legt fest, was mit zwei Kreuzen geschieht. | Der Satz sagt nur: Wer sitzen bleibt, hat zwei Kreuze. Dass man mit zwei Kreuzen sitzen bleibt, sagt er nicht, also hätte Papa mit zwei Kreuzen aufstehen dürfen. Jetzt heißt es „Wer zwei Kreuze hat, bleibt sitzen“. | Ausgerechnet „nur“ falsch gesetzt, also genau den Unterschied zwischen „wenn“ und „nur wenn“ übersehen, um den es in Station 1 geht. | behoben |
+| 29.12.2026 | Claude | einem neuen Claude-Chat | Die Ansage zum ODER erreicht alle, die sie brauchen. | Sie galt nur für Mitspieler, die bei den Folien fehlten. Auch das Kind hatte dort nur gezeigt, welche Felder bedeckt sind, und kann „entweder … oder“ verstehen. Jetzt erfahren es alle vor dem Aufsteh-Spiel. | Angenommen, wer die Folien gesehen hat, versteht auch das Wort im Spiel gleich. | behoben |
+| 29.12.2026 | Claude | einem neuen Claude-Chat | Beim Aufsteh-Spiel ist klar, welche Karten vor jedem liegen. | Jede Person hat vier Karten. Bleiben die übrigen zwei offen liegen, hat jeder Haken und Kreuze vor sich, und die Ansage zum ODER passt nicht mehr. Jetzt kommen die anderen zwei umgedreht zur Seite. | Eine neue Ansage, die Haken vor sich zählt, nicht gegen das ganze Material gelesen. | behoben |
+| 29.12.2026 | Claude | einem neuen Claude-Chat | Der Satz über die Erwachsenen bei Singh und Kollegen sagt etwas über Erwachsene allgemein. | Es waren englischsprachige Erwachsene. In der deutschen Studie von Sauerland und Yatsushiro lehnten die meisten der 21 Erwachsenen den Satz ab, wenn beides zutraf. Deutschsprachige Eltern hätten für ihre Sprache das Gegenteil mitnehmen können. Jetzt steht beides da. | Einen Befund nicht auf die Sprache bezogen, um die es den Lesern geht. | behoben |
 
 ## Hinweise zur Quellenprüfung
 
