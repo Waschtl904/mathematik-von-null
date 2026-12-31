@@ -29,7 +29,7 @@ Ja oder nein. Drin oder draußen. Bevor man zählt, rechnet oder beweist, unters
 
 Für Station 0 gibt es noch keine frühere Station. Also fragen wir das Leben:
 
-- Was hast du heute schon sortiert? Socken zu Paaren? Löffel zu den Löffeln?
+- Was hast du heute oder gestern schon sortiert? Socken zu Paaren? Löffel zu den Löffeln?
 - Woran hast du gemerkt, wohin etwas gehört?
 
 ## 2 · Rätsel zuerst
@@ -194,7 +194,7 @@ Als es Ada fad wurde, hat sie nach Abkürzungen gesucht. Das machen viele Mensch
 
 ## Für Erwachsene
 
-> Wenn du die Kinder ermahnst, so meinst du, dein Amt sei erfüllet.
+> Wenn du die Kinder ermahnst, so meinst du, dein Amt sei erfüllet.\
 > Weißt du, was sie dadurch lernen? – Ermahnen, mein Freund!
 >
 > Heinrich von Kleist, „Die unverhoffte Wirkung“ (1808), zitiert nach Ricarda Schmidt
@@ -205,8 +205,8 @@ Kleists Zweizeiler ist eine literarische Pointe, kein Lerngesetz. Er erinnert un
 
 - **Die Unterscheidung als Anfang.** Wir wählen die Unterscheidung als Ausgangspunkt dieses Lernwegs: Etwas gehört dazu oder nicht. Aus ihr werden später Wahrheitswerte (wahr oder falsch), Mengen (drin oder draußen) und Binärziffern (1 oder 0). Einen verwandten formalen Zugang wählt George Spencer-Brown in *Laws of Form* (1969): Er setzt die Idee der Unterscheidung an den Anfang und baut daraus einen Kalkül. Das ist kein Beleg für einen kleinsten Baustein des Denkens, sondern eine Entscheidung für einen Anfang.
 - **Sortieren heißt zuordnen.** Es genügt nicht, dass in jeder Schachtel gleichartige Knöpfe liegen, denn das wäre auch bei vertauschten Schachteln der Fall. Sortiert ist erst, wenn jeder Knopf in dem Fach liegt, das zu seinen Antworten gehört. Deshalb hängt es von der Frage ab, ob etwas sortiert ist.
-- **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen kann man 2ⁿ Antwortfolgen aufschreiben, also gibt es 2ⁿ Fächer. Manche davon können leer bleiben, weil gerade kein passender Knopf da ist, wie Adas Fach 0 1 1. Andere können gar nicht belegt sein, wenn ihre Antworten nicht zusammenpassen: Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 immer leer. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Aus 1 0 1 und 0 0 0 werden 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
-- **Jeder Knopf kommt an die Reihe.** Kennt man die Antworten nicht, muss man jeden Knopf berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann können zwei Hände oder ein Sieb zwar Zeit sparen, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man eine Prüfung nur, wenn ihre Antwort schon aus dem folgt, was man vorher wusste oder bei früheren Prüfungen erfahren hat. Wer zum Beispiel sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen.
+- **Mögliche und belegte Fächer.** Bei n festen Ja-Nein-Fragen kann man 2ⁿ Antwortfolgen aufschreiben, also gibt es 2ⁿ Fächer. Manche davon können leer bleiben, weil gerade kein passender Knopf da ist, wie Adas Fach 0 1 1. Andere können gar nicht belegt sein, wenn ihre Antworten nicht zusammenpassen: Stellt man zweimal dieselbe Frage, bleiben die Fächer 0 1 und 1 0 immer leer. Die Zahl der Fächer, in denen wirklich Knöpfe liegen, verdoppelt sich nur, wenn die neue Frage jede bisherige Gruppe in zwei nicht leere Teile trennt. Kommt „Bist du ein Knopf?“ als vierte Frage dazu, trennt sie nichts, wirft aber auch nichts zusammen: Die Knöpfe aus 1 0 1 und 0 0 0 gehören dann in 1 0 1 1 und 0 0 0 1. Als Formel taucht 2ⁿ in Station 7 auf, bei den Wahrheitstafeln.
+- **Jeder Knopf kommt an die Reihe.** Solange man die Antwort eines Knopfs weder kennt noch erschließen kann, muss man ihn berücksichtigen, mit den Augen, mit den Fingern oder im Sieb. Sonst könnte ein ausgelassener Knopf im falschen Fach liegen. Zählt man für jeden Knopf und jede Frage eine Prüfung, dann können zwei Hände oder ein Sieb zwar Zeit sparen, weil vieles gleichzeitig geschieht, aber keine dieser Prüfungen. Sparen kann man eine Prüfung nur, wenn ihre Antwort schon aus dem folgt, was man vorher wusste oder bei früheren Prüfungen erfahren hat. Wer zum Beispiel sicher weiß, dass alle Knöpfe rot sind, muss die Farbe nicht mehr prüfen.
 - **Trennen und Neues erfahren sind zweierlei.** „Bist du ein Knopf?“ trennt nichts, und wir erfahren auch nichts Neues, denn die Antwort kannten wir vorher. Sagen dagegen alle Knöpfe auf „Bist du rot?“ Ja, wird ebenfalls nichts getrennt. Aber wer das vorher nicht wusste, hat etwas über die Dose gelernt.
 - **Bit: Ziffer und Maß.** Eine Binärziffer, kurz Bit, kann 0 oder 1 sein. Bit ist außerdem eine Maßeinheit für Information. Genau ein Bit liefert zum Beispiel die Antwort auf eine Ja-Nein-Frage, bei der vorher beide Antworten gleich wahrscheinlich waren. Sind sie es nicht, liefert die Antwort im Durchschnitt weniger. Bekannt wurde das Wort 1948 durch Claude Shannons Informationstheorie, und Shannon schrieb es selbst John W. Tukey zu.
 - **Ein Ausblick auf P vs NP.** Hier begegnet Ada zum ersten Mal der Frage nach Aufwand und Abkürzungen. P vs NP stellt diese Frage viel schärfer: Lässt sich jede Aufgabe, deren Lösung man schnell überprüfen kann, auch schnell lösen? „Schnell“ heißt dabei: Die Zahl der Rechenschritte wächst höchstens wie eine feste Potenz der Länge der Aufgabe, und die Länge des Lösungsvorschlags, den man überprüft, ebenso. Das kommt erst im Flug.
