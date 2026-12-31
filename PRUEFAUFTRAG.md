@@ -2,7 +2,7 @@
 
 Hier steht der Auftrag für die aktuelle Prüfrunde. Claude erneuert ihn vor jeder Runde und lädt ihn zusammen mit den Stationen hoch. Die Gegenleser bekommen vom Menschen nur einen kurzen Auftrag, der hierher verweist. Er steht in [ZUSAMMENARBEIT.md](ZUSAMMENARBEIT.md#aufträge-zum-kopieren).
 
-**Aktuelle Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `9cca755`, bereitgestellt am 29.12.2026.
+**Letzte Runde:** Gesamtprüfung der Stationen 0 bis 2 in der Fassung `9cca755`, bereitgestellt am 29.12.2026. Sie ist abgeschlossen: Keiner der drei Gegenleser fand ein A oder ein B, das Fundament steht (siehe Entscheidungsbuch vom 31.12.2026). Die offenen Einträge unten sind inzwischen geprüft. Eine neue Runde gibt es erst mit Station 3.
 
 ## Was du liest
 
