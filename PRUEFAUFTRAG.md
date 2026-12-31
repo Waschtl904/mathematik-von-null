@@ -43,7 +43,7 @@ Du bist dritter Gegenleser. Die Stationen hat ein anderer Claude-Chat geschriebe
 
 ## Offene Einträge der Irrtumsleiter
 
-Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegengelesen. Alle übrigen Einträge sind schon geprüft und gehören nicht zum Auftrag. Claudes Prüfskripte liegen nicht im Repo. Bei einem Eintrag über sie prüfst du, ob die Stationen selbst stimmen.
+Diese Einträge haben den Stand „behoben“: korrigiert, aber noch nicht gegengelesen. Alle übrigen Einträge sind schon geprüft und gehören nicht zum Auftrag. Claudes Prüfskripte lagen in dieser Runde noch nicht im Repo. Bei einem Eintrag über sie prüfst du, ob die Stationen selbst stimmen.
 
 | Datum | Wer irrte | Gefunden von | Was ich dachte | Was wirklich war | Warum | Stand |
 |---|---|---|---|---|---|---|
