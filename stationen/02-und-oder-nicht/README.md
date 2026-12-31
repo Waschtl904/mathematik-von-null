@@ -288,4 +288,4 @@ In Klammern steht, was uns davon wirklich vorlag.
 
 ---
 
-Weiter mit Station 3 · Zählen (kommt bald)
+[Weiter mit Station 3 · Zählen →](../03-zaehlen/README.md)

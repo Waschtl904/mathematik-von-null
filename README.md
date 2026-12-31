@@ -6,6 +6,7 @@ Lernprojekt: Mathematik von Null – anschaulich, dauerhaft, vom Pfeil bis zu P 
 - [Station 0 · Die Unterscheidung](stationen/00-die-unterscheidung/README.md)
 - [Station 1 · Der Pfeil](stationen/01-der-pfeil/README.md)
 - [Station 2 · UND, ODER, NICHT](stationen/02-und-oder-nicht/README.md)
+- [Station 3 · Zählen](stationen/03-zaehlen/README.md)
 
 ## Wie wir arbeiten
 
